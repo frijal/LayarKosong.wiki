@@ -1,9 +1,45 @@
 # Olah Media
 
 Kumpulan artikel **Olah Media** di Layar Kosong.
-*Total saat ini: 32 artikel*
+*Total saat ini: 36 artikel*
 
-### 1. [Memberi Watermark pada Gambar dengan ImageMagick di Linux](https://dalam.web.id/olah-media/watermark-imagemagick)
+### 1. [Multi Video YouTube dengan Thumbnail Gallery](https://dalam.web.id/olah-media/multi-video-youtube-gallery)
+📅 **Tanggal:** 23 Mar 2025
+
+[![Multi Video YouTube dengan Thumbnail Gallery](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/fd5aa1830c55f522.webp)](https://dalam.web.id/olah-media/multi-video-youtube-gallery)
+
+> Cek dan buat embed banyak video YouTube responsif. Gallery thumbnail, preview, lightbox fullscreen dengan navigasi panah dan swipe mobile.
+
+---
+
+### 2. [Kompres PDF Hasil Scan dengan Ghostscript di Linux: Cepat, Mudah, Efektif](https://dalam.web.id/olah-media/kompres-pdf-ghostscript)
+📅 **Tanggal:** 16 Feb 2025
+
+[![Kompres PDF Hasil Scan dengan Ghostscript di Linux: Cepat, Mudah, Efektif](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHzahydQn3VjRRz_RA6o7-ebiPiZr0VvcwxOplhpq6KcPwAQ0XvBq19SoIapkr0Jx0TTBa79YuG7XcjEeVlAMMY2o5Q1xF0O8U2kaClVMjL_c8HFbA_P_1jiWh4aR8xCPAQ39hOYCPUu-35G01-Y67AJJ6GDKSQiGdqmTbs0T9G0sVBEmR3T5nAJgBepE/s1600/photo-1510936111840-65e151ad71bb.webp)](https://dalam.web.id/olah-media/kompres-pdf-ghostscript)
+
+> Cara mengecilkan ukuran PDF hasil scan dari puluhan MB menjadi hanya beberapa MB menggunakan Ghostscript di GNU/Linux. Lengkap dengan contoh perintah, opsi kualitas, tips, dan solusi error.
+
+---
+
+### 3. [Membuat Preset Kustom di HandBrake untuk Encoding Video Lebih Baik 🎬](https://dalam.web.id/olah-media/handbrake-preset-custom)
+📅 **Tanggal:** 16 Feb 2025
+
+[![Membuat Preset Kustom di HandBrake untuk Encoding Video Lebih Baik 🎬](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/a7bd5e811fe29367.webp)](https://dalam.web.id/olah-media/handbrake-preset-custom)
+
+> Panduan lengkap, santai, dan interaktif untuk membuat preset kustom di HandBrake! Gali tips hardware encoding, dimensi video, codec, audio, subtitle, dan simpan preset sesuai kebutuhan.
+
+---
+
+### 4. [Ubah Suara Sistem Ubuntu: Panduan Kustomisasi Audio](https://dalam.web.id/olah-media/ubah-suara-ubuntu-stereo)
+📅 **Tanggal:** 14 Mar 2016
+
+[![Ubah Suara Sistem Ubuntu: Panduan Kustomisasi Audio](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGhw5w-3S9kqFPG3RLJtFVZsx-4N4vpKMINcTd7Kvsg4-7n6ewAEV_HRX6aTfFUXaI4DbSzWEfOaLK67wtmhoClHTG4rWq2Q3T4f_VJ6EAKzdx-fl8OAxdyMEUhsOVNUAmoboKos_13Yhf/s16000/Batu-Ampar_007.webp)](https://dalam.web.id/olah-media/ubah-suara-ubuntu-stereo)
+
+> Masih suka suara Ubuntu atau ingin menggantinya dengan audio buatan sendiri? Panduan mudah: lokasi folder stereo, langkah aman mengganti bunyi, dan contoh.
+
+---
+
+### 5. [Memberi Watermark pada Gambar dengan ImageMagick di Linux](https://dalam.web.id/olah-media/watermark-imagemagick)
 📅 **Tanggal:** 14 Feb 2016
 
 [![Memberi Watermark pada Gambar dengan ImageMagick di Linux](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZfd7lBezHxJd1AZq0NAtIDxU1yLmHgZMPDEB6_Z_d9CbQXDilSGRra1cNlZ_RnZSJV6GReo4oIlqaHa-mbQrO9BGSXtSM6aK9Z9QRK-0LenuEmQ9CSQMjER-8CaFJ49gFTFr4Oqe3Kgf_/s1600/Logo_Imagemagick.webp)](https://dalam.web.id/olah-media/watermark-imagemagick)
@@ -12,7 +48,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 2. [Resize Semua Foto dengan ImageMagick (Shell Script)](https://dalam.web.id/olah-media/imagemagick-resize-semua-foto-dalam-satu-folder-lalu-menyimpannya-di-folder-tujuan)
+### 6. [Resize Semua Foto dengan ImageMagick (Shell Script)](https://dalam.web.id/olah-media/imagemagick-resize-semua-foto-dalam-satu-folder-lalu-menyimpannya-di-folder-tujuan)
 📅 **Tanggal:** 15 Des 2014
 
 [![Resize Semua Foto dengan ImageMagick (Shell Script)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/26cca4eb8e7f8fb9.webp)](https://dalam.web.id/olah-media/imagemagick-resize-semua-foto-dalam-satu-folder-lalu-menyimpannya-di-folder-tujuan)
@@ -21,7 +57,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 3. [ImageMagick Memaksa Gambar Jadi Rasio 16:9 🧠](https://dalam.web.id/olah-media/imagemagick-paksa-rasio-16-9)
+### 7. [ImageMagick Memaksa Gambar Jadi Rasio 16:9 🧠](https://dalam.web.id/olah-media/imagemagick-paksa-rasio-16-9)
 📅 **Tanggal:** 14 Mei 2014
 
 [![ImageMagick Memaksa Gambar Jadi Rasio 16:9 🧠](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/8c5adaddffcbbea9.webp)](https://dalam.web.id/olah-media/imagemagick-paksa-rasio-16-9)
@@ -30,7 +66,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 4. [Panduan FFmpeg Lengkap: Audio & Video Interaktif](https://dalam.web.id/olah-media/ffmpeg-panduan-interaktif)
+### 8. [Panduan FFmpeg Lengkap: Audio & Video Interaktif](https://dalam.web.id/olah-media/ffmpeg-panduan-interaktif)
 📅 **Tanggal:** 7 Jan 2014
 
 [![Panduan FFmpeg Lengkap: Audio & Video Interaktif](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/aecf5bfe9fa5937.webp)](https://dalam.web.id/olah-media/ffmpeg-panduan-interaktif)
@@ -39,7 +75,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 5. [Menggabungkan Berkas PDF dengan PDFtk](https://dalam.web.id/olah-media/menggabungkan-pdf-dengan-pdftk)
+### 9. [Menggabungkan Berkas PDF dengan PDFtk](https://dalam.web.id/olah-media/menggabungkan-pdf-dengan-pdftk)
 📅 **Tanggal:** 23 Sep 2013
 
 [![Menggabungkan Berkas PDF dengan PDFtk](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/fb05df9faad655a0.webp)](https://dalam.web.id/olah-media/menggabungkan-pdf-dengan-pdftk)
@@ -48,7 +84,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 6. [Menggabungkan Berkas PDF dengan PDFtk: Solusi Cepat dan Efisien](https://dalam.web.id/olah-media/menggabungkan-pdf-pdftk)
+### 10. [Menggabungkan Berkas PDF dengan PDFtk: Solusi Cepat dan Efisien](https://dalam.web.id/olah-media/menggabungkan-pdf-pdftk)
 📅 **Tanggal:** 23 Sep 2013
 
 [![Menggabungkan Berkas PDF dengan PDFtk: Solusi Cepat dan Efisien](https://raw.githubusercontent.com/frijal/layarkosong/main/thumbnail.webp)](https://dalam.web.id/olah-media/menggabungkan-pdf-pdftk)
@@ -57,7 +93,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 7. [Mengubah Banyak Gambar Menjadi PDF dengan ImageMagick](https://dalam.web.id/olah-media/mengubah-gambar-ke-pdf-imagemagick)
+### 11. [Mengubah Banyak Gambar Menjadi PDF dengan ImageMagick](https://dalam.web.id/olah-media/mengubah-gambar-ke-pdf-imagemagick)
 📅 **Tanggal:** 23 Sep 2013
 
 [![Mengubah Banyak Gambar Menjadi PDF dengan ImageMagick](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/639d6be0c6edd5ba.webp)](https://dalam.web.id/olah-media/mengubah-gambar-ke-pdf-imagemagick)
@@ -66,7 +102,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 8. [Panduan ImageMagick Interaktif: Manipulasi Gambar CLI](https://dalam.web.id/olah-media/imagemagick-guide)
+### 12. [Panduan ImageMagick Interaktif: Manipulasi Gambar CLI](https://dalam.web.id/olah-media/imagemagick-guide)
 📅 **Tanggal:** 15 Sep 2013
 
 [![Panduan ImageMagick Interaktif: Manipulasi Gambar CLI](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/a22c30b96ba4e499.webp)](https://dalam.web.id/olah-media/imagemagick-guide)
@@ -75,7 +111,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 9. [FFmpeg: Cara Split Video Otomatis Berdasarkan Durasi (Script Bash) 🚀](https://dalam.web.id/olah-media/FFmpeg-split-video-durasi-otomatis)
+### 13. [FFmpeg: Cara Split Video Otomatis Berdasarkan Durasi (Script Bash) 🚀](https://dalam.web.id/olah-media/FFmpeg-split-video-durasi-otomatis)
 📅 **Tanggal:** 23 Apr 2013
 
 [![FFmpeg: Cara Split Video Otomatis Berdasarkan Durasi (Script Bash) 🚀](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/7d34c097db84e9c8.webp)](https://dalam.web.id/olah-media/FFmpeg-split-video-durasi-otomatis)
@@ -84,7 +120,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 10. [Gabungkan PDF dengan pdftk: Panduan Cepat & Praktis](https://dalam.web.id/olah-media/gabung-pdf)
+### 14. [Gabungkan PDF dengan pdftk: Panduan Cepat & Praktis](https://dalam.web.id/olah-media/gabung-pdf)
 📅 **Tanggal:** 23 Apr 2013
 
 [![Gabungkan PDF dengan pdftk: Panduan Cepat & Praktis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/6600ed5c1df2a89e.webp)](https://dalam.web.id/olah-media/gabung-pdf)
@@ -93,7 +129,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 11. [Cara Konversi M4A ke OGG dengan FFmpeg + find](https://dalam.web.id/olah-media/konversi-m4a-ke-ogg)
+### 15. [Cara Konversi M4A ke OGG dengan FFmpeg + find](https://dalam.web.id/olah-media/konversi-m4a-ke-ogg)
 📅 **Tanggal:** 16 Apr 2013
 
 [![Cara Konversi M4A ke OGG dengan FFmpeg + find](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/550baad5043b01d0.webp)](https://dalam.web.id/olah-media/konversi-m4a-ke-ogg)
@@ -102,7 +138,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 12. [Ekstrak Gambar dari PDF dengan pdfimages - Panduan Lengkap](https://dalam.web.id/olah-media/mengambil-gambar-dari-pdf)
+### 16. [Ekstrak Gambar dari PDF dengan pdfimages - Panduan Lengkap](https://dalam.web.id/olah-media/mengambil-gambar-dari-pdf)
 📅 **Tanggal:** 9 Apr 2013
 
 [![Ekstrak Gambar dari PDF dengan pdfimages - Panduan Lengkap](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/386dfa5bdd431528.webp)](https://dalam.web.id/olah-media/mengambil-gambar-dari-pdf)
@@ -111,7 +147,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 13. [🎧 Script Bash Visualisasi Audio dengan FFmpeg](https://dalam.web.id/olah-media/audio-visualizer)
+### 17. [🎧 Script Bash Visualisasi Audio dengan FFmpeg](https://dalam.web.id/olah-media/audio-visualizer)
 📅 **Tanggal:** 24 Mar 2013
 
 [![🎧 Script Bash Visualisasi Audio dengan FFmpeg](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/c86e53f990a030ba.webp)](https://dalam.web.id/olah-media/audio-visualizer)
@@ -120,7 +156,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 14. [FFmpeg: Batch Convert Audio Sekaligus via Command Line](https://dalam.web.id/olah-media/FFmpeg-batch-convert-audio)
+### 18. [FFmpeg: Batch Convert Audio Sekaligus via Command Line](https://dalam.web.id/olah-media/FFmpeg-batch-convert-audio)
 📅 **Tanggal:** 21 Mar 2013
 
 [![FFmpeg: Batch Convert Audio Sekaligus via Command Line](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/7b540cdc2c1ef893.webp)](https://dalam.web.id/olah-media/FFmpeg-batch-convert-audio)
@@ -129,7 +165,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 15. [FFmpeg: Mengubah Gambar Menjadi Video (Image to Video)](https://dalam.web.id/olah-media/FFmpeg-ubah-gambar-menjadi-video)
+### 19. [FFmpeg: Mengubah Gambar Menjadi Video (Image to Video)](https://dalam.web.id/olah-media/FFmpeg-ubah-gambar-menjadi-video)
 📅 **Tanggal:** 10 Mar 2013
 
 [![FFmpeg: Mengubah Gambar Menjadi Video (Image to Video)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/8ba2575de653b933.webp)](https://dalam.web.id/olah-media/FFmpeg-ubah-gambar-menjadi-video)
@@ -138,7 +174,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 16. [Mengubah Dokumen ke Open Document dengan OpenOffice & LibreOffice](https://dalam.web.id/olah-media/open-document-converter)
+### 20. [Mengubah Dokumen ke Open Document dengan OpenOffice & LibreOffice](https://dalam.web.id/olah-media/open-document-converter)
 📅 **Tanggal:** 28 Feb 2013
 
 [![Mengubah Dokumen ke Open Document dengan OpenOffice & LibreOffice](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQl2pGW_VhrFTjNCowkt4Gzkam-7UkBgqfuQcfqnK0H1L7rRq3LI091IG342hCv93brlgCBTkwkXaW3aE4W4mOzAxhbfEhVaXPL0kiNalG2B1F3Zeg1cWhVctjB3I3_QuaV3LJZ0E7bfRF/s16000/menu_001.webp)](https://dalam.web.id/olah-media/open-document-converter)
@@ -147,7 +183,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 17. [Panduan Interaktif ImageMagick - CLI Media Manipulation 🛠️](https://dalam.web.id/olah-media/ubah-gabung)
+### 21. [Panduan Interaktif ImageMagick - CLI Media Manipulation 🛠️](https://dalam.web.id/olah-media/ubah-gabung)
 📅 **Tanggal:** 14 Okt 2012
 
 [![Panduan Interaktif ImageMagick - CLI Media Manipulation 🛠️](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/688f95f925fbbfa3.webp)](https://dalam.web.id/olah-media/ubah-gabung)
@@ -156,7 +192,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 18. [Cara Memotong Gambar menggunakan ImageMagick - Panduan Interaktif ✂️](https://dalam.web.id/olah-media/ubahpotong)
+### 22. [Cara Memotong Gambar menggunakan ImageMagick - Panduan Interaktif ✂️](https://dalam.web.id/olah-media/ubahpotong)
 📅 **Tanggal:** 14 Sep 2012
 
 [![Cara Memotong Gambar menggunakan ImageMagick - Panduan Interaktif ✂️](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/d0dbfae987e971a.webp)](https://dalam.web.id/olah-media/ubahpotong)
@@ -165,7 +201,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 19. [Panduan Interaktif FFmpeg Visual: Audio & Video](https://dalam.web.id/olah-media/panduan-interaktif-ffmpeg)
+### 23. [Panduan Interaktif FFmpeg Visual: Audio & Video](https://dalam.web.id/olah-media/panduan-interaktif-ffmpeg)
 📅 **Tanggal:** 31 Agu 2012
 
 [![Panduan Interaktif FFmpeg Visual: Audio & Video](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/10107a94bf70e48a.webp)](https://dalam.web.id/olah-media/panduan-interaktif-ffmpeg)
@@ -174,7 +210,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 20. [Cara Memotong Gambar dengan ImageMagick di Command Line ✂️](https://dalam.web.id/olah-media/Cara-Memotong-Gambar-dengan-ImageMagick)
+### 24. [Cara Memotong Gambar dengan ImageMagick di Command Line ✂️](https://dalam.web.id/olah-media/Cara-Memotong-Gambar-dengan-ImageMagick)
 📅 **Tanggal:** 13 Nov 2011
 
 [![Cara Memotong Gambar dengan ImageMagick di Command Line ✂️](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNbvbpS1z6xOAxFh2AGopParJoSDH2ey4e28C8gsynCbDO9Uq4WbGF31m-iCr-ugNPIQ5lpapr_Y5n1r1r_4BJh83Oj0_rcp-f_OtSEwDBOhdUDvV-EWCfUlSkAsLNfEXANm7dqluL4D_Vj8e7p2G3JI6frVuGb7XwQXhZZ8uyJAmD9H83vb6rbjgBE-0/s1600/pemandangan.webp)](https://dalam.web.id/olah-media/Cara-Memotong-Gambar-dengan-ImageMagick)
@@ -183,7 +219,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 21. [Menyatukan Pecahan Film dengan Terminal (Perintah cat)](https://dalam.web.id/olah-media/tutorial-menyatukan-film)
+### 25. [Menyatukan Pecahan Film dengan Terminal (Perintah cat)](https://dalam.web.id/olah-media/tutorial-menyatukan-film)
 📅 **Tanggal:** 8 Nov 2011
 
 [![Menyatukan Pecahan Film dengan Terminal (Perintah cat)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWVeSADIzXfXQOQ1ZrdKvbiGdwGh3vWweZa1Qu2sSvlsT5us3fjPPD7TlFjgDsV3H0VtDOQlOHCGzV8zK2oawnfe5ZAfLcvDpryFza2wrUu0C9fkgJqin7I-G5R7jOUjoFLpwqsDw-XsDA/s1600/screenshotpleasegive201.webp)](https://dalam.web.id/olah-media/tutorial-menyatukan-film)
@@ -192,7 +228,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 22. [Mengubah Format Gambar Massal dengan ImageMagick](https://dalam.web.id/olah-media/mengubah-format-gambar)
+### 26. [Mengubah Format Gambar Massal dengan ImageMagick](https://dalam.web.id/olah-media/mengubah-format-gambar)
 📅 **Tanggal:** 2 Nov 2011
 
 [![Mengubah Format Gambar Massal dengan ImageMagick](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/58f1214b0b471625.webp)](https://dalam.web.id/olah-media/mengubah-format-gambar)
@@ -201,7 +237,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 23. [Gabungkan Semua File MP4 di Linux dengan FFmpeg (Lengkap + Tanpa Audio)](https://dalam.web.id/olah-media/gabung-video-ffmpeg)
+### 27. [Gabungkan Semua File MP4 di Linux dengan FFmpeg (Lengkap + Tanpa Audio)](https://dalam.web.id/olah-media/gabung-video-ffmpeg)
 📅 **Tanggal:** 10 Jul 2011
 
 [![Gabungkan Semua File MP4 di Linux dengan FFmpeg (Lengkap + Tanpa Audio)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/f3fdc7eb758ae965.webp)](https://dalam.web.id/olah-media/gabung-video-ffmpeg)
@@ -210,7 +246,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 24. [FFmpeg: Cara Memotong Durasi Video via Command Line (Presisi & Cepat)](https://dalam.web.id/olah-media/FFMpeg-memotong-durasi-video)
+### 28. [FFmpeg: Cara Memotong Durasi Video via Command Line (Presisi & Cepat)](https://dalam.web.id/olah-media/FFMpeg-memotong-durasi-video)
 📅 **Tanggal:** 21 Mei 2011
 
 [![FFmpeg: Cara Memotong Durasi Video via Command Line (Presisi & Cepat)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/15b73ef4f683c195.webp)](https://dalam.web.id/olah-media/FFMpeg-memotong-durasi-video)
@@ -219,7 +255,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 25. [Konversi massal PNG ke JPG dengan ImageMagick di Linux, macOS, dan Windows](https://dalam.web.id/olah-media/imagemagick-konversi-png-ke-jpg-massal)
+### 29. [Konversi massal PNG ke JPG dengan ImageMagick di Linux, macOS, dan Windows](https://dalam.web.id/olah-media/imagemagick-konversi-png-ke-jpg-massal)
 📅 **Tanggal:** 20 Jan 2011
 
 [![Konversi massal PNG ke JPG dengan ImageMagick di Linux, macOS, dan Windows](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKKxJRcihtnyH6nkOtfaP_YqyrpG3J9lUTiG5ZDjuQkMDR0Rbs3EjhUWKzLGT2R7sj9G9dh84gWmgLGhIMihPoIzAwbCdFkUgb2wxJ-kH2aBAGAfdBAJF-45f5OAuMond9foS4vvadprMfB8d05wTgyGtx8ejiJRBWgAv6T0ZjVUapufitMim5Ytg7JN8/w320-h206/imlinux.webp)](https://dalam.web.id/olah-media/imagemagick-konversi-png-ke-jpg-massal)
@@ -228,7 +264,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 26. [Fedora + GNOME: Menutup Semua Aplikasi & Tips Screencast FFMPEG](https://dalam.web.id/olah-media/fedora-gnome-tutup-aplikasi)
+### 30. [Fedora + GNOME: Menutup Semua Aplikasi & Tips Screencast FFMPEG](https://dalam.web.id/olah-media/fedora-gnome-tutup-aplikasi)
 📅 **Tanggal:** 20 Jan 2011
 
 [![Fedora + GNOME: Menutup Semua Aplikasi & Tips Screencast FFMPEG](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/763a1179d1d865b9.webp)](https://dalam.web.id/olah-media/fedora-gnome-tutup-aplikasi)
@@ -237,7 +273,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 27. [Cara Merekam Sebagian Layar Desktop dengan FFmpeg](https://dalam.web.id/olah-media/rekam-layar-ffmpeg)
+### 31. [Cara Merekam Sebagian Layar Desktop dengan FFmpeg](https://dalam.web.id/olah-media/rekam-layar-ffmpeg)
 📅 **Tanggal:** 20 Des 2010
 
 [![Cara Merekam Sebagian Layar Desktop dengan FFmpeg](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/bf4633e5a1f4546b.webp)](https://dalam.web.id/olah-media/rekam-layar-ffmpeg)
@@ -246,7 +282,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 28. [LibreOffice Menyediakan Fitur Substitusi Tipografi Komersial Guna Menjaga Konsistensi Tata Letak Dokumen Lintas Platform 🥳](https://dalam.web.id/olah-media/libreoffice-font-fix)
+### 32. [LibreOffice Menyediakan Fitur Substitusi Tipografi Komersial Guna Menjaga Konsistensi Tata Letak Dokumen Lintas Platform 🥳](https://dalam.web.id/olah-media/libreoffice-font-fix)
 📅 **Tanggal:** 15 Sep 2010
 
 [![LibreOffice Menyediakan Fitur Substitusi Tipografi Komersial Guna Menjaga Konsistensi Tata Letak Dokumen Lintas Platform 🥳](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHqdRBcWgmWxyjVj3M3UMJ_K-jC-Ao98bAGopllX6rE5-q0mXVK1ZB52OU8Coxy9DevPLl8_sOdKefpA5hzOFykDBex4agLfPmAn1Rw4MyjmbsEhYoJ3m8z6DNWH1eekEqAHLtYYEQlbS-cpzR1xcarhU69-_mgEdEskeUCgtfbJJMm0FM8PXhf2_Yxa8/s1600/1two-fonts-microsoft-aptos-and-another-aptos-being-compared-to-each-other.webp)](https://dalam.web.id/olah-media/libreoffice-font-fix)
@@ -255,7 +291,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 29. [Trik Cepat! Konversi PDF ke Gambar Kualitas 100% Menggunakan Poppler & Command Line](https://dalam.web.id/olah-media/konversi-pdf-lokal-poppler)
+### 33. [Trik Cepat! Konversi PDF ke Gambar Kualitas 100% Menggunakan Poppler & Command Line](https://dalam.web.id/olah-media/konversi-pdf-lokal-poppler)
 📅 **Tanggal:** 11 Sep 2010
 
 [![Trik Cepat! Konversi PDF ke Gambar Kualitas 100% Menggunakan Poppler & Command Line](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/945f2004b4bf9920.webp)](https://dalam.web.id/olah-media/konversi-pdf-lokal-poppler)
@@ -264,7 +300,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 30. [Script FFmpeg: Gabung Semua Video .mp4 + Versi Tanpa Audio](https://dalam.web.id/olah-media/gabung-video-tanpa-audio)
+### 34. [Script FFmpeg: Gabung Semua Video .mp4 + Versi Tanpa Audio](https://dalam.web.id/olah-media/gabung-video-tanpa-audio)
 📅 **Tanggal:** 10 Sep 2010
 
 [![Script FFmpeg: Gabung Semua Video .mp4 + Versi Tanpa Audio](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/91b9419f8650e155.webp)](https://dalam.web.id/olah-media/gabung-video-tanpa-audio)
@@ -273,7 +309,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 31. [Anak Muda Sulit Fokus? Analisis Keletihan Kognitif Era Video Pendek](https://dalam.web.id/olah-media/penurunan-kognitif-era-medsos)
+### 35. [Anak Muda Sulit Fokus? Analisis Keletihan Kognitif Era Video Pendek](https://dalam.web.id/olah-media/penurunan-kognitif-era-medsos)
 📅 **Tanggal:** 6 Sep 2010
 
 [![Anak Muda Sulit Fokus? Analisis Keletihan Kognitif Era Video Pendek](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/d9c30aa6ae0140e3.webp)](https://dalam.web.id/olah-media/penurunan-kognitif-era-medsos)
@@ -282,7 +318,7 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-### 32. [Solusi LibreOffice Lambat di Jaringan](https://dalam.web.id/olah-media/solusi-libreoffice-lambat-jaringan)
+### 36. [Solusi LibreOffice Lambat di Jaringan](https://dalam.web.id/olah-media/solusi-libreoffice-lambat-jaringan)
 📅 **Tanggal:** 20 Apr 2010
 
 [![Solusi LibreOffice Lambat di Jaringan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMfNNalvSWH-Ret2DTnNkICgYpcjvrp6opvu4URXBOyzpmLqyLN7N755pUmcQqhsnLt330ABNqCavTFU5GsG4XW7eWz-jgEcB70SmLzM90I6vcQazWX16TExlQaSIWnbVos0gLhhAR7fZd/s1600/LO-4-3.webp)](https://dalam.web.id/olah-media/solusi-libreoffice-lambat-jaringan)
@@ -291,4 +327,4 @@ Kumpulan artikel **Olah Media** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 2/10/2026, 10.54.22*
+*Diperbarui otomatis pada: 2/10/2026, 10.58.34*
