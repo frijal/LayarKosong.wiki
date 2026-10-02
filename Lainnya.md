@@ -1,9 +1,45 @@
 # Lainnya
 
 Kumpulan artikel **Lainnya** di Layar Kosong.
-*Total saat ini: 4 artikel*
+*Total saat ini: 8 artikel*
 
-### 1. [Hasad: Penyakit Hati yang Harus Dijauhi 😔](https://dalam.web.id/lainnya/hasad-adalah-penyakit-hati)
+### 1. [Anak Jadi 'Raja Kecil'? 👑 Malik Badri dan Bahaya Worldview Hollywood dalam Pengasuhan](https://dalam.web.id/lainnya/anak-raja-vs-adab-malik-badri)
+📅 **Tanggal:** 15 Mei 2010
+
+[![Anak Jadi 'Raja Kecil'? 👑 Malik Badri dan Bahaya Worldview Hollywood dalam Pengasuhan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8goeB2GioHrZa3EX68cLNGnCDVH6zFqw6EvYMc-OGLkHSJKFYfLk9qa7mmZ7vLoh02T6RgsCXYk5PSDALn4eRXlj3VqoxTmD2GgDKmFu6d6ZEQiQ_JsPqymYPDAiOS2CbdNacKAaJBqSJ4QtaHt5rJbqLIkeXnfep5T1CUehpdFQtpLBJ-EeEIkDkHwA/s1600/anakraja.webp)](https://dalam.web.id/lainnya/anak-raja-vs-adab-malik-badri)
+
+> Artikel ini mengkritik bahaya pola asuh yang memanjakan anak seperti &quot;raja kecil&quot; hingga dewasa, terpengaruh worldview Hollywood, yang menghasilkan generasi rapuh dan egois. Mengutip Prof. Malik Badri, penulis menyerukan kembali pada prinsip pengasuhan Islam yang menanamkan adab dan disiplin sesuai usia untuk membentuk pemimpin bangsa yang kuat.
+
+---
+
+### 2. [Bangunlah Putra Putri Pertiwi: Makna Lagu Iwan Fals](https://dalam.web.id/lainnya/iwan-fals-bangunlah-putra-putri-pertiwi)
+📅 **Tanggal:** 20 Apr 2010
+
+[![Bangunlah Putra Putri Pertiwi: Makna Lagu Iwan Fals](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/e482357e8e4ff853.webp)](https://dalam.web.id/lainnya/iwan-fals-bangunlah-putra-putri-pertiwi)
+
+> Menyelami makna lagu 'Bangunlah Putra Putri Pertiwi' karya Iwan Fals. Lirik penuh simbol kebangsaan, ajakan bangkit, dan pesan moral untuk generasi muda Indonesia.
+
+---
+
+### 3. [Waktu Itu Terbatas! Jangan Sia-siakan Detik Berhargamu ⏳](https://dalam.web.id/lainnya/waktu-sangat-terbatas)
+📅 **Tanggal:** 25 Feb 2010
+
+[![Waktu Itu Terbatas! Jangan Sia-siakan Detik Berhargamu ⏳](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIEJFf14Hn2lUvXmmCQHM_CxrBVNi-C8JnuamTvXrTETF4xnMl9vMFhsQH_GxwAlRkLIYHPipBeQeYhrlo4bG9VORwikcC4uEv3k7tq54IN74FSFKQzeKXWLBYCTVs6D6mBYtK6srt0fl4gGrdijh0N7SwyU0rXJjhnZoPLh7yN8sJzd91onrd12Qy7o0/s1600/1waktuterbatas.webp)](https://dalam.web.id/lainnya/waktu-sangat-terbatas)
+
+> Waktu adalah karunia yang sangat terbatas dan tidak dapat kembali, jauh lebih berharga dari harta benda. Penting untuk memanfaatkan setiap detiknya dengan niat dan tujuan yang benar, mengarahkan aktivitas duniawi untuk membangun bekal akhirat.
+
+---
+
+### 4. [Hadits Ahmad 9157: Ancaman Keras bagi Perusak Rumah Tangga](https://dalam.web.id/lainnya/hadits-ahmad-9157-larangan-takhbib)
+📅 **Tanggal:** 20 Feb 2010
+
+[![Hadits Ahmad 9157: Ancaman Keras bagi Perusak Rumah Tangga](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXkpG4mtLnG3rxnvWeG5tZR0CkNHzV1KAkcv51uvaphjIjr83F5zGvYj_8eQutmJ4Hg_5E0bIw8TqCFmnEXJcU13TmgOSC0M7tW84q6h4bNxDFgwj1bFnghXKbysPnPiqqt7zildouX9URpRGZ5YZK8BO3aMaf9Y7iyJZsiIU3XhglRJnKiWt-r18lYzU/s1600/1.webp)](https://dalam.web.id/lainnya/hadits-ahmad-9157-larangan-takhbib)
+
+> Hadits Riwayat Ahmad No. 9157 dengan tegas melarang tindakan merusak rumah tangga orang lain (Takhbib). Ini ancaman dosa besar yang menghancurkan pondasi masyarakat.
+
+---
+
+### 5. [Hasad: Penyakit Hati yang Harus Dijauhi 😔](https://dalam.web.id/lainnya/hasad-adalah-penyakit-hati)
 📅 **Tanggal:** 4 Feb 2010
 
 [![Hasad: Penyakit Hati yang Harus Dijauhi 😔](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWdo1c1zX1st8XunYHealTpvbSfpijPJVCits0T99PxVP3hIA1Y5CYEYOWjKZKAngoQ4uEja1lf9BAb05PitQrPJwvi4PjD9QCjVg43b18gq7P2O4R7vsRFdpwdLXfCX3_NkIKDcR5dVrWUbbqs3AH4PWa5CECHxxKNTdgcWowWacON0tgwm5t6O8sbns/s1600/1.webp)](https://dalam.web.id/lainnya/hasad-adalah-penyakit-hati)
@@ -12,7 +48,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 2. [Silaturahmi atau Silaturahim? Mana yang Benar?](https://dalam.web.id/lainnya/silaturahmi-vs-silaturahim)
+### 6. [Silaturahmi atau Silaturahim? Mana yang Benar?](https://dalam.web.id/lainnya/silaturahmi-vs-silaturahim)
 📅 **Tanggal:** 20 Jan 2010
 
 [![Silaturahmi atau Silaturahim? Mana yang Benar?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/7dfd6fd8121b0001.webp)](https://dalam.web.id/lainnya/silaturahmi-vs-silaturahim)
@@ -21,7 +57,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 3. [Qana'ah: Kunci Kekayaan Hati dan Keberuntungan Sejati](https://dalam.web.id/lainnya/qanaah-kekayaan-hati-keberuntungan)
+### 7. [Qana'ah: Kunci Kekayaan Hati dan Keberuntungan Sejati](https://dalam.web.id/lainnya/qanaah-kekayaan-hati-keberuntungan)
 📅 **Tanggal:** 20 Jan 2010
 
 [![Qana'ah: Kunci Kekayaan Hati dan Keberuntungan Sejati](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_45xdrINLIgOxGf47m9phQUA8ohkYC_pJs-tdrY0McRfCAL6mxquB1jYcHUZzc9wJWKMrpVSRbQi8wpCkQAKrrftiveFa-qrmzs6l_Fi3MkHdPPeNsG3rGXA_tKlCQDEVF6es1zAVgxHgOsqtTLXQ-PDX9-VZKjEFgf_G9POgI1CNYzgPWg0oNJDg8lo/s1600/qanaah.webp)](https://dalam.web.id/lainnya/qanaah-kekayaan-hati-keberuntungan)
@@ -30,7 +66,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 4. [Menepis Gelap, Menyambut Terang: Perspektif Ujian Hidup](https://dalam.web.id/lainnya/menepis-gelap-menyambut-terang)
+### 8. [Menepis Gelap, Menyambut Terang: Perspektif Ujian Hidup](https://dalam.web.id/lainnya/menepis-gelap-menyambut-terang)
 📅 **Tanggal:** 20 Jan 2010
 
 [![Menepis Gelap, Menyambut Terang: Perspektif Ujian Hidup](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRf8zVNc8EH8F5blFMb1rDjvygJWR3zhbeUpEWOUeQoU5yqXNElV9nA7isqx1MJDc8psbH3VksF5L6EHNIdjKB1Q8eP7UuysJrsZ0G7B-4goSreQQZfjcq3ZKePM1JqjCWd1qpVH3xP2JUoRxBWAP19CP1S2mBp7SDqZc3r8eTSNIAFheNaeF4FC8Evfk/s16000/Insyirah.webp)](https://dalam.web.id/lainnya/menepis-gelap-menyambut-terang)
@@ -39,4 +75,4 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 2/10/2026, 06.52.28*
+*Diperbarui otomatis pada: 2/10/2026, 07.11.12*
