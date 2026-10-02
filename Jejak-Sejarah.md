@@ -1,9 +1,45 @@
 # Jejak Sejarah
 
 Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
-*Total saat ini: 44 artikel*
+*Total saat ini: 48 artikel*
 
-### 1. [Mudahnya Wanita Masuk Surga](https://dalam.web.id/jejak-sejarah/mudahnya-wanita-masuk-surga)
+### 1. [Bilal bin Rabah: Budak yang Menjadi Bintang Iman](https://dalam.web.id/jejak-sejarah/bilal-bin-rabah-budak-bintang-iman)
+📅 **Tanggal:** 13 Mar 2014
+
+[![Bilal bin Rabah: Budak yang Menjadi Bintang Iman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhI3L_82aA5sS7G34A2AXomlmx8KjEzfxsg8Xs8vao53LnGKOLaoEArblVR0jDY0f2VGoo8RDnTfIVEff0zaDxhYA69gQbo9aZKQQJ2nRrSzs_vj_c0h4F4f4ToIrwt-wyrKNFOVLDu2BNqNMuaEN_XNHdQ7x9vqesBNmxz-aUMF_e4hqltgJrGQdiHrfk/s400/bilal.webp)](https://dalam.web.id/jejak-sejarah/bilal-bin-rabah-budak-bintang-iman)
+
+> Kisah inspiratif Bilal bin Rabah, dari budak berkulit hitam hingga muadzin pertama Rasulullah ﷺ. Pelajaran iman, kebebasan, dan kesetaraan dalam Islam.
+
+---
+
+### 2. [Panduan Bacaan dan Doa dalam Gerakan Shalat](https://dalam.web.id/jejak-sejarah/bacaan-dalam-shalat)
+📅 **Tanggal:** 13 Mar 2014
+
+[![Panduan Bacaan dan Doa dalam Gerakan Shalat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/4af66653f2c47c13.webp)](https://dalam.web.id/jejak-sejarah/bacaan-dalam-shalat)
+
+> Belajar bersama mengenai terjemahan dan makna bacaan doa dalam setiap gerakan shalat, mulai dari Takbiratul Ihram hingga Salam, agar lebih khusyuk.
+
+---
+
+### 3. [Kisah Keluarga Sahabat: Air Mata Rasulullah Menetes - Abu Dujanah](https://dalam.web.id/jejak-sejarah/kisah-keluarga-sahabat-abu-dujanah)
+📅 **Tanggal:** 16 Des 2013
+
+[![Kisah Keluarga Sahabat: Air Mata Rasulullah Menetes - Abu Dujanah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBi4dcL751KtKRzFEhYHsDfOFGgTYX1eMdamUp1z-8fUA5LezsI_q5UqlMtrYCMjyY-RvEMr0l2VEOJeErFHADWzozhbnSidJ61C_v5TdMdBFw8Uu9uSvk65ojqhxlOsdc38uqqj3501c-NCvDpIhwD_ryMxSdPcicIVX3KKRTNHVozRWuXXdLAbQAakM/s1600/Dujanah.webp)](https://dalam.web.id/jejak-sejarah/kisah-keluarga-sahabat-abu-dujanah)
+
+> Kisah menyentuh tentang Abu Dujanah yang menjaga keluarganya dari harta haram hingga Rasulullah meneteskan air mata. Pelajaran tentang integritas, amanah, dan kejujuran.
+
+---
+
+### 4. [Sejarah Pertempuran Hittin: Kekalahan Salib & Kemenangan Shalahuddin](https://dalam.web.id/jejak-sejarah/hittin)
+📅 **Tanggal:** 16 Des 2013
+
+[![Sejarah Pertempuran Hittin: Kekalahan Salib & Kemenangan Shalahuddin](https://raw.githubusercontent.com/frijal/layarkosong/main/favicon.ico)](https://dalam.web.id/jejak-sejarah/hittin)
+
+> Kisah epik Pertempuran Hittin tahun 1187, saat Shalahuddin al-Ayyubi mengalahkan pasukan Salib dan merebut Yerusalem. Narasi sejarah, hikmah, dan fakta menarik dalam bahasa Indonesia santai.
+
+---
+
+### 5. [Mudahnya Wanita Masuk Surga](https://dalam.web.id/jejak-sejarah/mudahnya-wanita-masuk-surga)
 📅 **Tanggal:** 9 Des 2013
 
 [![Mudahnya Wanita Masuk Surga](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/8dba780148a6a8a8.webp)](https://dalam.web.id/jejak-sejarah/mudahnya-wanita-masuk-surga)
@@ -12,7 +48,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 2. [Sumur Rumah: wakaf Utsman, sakinah bagi Madinah](https://dalam.web.id/jejak-sejarah/sumur-rumah-madinah)
+### 6. [Sumur Rumah: wakaf Utsman, sakinah bagi Madinah](https://dalam.web.id/jejak-sejarah/sumur-rumah-madinah)
 📅 **Tanggal:** 2 Des 2013
 
 [![Sumur Rumah: wakaf Utsman, sakinah bagi Madinah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghi3LKp9ZmhpERBVIZ8fm2DSTiMtJidGuCSFYwtvCS7XWY67CS1BxmhMmIbkWC_rGRbAa3sf06GrVnL5Y6zgs3agUb4BFVutVhohqpmkdEweJOjud9-uPXByGF6c8lFsTYT2qvBON2rsydlFWNzrOJaOimgCwsZHDIQmliIkwUCRPJMHNhC9kled4Y3yQ/s320/1SumurRumah.webp)](https://dalam.web.id/jejak-sejarah/sumur-rumah-madinah)
@@ -21,7 +57,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 3. [Kisah Epik Abdurrahman ad-Dākhil: Si Elang Quraisy di Andalusia](https://dalam.web.id/jejak-sejarah/abdurrahman-ad-dakhil-andalusia)
+### 7. [Kisah Epik Abdurrahman ad-Dākhil: Si Elang Quraisy di Andalusia](https://dalam.web.id/jejak-sejarah/abdurrahman-ad-dakhil-andalusia)
 📅 **Tanggal:** 24 Agu 2013
 
 [![Kisah Epik Abdurrahman ad-Dākhil: Si Elang Quraisy di Andalusia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlRWiX2k6ngnEHEze-GaDeAFzTP4fevvgwjNpiyGeGYTpZ6fgGdF77LNL_-wuUUozL3GLrIKmggHkKxmpUo9kOtM-hhBreHoY0URnYLeiTuGkc4RDpnifC63TgDVyqHNLJwmG9X5KnnYK-dfVtbionBLqb77dKde7yQ6VM0-672OBYt_HKQtCqd6g6Xdg/s1600/Abdurrahman.webp)](https://dalam.web.id/jejak-sejarah/abdurrahman-ad-dakhil-andalusia)
@@ -30,7 +66,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 4. [Abu Thalib: Muslim Penopang yang Teguh](https://dalam.web.id/jejak-sejarah/abu-thalib)
+### 8. [Abu Thalib: Muslim Penopang yang Teguh](https://dalam.web.id/jejak-sejarah/abu-thalib)
 📅 **Tanggal:** 13 Agu 2013
 
 [![Abu Thalib: Muslim Penopang yang Teguh](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgI7HKpBB9FO7YifmjH0UcgD4-Xhs4VY5bZkJ2vGhpxnaXIKbootdqmOHbwR3VkNr0iXtEp6yIMYO8oxwsGTWMQPvhnx-XqRZdreZd-MCJZqsPdgYJy8RZa100ojBpraUOJuN715HY8h6MrtE_QVgE4iPG92fa_jdHf34bkyD-840d0c9KsYYLuYLQUkqo/s1600/Thalib.webp)](https://dalam.web.id/jejak-sejarah/abu-thalib)
@@ -39,7 +75,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 5. [Hukum Perayaan Maulid Nabi dalam Spektrum Pendapat Ulama](https://dalam.web.id/jejak-sejarah/maulid-nabi)
+### 9. [Hukum Perayaan Maulid Nabi dalam Spektrum Pendapat Ulama](https://dalam.web.id/jejak-sejarah/maulid-nabi)
 📅 **Tanggal:** 15 Mei 2013
 
 [![Hukum Perayaan Maulid Nabi dalam Spektrum Pendapat Ulama](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/c7129f860911210e.webp)](https://dalam.web.id/jejak-sejarah/maulid-nabi)
@@ -48,7 +84,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 6. [Kisah Ibnu Batutah: Rihlah 29 Tahun Mengelilingi Dunia Islam](https://dalam.web.id/jejak-sejarah/ibnu-batutah)
+### 10. [Kisah Ibnu Batutah: Rihlah 29 Tahun Mengelilingi Dunia Islam](https://dalam.web.id/jejak-sejarah/ibnu-batutah)
 📅 **Tanggal:** 25 Feb 2013
 
 [![Kisah Ibnu Batutah: Rihlah 29 Tahun Mengelilingi Dunia Islam](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw_5nj2_Y_619-GNE-UatDFOFO2celUR6fgQUgBP2VoFC_9N_sedMOFjmmTUr_pW42c9sjcLnWamAhXvqfGzHPDbekX6CstUvK0hloX_DRysDvmJJVxnj6Ufv6EsTq-tG5LrZ1cpLdQhZJamJe3kwgEmt9_XVVj1QeXGkvH2Hy3EqyOrrUlVppCbu3Ci8/s1600/Batutah.webp)](https://dalam.web.id/jejak-sejarah/ibnu-batutah)
@@ -57,7 +93,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 7. [Siapa Sih Mahram Kita? Panduan Batasan Nasab Bagi Muslimah](https://dalam.web.id/jejak-sejarah/siapa-mahram-kita)
+### 11. [Siapa Sih Mahram Kita? Panduan Batasan Nasab Bagi Muslimah](https://dalam.web.id/jejak-sejarah/siapa-mahram-kita)
 📅 **Tanggal:** 11 Feb 2013
 
 [![Siapa Sih Mahram Kita? Panduan Batasan Nasab Bagi Muslimah](https://raw.githubusercontent.com/frijal/layarkosong/main/thumbnail.webp)](https://dalam.web.id/jejak-sejarah/siapa-mahram-kita)
@@ -66,7 +102,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 8. [Nasihat Imam Syafi'i: Jangan Tinggalkan Sunnah Demi Pendapat Manusia](https://dalam.web.id/jejak-sejarah/nasihat-imam-syafii-tentang-sunnah)
+### 12. [Nasihat Imam Syafi'i: Jangan Tinggalkan Sunnah Demi Pendapat Manusia](https://dalam.web.id/jejak-sejarah/nasihat-imam-syafii-tentang-sunnah)
 📅 **Tanggal:** 3 Feb 2013
 
 [![Nasihat Imam Syafi'i: Jangan Tinggalkan Sunnah Demi Pendapat Manusia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgh7N7DPBT5Xxeb4caSpVnVBS1bi53dgkGTc4J1Oj_JXRIpmEgBnadzw_Py3g9ZbKtDFgWtNPnZkyQgbDLSqbz5bXzNT6YavHyLnD09klFMab2ZQIofN4fQPD4VPumT4GfyeUtzH3poBfyEYEYnqmmsY-vb45sDLdNX_qcqdRKDrSYQDstFuvF-YSZYiLs/s1600/sunnah.webp)](https://dalam.web.id/jejak-sejarah/nasihat-imam-syafii-tentang-sunnah)
@@ -75,7 +111,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 9. [33 Pertanyaan Tauhid untuk Anak: Panduan Belajar Aqidah Sejak Dini](https://dalam.web.id/jejak-sejarah/33-pertanyaan-tauhid-untuk-anak)
+### 13. [33 Pertanyaan Tauhid untuk Anak: Panduan Belajar Aqidah Sejak Dini](https://dalam.web.id/jejak-sejarah/33-pertanyaan-tauhid-untuk-anak)
 📅 **Tanggal:** 23 Jan 2013
 
 [![33 Pertanyaan Tauhid untuk Anak: Panduan Belajar Aqidah Sejak Dini](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihg6wfkqKz1vQpI7IGnKTtEnsHrrGe4P7iFay2ZiepNxf-updmrsTb-z2CjiOFwYCsFyAhtaYt5m17bUh7WbKR8VtLV60JGdLbcHJutTUx5i3dZgqON5tQiGM_jSWVXO0n2ULlGXNbuCcM_IR_athnYCZzoppe_ernON4tY6Ue5yFdUTotG_GhLsz8fbU/s1600/TAUHID.webp)](https://dalam.web.id/jejak-sejarah/33-pertanyaan-tauhid-untuk-anak)
@@ -84,7 +120,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 10. [Hukum Perayaan Hari Kelahiran dalam Islam • Fatwa & Dalil Lengkap](https://dalam.web.id/jejak-sejarah/ultah-dalam-islam)
+### 14. [Hukum Perayaan Hari Kelahiran dalam Islam • Fatwa & Dalil Lengkap](https://dalam.web.id/jejak-sejarah/ultah-dalam-islam)
 📅 **Tanggal:** 15 Jan 2013
 
 [![Hukum Perayaan Hari Kelahiran dalam Islam • Fatwa & Dalil Lengkap](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/a3808382c24fe970.webp)](https://dalam.web.id/jejak-sejarah/ultah-dalam-islam)
@@ -93,7 +129,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 11. [Sejarah Maulid Nabi: Dari Fathimiyah hingga Era Modern](https://dalam.web.id/jejak-sejarah/maulid-timeline)
+### 15. [Sejarah Maulid Nabi: Dari Fathimiyah hingga Era Modern](https://dalam.web.id/jejak-sejarah/maulid-timeline)
 📅 **Tanggal:** 15 Jan 2013
 
 [![Sejarah Maulid Nabi: Dari Fathimiyah hingga Era Modern](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/3cc035d91d0adca3.webp)](https://dalam.web.id/jejak-sejarah/maulid-timeline)
@@ -102,7 +138,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 12. [Kisah Mulia Anas bin Malik: Sang Khadim Rasulullah ﷺ](https://dalam.web.id/jejak-sejarah/anas-bin-malik)
+### 16. [Kisah Mulia Anas bin Malik: Sang Khadim Rasulullah ﷺ](https://dalam.web.id/jejak-sejarah/anas-bin-malik)
 📅 **Tanggal:** 24 Des 2012
 
 [![Kisah Mulia Anas bin Malik: Sang Khadim Rasulullah ﷺ](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFgmnJUT5zlcEHsuOaTRHmEyq29z7A7kIh4-av9EXRHIx_pUb4qVVfVlUBBNZdu0a0_SVd0nSojKoV63E0UP6qnIe5Gc_o7PBn81ph56MsUhb1aUN7Jm9V25HzpJ3ZVg_MkTP3PlsWNP8ps-LI4iC6Ky6HEsjQBCNPxFvW3N3iB0w6Do2a6oPYPmZnkc0/s1600/Anas.webp)](https://dalam.web.id/jejak-sejarah/anas-bin-malik)
@@ -111,7 +147,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 13. [Kisah Baghdad: Dari Kedamaian ke Cahaya Ilmu Dunia](https://dalam.web.id/jejak-sejarah/baghdad-kota-cahaya)
+### 17. [Kisah Baghdad: Dari Kedamaian ke Cahaya Ilmu Dunia](https://dalam.web.id/jejak-sejarah/baghdad-kota-cahaya)
 📅 **Tanggal:** 24 Des 2012
 
 [![Kisah Baghdad: Dari Kedamaian ke Cahaya Ilmu Dunia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3m90JpkMoHkoaLV2EdfAk1pquY8c6ipNuzLToQntNZq6auXMySNz8x60zidKtJDenO4t5fVUKxuCeO48VkrgZpVBQNiTbRc6pDFpp9QDXxM1Wp1TVlPreuQ5O4TfHwjNjTcgNSa5w0VEl3AxQRrTi_ybq8YMnXmZqKyVycNrF6B2OwxQg2i3_4tEzitk/s1600/Baghdad.webp)](https://dalam.web.id/jejak-sejarah/baghdad-kota-cahaya)
@@ -120,7 +156,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 14. [Jejak Pahlawan Sejati dalam Sejarah Islam dan Nusantara](https://dalam.web.id/jejak-sejarah/pahlawan-islam)
+### 18. [Jejak Pahlawan Sejati dalam Sejarah Islam dan Nusantara](https://dalam.web.id/jejak-sejarah/pahlawan-islam)
 📅 **Tanggal:** 21 Des 2012
 
 [![Jejak Pahlawan Sejati dalam Sejarah Islam dan Nusantara](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0BbXUSuGJlRoCDJSJDTNWAKPtv8gIUwOFf2HTMgmsg8WFG_Ey9tFQaYFkjD60Z_nFBX8M9GfBL2bjYYAxjNeDzYblZQ6HpEKuoI9-fg37HWiJ45b3KiD-Uh2jf2k0OQbLJzFw_MyGeEkM9sm6rbtkJnUoxJOHVZx25k3nUC-TaqHD2UfS-9B-2WAkWG4/s1600/pahlawanislam.webp)](https://dalam.web.id/jejak-sejarah/pahlawan-islam)
@@ -129,7 +165,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 15. [Barqa & Tripoli serta Baqt Nubia - 22-23 H / 643-644 M](https://dalam.web.id/jejak-sejarah/barqa-tripoli-baqt-nubia)
+### 19. [Barqa & Tripoli serta Baqt Nubia - 22-23 H / 643-644 M](https://dalam.web.id/jejak-sejarah/barqa-tripoli-baqt-nubia)
 📅 **Tanggal:** 21 Des 2012
 
 [![Barqa & Tripoli serta Baqt Nubia - 22-23 H / 643-644 M](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAg5hwz2shFmYuMnpKmAfJImDi-54tPKCus0OauPY4zatuhGZxvQdhQiZ2jlLKIzLttwword4d3V5bNG2cjA8KXFtl04ZyQKUeGvi2qH6hLvXs0qhnSVdHLlxLrs8-wcAjgKd1VD2uZWqDMIKeVV4Z8HgzKH_4iwDjfR6CFU3nX4oAhZf-pl0OYUbML2Y/s1600/Penaklukan-Barqa-Tripoli.webp)](https://dalam.web.id/jejak-sejarah/barqa-tripoli-baqt-nubia)
@@ -138,7 +174,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 16. [Kisah Qarun: Pelajaran Pahit Tentang Harta dan Kesombongan (QS. Al-Qaṣaṣ)](https://dalam.web.id/jejak-sejarah/kisah-qarun)
+### 20. [Kisah Qarun: Pelajaran Pahit Tentang Harta dan Kesombongan (QS. Al-Qaṣaṣ)](https://dalam.web.id/jejak-sejarah/kisah-qarun)
 📅 **Tanggal:** 24 Nov 2012
 
 [![Kisah Qarun: Pelajaran Pahit Tentang Harta dan Kesombongan (QS. Al-Qaṣaṣ)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkqEVoHtQIW7HfUf6OcfLSxRxIs3KVABHvRNOrar944kxGrHGmCcSOgsI15x1I2U5ljAXigKQ4Y02YlwYuJcOC0RQEcPOs3A4-vJ19_YPcqV63IZkaFyuzQ-pRLr3Nqjb-Fie1FoAdG7X50nww7rTPdjud-z6iJuHZ9qLtXoFj8ALqnOeBU7lPQVU_DCQ/s1600/qarun.webp)](https://dalam.web.id/jejak-sejarah/kisah-qarun)
@@ -147,7 +183,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 17. [Jejak Sejarah Yogyakarta: Dari Mataram Hingga Era Modern](https://dalam.web.id/jejak-sejarah/sejarah-singkat-yogyakarta)
+### 21. [Jejak Sejarah Yogyakarta: Dari Mataram Hingga Era Modern](https://dalam.web.id/jejak-sejarah/sejarah-singkat-yogyakarta)
 📅 **Tanggal:** 12 Nov 2012
 
 [![Jejak Sejarah Yogyakarta: Dari Mataram Hingga Era Modern](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/fdcc4bd32b80e0a5.webp)](https://dalam.web.id/jejak-sejarah/sejarah-singkat-yogyakarta)
@@ -156,7 +192,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 18. [Zaid bin Tsabit: Pena yang Menjaga Al-Qur'an](https://dalam.web.id/jejak-sejarah/zaid-bin-tsabit-penjaga-quran)
+### 22. [Zaid bin Tsabit: Pena yang Menjaga Al-Qur'an](https://dalam.web.id/jejak-sejarah/zaid-bin-tsabit-penjaga-quran)
 📅 **Tanggal:** 12 Nov 2012
 
 [![Zaid bin Tsabit: Pena yang Menjaga Al-Qur'an](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ4DuYxquQvOfTLGJptTVnDzo91Su34j9LE7lsO7pAOa1E7D5gHuxfOYjjjzQwFW1H4uymL24H9gy5NfU9MSstHfB6xEWCRosgx4JR66_0tNd826fGuzcutGrqXogXzqrg-VAb0NjbsCqdZYQnlpoStgdSTFyeCvauBHsvnu5045ebQdjwUHpbyaZAcs8/s1600/zaid.webp)](https://dalam.web.id/jejak-sejarah/zaid-bin-tsabit-penjaga-quran)
@@ -165,7 +201,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 19. [Surat Az-Zumar Ayat 53: Ayat Paling Penuh Harapan](https://dalam.web.id/jejak-sejarah/makna-az-zumar-53)
+### 23. [Surat Az-Zumar Ayat 53: Ayat Paling Penuh Harapan](https://dalam.web.id/jejak-sejarah/makna-az-zumar-53)
 📅 **Tanggal:** 17 Agu 2012
 
 [![Surat Az-Zumar Ayat 53: Ayat Paling Penuh Harapan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7fivpb2RlwgZZSsEW1h7jpbW6wXROADoZR22JO0Y5Kkf-Gu42Bwpql9e0Jb0dxiNcWnhDE2Z4vn-IkEQ1Zdk5isLjc5abS1_hbWaoTrZTMoVw9yyvCkMyZnCh9n0-MtmcI6tk7JLCBUGigiRToYfO2-7iPedba9FnuXFP2fJgrPZdtIFW3-MgbXUkYjk/s1600/quran.webp)](https://dalam.web.id/jejak-sejarah/makna-az-zumar-53)
@@ -174,7 +210,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 20. [Perang Uhud: Luka Sejarah yang Membawa Pelajaran Berharga](https://dalam.web.id/jejak-sejarah/uhud)
+### 24. [Perang Uhud: Luka Sejarah yang Membawa Pelajaran Berharga](https://dalam.web.id/jejak-sejarah/uhud)
 📅 **Tanggal:** 14 Apr 2012
 
 [![Perang Uhud: Luka Sejarah yang Membawa Pelajaran Berharga](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxM3l3TEY9QkM6nDdcxTDhKxqPAZJFxEUJWiVgkd1ZHWW76-9yaBPYM874ooY37FsuuXyfseBpG_Y3LJ79jlThTEXSpvPYFLoJe56l5rTngwVHWuX78gNvbsAFK3wUrACpYTp5o9yEO5HUeWvoVelhiaTT2iQ_5pdVHH4mQqCG4nAcWyNau54-NyRNPr4/s1600/uhud.webp)](https://dalam.web.id/jejak-sejarah/uhud)
@@ -183,7 +219,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 21. [Kisah Uqbah bin Nāfi‘ al-Fihrī Muslim](https://dalam.web.id/jejak-sejarah/uqbah-bin-nafi)
+### 25. [Kisah Uqbah bin Nāfi‘ al-Fihrī Muslim](https://dalam.web.id/jejak-sejarah/uqbah-bin-nafi)
 📅 **Tanggal:** 14 Apr 2012
 
 [![Kisah Uqbah bin Nāfi‘ al-Fihrī Muslim](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUrFqnMAD057iVpFN4aadb8uhQoQ9l305Itnmkf9qbGiNQzYIRr2YrvKJMXExuD0H9n-ebcHW0t1wu4T5KQwHuokdTzuBjoAde09gK-b6sH3QZlK_OvyP_zb7IlzjFuycqRlJcaj62LUmSX4frtYHTBKTYh8btUZ95P4N1R3xzYtWk5BcrMrbQZK2PpGU/s1600/Uqbah.webp)](https://dalam.web.id/jejak-sejarah/uqbah-bin-nafi)
@@ -192,7 +228,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 22. [Kisah Umar bin Khattab: Penentang Jadi Pelindung Islam](https://dalam.web.id/jejak-sejarah/umar-bin-khattab)
+### 26. [Kisah Umar bin Khattab: Penentang Jadi Pelindung Islam](https://dalam.web.id/jejak-sejarah/umar-bin-khattab)
 📅 **Tanggal:** 14 Apr 2012
 
 [![Kisah Umar bin Khattab: Penentang Jadi Pelindung Islam](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOaxFCou6JkpMUXZqef-koI4DPV_UOGG032L19fZgLgikylms9eSSwAk4hkA_4fL_-nuCKuUuklznopYlDQJi6WwCtvIDtYPZspHc_08by2OY70X9EUzyB30dul7iF6KTYjCEk1Y6M17Zncb-Car3ZBgNwQ15hlV258kjhIRIqaXxDJUtSoxYLOH_HzC0/s1600/UMARBINKHATTAB.webp)](https://dalam.web.id/jejak-sejarah/umar-bin-khattab)
@@ -201,7 +237,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 23. [Keajaiban Istighfar: Solusi Tak Terduga untuk Setiap Masalah 🤲](https://dalam.web.id/jejak-sejarah/istighfar-keajaiban)
+### 27. [Keajaiban Istighfar: Solusi Tak Terduga untuk Setiap Masalah 🤲](https://dalam.web.id/jejak-sejarah/istighfar-keajaiban)
 📅 **Tanggal:** 10 Mar 2012
 
 [![Keajaiban Istighfar: Solusi Tak Terduga untuk Setiap Masalah 🤲](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3DEU-NE8jbwquyKm1GLpHtZgBmVGtbV1bQ9phrZXhRKQGuzynbpzS05LxDva5DZqILSP95gO1OkpMVbYtfeEkhcAuKZMUEbcuh34eCv_z24rATAeux73lc_wy-bLdyVNjsdTo1hyphenhyphenk5IclNP3fYnaNMvjzhU0VrC0DGT9AWJg9CY8FvNilRhdgFCS9Oqw/s1600/hasil_horizontal_0.webp)](https://dalam.web.id/jejak-sejarah/istighfar-keajaiban)
@@ -210,7 +246,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 24. [Lisan Dijaga, Supaya Terhindar dari Neraka 🔥 - Hadis Nabi: 70 Tahun Jatuh ke Neraka Cuma Gara-Gara Satu Kalimat](https://dalam.web.id/jejak-sejarah/lisan-dijaga-neraka)
+### 28. [Lisan Dijaga, Supaya Terhindar dari Neraka 🔥 - Hadis Nabi: 70 Tahun Jatuh ke Neraka Cuma Gara-Gara Satu Kalimat](https://dalam.web.id/jejak-sejarah/lisan-dijaga-neraka)
 📅 **Tanggal:** 7 Mar 2012
 
 [![Lisan Dijaga, Supaya Terhindar dari Neraka 🔥 - Hadis Nabi: 70 Tahun Jatuh ke Neraka Cuma Gara-Gara Satu Kalimat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWhzpAdd3CeDRPfinKbNX0lcjLnlgZmd2ZKCft2ROFx4ciMw31LYCXmGGaw-JUQ9pkJE88Sf2O4yn15rhzLyXP4mkk6WhkJosJ8dP2eZ8P4wdX_opV7S9-Ioa0CT39iGgcQh6Z46cZgLY9LT4YkKQN7yYExjfzvTQoXEmNFmvb-SnR46LXjpYC1RVAWoI/s1600/22.jpg.webp)](https://dalam.web.id/jejak-sejarah/lisan-dijaga-neraka)
@@ -219,7 +255,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 25. [Larangan Berburuk Sangka (Prasangka) dan Menggunjing (Ghibah)](https://dalam.web.id/jejak-sejarah/larangan-ghibah)
+### 29. [Larangan Berburuk Sangka (Prasangka) dan Menggunjing (Ghibah)](https://dalam.web.id/jejak-sejarah/larangan-ghibah)
 📅 **Tanggal:** 1 Mar 2012
 
 [![Larangan Berburuk Sangka (Prasangka) dan Menggunjing (Ghibah)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/b467cf61c34bcec4.webp)](https://dalam.web.id/jejak-sejarah/larangan-ghibah)
@@ -228,7 +264,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 26. [Masa penuh fitnah: duduk lebih baik dari berdiri, berjalan, dan berlari](https://dalam.web.id/jejak-sejarah/masa-penuh-fitnah)
+### 30. [Masa penuh fitnah: duduk lebih baik dari berdiri, berjalan, dan berlari](https://dalam.web.id/jejak-sejarah/masa-penuh-fitnah)
 📅 **Tanggal:** 27 Feb 2012
 
 [![Masa penuh fitnah: duduk lebih baik dari berdiri, berjalan, dan berlari](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/a8fe286ae8e91b7c.webp)](https://dalam.web.id/jejak-sejarah/masa-penuh-fitnah)
@@ -237,7 +273,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 27. [Memahami DNA Muhammadiyah - Teologi Al‑Ma’un Menjadi Aksi Nyata](https://dalam.web.id/jejak-sejarah/dna-muhammadiyah)
+### 31. [Memahami DNA Muhammadiyah - Teologi Al‑Ma’un Menjadi Aksi Nyata](https://dalam.web.id/jejak-sejarah/dna-muhammadiyah)
 📅 **Tanggal:** 20 Feb 2012
 
 [![Memahami DNA Muhammadiyah - Teologi Al‑Ma’un Menjadi Aksi Nyata](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5qs5PAM9LqpijkVlwLp2JsRJeWcOFmVZTriWjPGp2MRvhD5ievPzDPM019GsbPQRFvobISOR7GfJ2Qna8CqhyphenhyphenYCRC-r_bMBv1BvNHfzbsiYyOmGlAljb0naw8IJL4boIid3UDPTBbkZLuMSMR6hYFPXwN_F_v8vBhilfRgcHY2QTdD_kdst-Bac8ILd4/s2048/almaun.webp)](https://dalam.web.id/jejak-sejarah/dna-muhammadiyah)
@@ -246,7 +282,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 28. [Benarkah Muhammadiyah Tidak Bermazhab? Pahami Posisi Fikih yang Sebenarnya! 🧐](https://dalam.web.id/jejak-sejarah/posisi-muhammadiyah-terhadap-mazhab)
+### 32. [Benarkah Muhammadiyah Tidak Bermazhab? Pahami Posisi Fikih yang Sebenarnya! 🧐](https://dalam.web.id/jejak-sejarah/posisi-muhammadiyah-terhadap-mazhab)
 📅 **Tanggal:** 20 Feb 2012
 
 [![Benarkah Muhammadiyah Tidak Bermazhab? Pahami Posisi Fikih yang Sebenarnya! 🧐](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/posisi-muhammadiyah-terhadap-mazhab.html.webp)](https://dalam.web.id/jejak-sejarah/posisi-muhammadiyah-terhadap-mazhab)
@@ -255,7 +291,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 29. [Gerakan Filantropi Muhammadiyah untuk Kemanusiaan](https://dalam.web.id/jejak-sejarah/filantropi-muhammadiyah)
+### 33. [Gerakan Filantropi Muhammadiyah untuk Kemanusiaan](https://dalam.web.id/jejak-sejarah/filantropi-muhammadiyah)
 📅 **Tanggal:** 17 Feb 2012
 
 [![Gerakan Filantropi Muhammadiyah untuk Kemanusiaan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/filantropi-muhammadiyah.webp)](https://dalam.web.id/jejak-sejarah/filantropi-muhammadiyah)
@@ -264,7 +300,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 30. [Adab Menasihati di Depan Umum: Kapan Boleh dan Kenapa Sebaiknya Rahasia?](https://dalam.web.id/jejak-sejarah/adab-menasehati-publik)
+### 34. [Adab Menasihati di Depan Umum: Kapan Boleh dan Kenapa Sebaiknya Rahasia?](https://dalam.web.id/jejak-sejarah/adab-menasehati-publik)
 📅 **Tanggal:** 30 Jan 2012
 
 [![Adab Menasihati di Depan Umum: Kapan Boleh dan Kenapa Sebaiknya Rahasia?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/9ee73f328016efd3.webp)](https://dalam.web.id/jejak-sejarah/adab-menasehati-publik)
@@ -273,7 +309,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 31. [Queen Anne’s Revenge: Kisah La Concorde & Blackbeard](https://dalam.web.id/jejak-sejarah/queen-annes-revenge)
+### 35. [Queen Anne’s Revenge: Kisah La Concorde & Blackbeard](https://dalam.web.id/jejak-sejarah/queen-annes-revenge)
 📅 **Tanggal:** 21 Jan 2012
 
 [![Queen Anne’s Revenge: Kisah La Concorde & Blackbeard](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiY3ksXIHpzt-yBzIxp3kKyI1-z0BudgsyfW7TKC3-1PUY4S9yiZtkjxUb7Ny7-qnSM4QP6VPXmv7znA2HWkPUaJOW22y-F_-TVqp4-otHwMNDVWIg6HB5hBd-8_rnkK-M5Iq6Ufw3tzoX7FtkmbRg1gq9LWi17XSJGxqYujAYb-3ZDjbX16eEOmWDdSc/s1600/budak.webp)](https://dalam.web.id/jejak-sejarah/queen-annes-revenge)
@@ -282,7 +318,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 32. [Al-Isra: 36 - Amanah Indrawi dan Kritis di Era Banjir Informasi 💡](https://dalam.web.id/jejak-sejarah/amanah-indra-al-isra-36-kritis-berkemajuan)
+### 36. [Al-Isra: 36 - Amanah Indrawi dan Kritis di Era Banjir Informasi 💡](https://dalam.web.id/jejak-sejarah/amanah-indra-al-isra-36-kritis-berkemajuan)
 📅 **Tanggal:** 20 Agu 2011
 
 [![Al-Isra: 36 - Amanah Indrawi dan Kritis di Era Banjir Informasi 💡](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgj0DRTsuQtSp5coaM33h21pTewNZIHMpW9OBjoGLy5EmPd4xwU6A8lW_vVZIdCi35HSpI1CJh1zda116RoueD4NHQMZDs8WZcTalPYy1l6oAAT-DCW9vM5OBYMQh-LJiUhyphenhyphenGdklIgi6Obs8piozBj0VEJRUYatkPUCs8vha8Krea-iQLboiL_c2PMFo9Y/s1600/alisra36.webp)](https://dalam.web.id/jejak-sejarah/amanah-indra-al-isra-36-kritis-berkemajuan)
@@ -291,7 +327,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 33. [Bahaya Lisan dan Kunci Surga: Penjelasan Hadis Tirmidzi 2616 & Ibnu Majah 3973](https://dalam.web.id/jejak-sejarah/bahaya-lisan-hadis-tirmidzi-ibnu-majah)
+### 37. [Bahaya Lisan dan Kunci Surga: Penjelasan Hadis Tirmidzi 2616 & Ibnu Majah 3973](https://dalam.web.id/jejak-sejarah/bahaya-lisan-hadis-tirmidzi-ibnu-majah)
 📅 **Tanggal:** 4 Apr 2011
 
 [![Bahaya Lisan dan Kunci Surga: Penjelasan Hadis Tirmidzi 2616 & Ibnu Majah 3973](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiftl8g7HnPEps97jFiWzrFqeHidfKA9GUnsPG1UC56HND4VZTdTXH4k9vcSkyM37jjucr1Osf0tqzyh1Hc-5nKIKcRGqUpzNWHSdmKKP2VwkKT2a7eNQUVFP14TaapuloMy0-i9I0Ps1_522CRGYqz1ySk6CaLpN4ppCtHR-SSlKYX8F9y6Ptr_gZLGCI/s1600/1.webp)](https://dalam.web.id/jejak-sejarah/bahaya-lisan-hadis-tirmidzi-ibnu-majah)
@@ -300,7 +336,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 34. [Islam Bukan Agama Prasmanan: Dengar, Tunduk, dan Taat](https://dalam.web.id/jejak-sejarah/islam-bukan-prasmanan)
+### 38. [Islam Bukan Agama Prasmanan: Dengar, Tunduk, dan Taat](https://dalam.web.id/jejak-sejarah/islam-bukan-prasmanan)
 📅 **Tanggal:** 25 Mar 2011
 
 [![Islam Bukan Agama Prasmanan: Dengar, Tunduk, dan Taat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLNXBCbMwWC394F5kPvWvT9VktCOCjdJkG-ay00DriUFwJdvm_jb9VtS2nFhFS-REtip1_eLeo7L2dKakh-y2easBCrN3PBXnLWh4bq6gorYOtgfV-WIgiIDeHVYFsN0Tq3RfNdIKPVrcw73Um0JO55flWKM49WadIeJEszVDA1EJBGtA6m-kWBKcW6GU/s1600/1prasmanan.webp)](https://dalam.web.id/jejak-sejarah/islam-bukan-prasmanan)
@@ -309,7 +345,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 35. [Keutamaan Mendidik Anak Perempuan: Pelindung dari Neraka & Jaminan Surga](https://dalam.web.id/jejak-sejarah/keutamaan-mendidik-anak-perempuan)
+### 39. [Keutamaan Mendidik Anak Perempuan: Pelindung dari Neraka & Jaminan Surga](https://dalam.web.id/jejak-sejarah/keutamaan-mendidik-anak-perempuan)
 📅 **Tanggal:** 20 Mar 2011
 
 [![Keutamaan Mendidik Anak Perempuan: Pelindung dari Neraka & Jaminan Surga](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL5gPUo5zZAwqX_xdpIh_bRi4RQrzKAzBEP15TfZTxan-abkUCjm1-pn5ubWfaqGa4pvVuFi7blVR2scwTLs6NKrOsCvCY4lNV014b18ovwa4jvPb_IGyAc41FQZUlPQfCl9mJUbVU5LXftmPiq0tFm6O-lblPn_BHYbtGAFDFhRJn3iN9fW-9CWtubVY/s1600/1anakperempuan.webp)](https://dalam.web.id/jejak-sejarah/keutamaan-mendidik-anak-perempuan)
@@ -318,7 +354,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 36. [Rahasia Pola Tidur Nabi & Sains Modern: Panduan Istirahat Optimal](https://dalam.web.id/jejak-sejarah/pola-tidur-nabi-sains)
+### 40. [Rahasia Pola Tidur Nabi & Sains Modern: Panduan Istirahat Optimal](https://dalam.web.id/jejak-sejarah/pola-tidur-nabi-sains)
 📅 **Tanggal:** 3 Feb 2011
 
 [![Rahasia Pola Tidur Nabi & Sains Modern: Panduan Istirahat Optimal](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/12e1068ce7be1fb8.webp)](https://dalam.web.id/jejak-sejarah/pola-tidur-nabi-sains)
@@ -327,7 +363,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 37. [Panduan Lengkap Shalat Lail (Tahajjud, Witir, Tarawih): Tata Cara dan Keutamaannya](https://dalam.web.id/jejak-sejarah/panduan-lengkap-shalat-lail)
+### 41. [Panduan Lengkap Shalat Lail (Tahajjud, Witir, Tarawih): Tata Cara dan Keutamaannya](https://dalam.web.id/jejak-sejarah/panduan-lengkap-shalat-lail)
 📅 **Tanggal:** 20 Des 2010
 
 [![Panduan Lengkap Shalat Lail (Tahajjud, Witir, Tarawih): Tata Cara dan Keutamaannya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/3c36744d50080daa.webp)](https://dalam.web.id/jejak-sejarah/panduan-lengkap-shalat-lail)
@@ -336,7 +372,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 38. [Ekspedisi Ifriqiyah Tunisia, 27 H / 647 M](https://dalam.web.id/jejak-sejarah/ekspedisi-ifriqiyah)
+### 42. [Ekspedisi Ifriqiyah Tunisia, 27 H / 647 M](https://dalam.web.id/jejak-sejarah/ekspedisi-ifriqiyah)
 📅 **Tanggal:** 23 Okt 2010
 
 [![Ekspedisi Ifriqiyah Tunisia, 27 H / 647 M](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggxcNQ2PToEj94C-r6gDcgRx7SQ6oJG_CK5hz5PxRMRrkIrXxPk49SHnZhYeB7AAaNH2AZ5qFFA7HM8qiRoyn2hAvxAcIwcVA5NLm6a8onprqfvH-aoPhoY6QjEZBYCJR4_pANzfu3D34AE8sC1pa8qvatflW8nOz52e2FOUt-k4J3DmosGGtjRib811k/s1600/Ekspedisi-Ifriqiyah.webp)](https://dalam.web.id/jejak-sejarah/ekspedisi-ifriqiyah)
@@ -345,7 +381,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 39. [Wajah Asli Balikpapan 1900: Kampung dan Kota Minyak](https://dalam.web.id/jejak-sejarah/balikpapan-1900-wajah-asli)
+### 43. [Wajah Asli Balikpapan 1900: Kampung dan Kota Minyak](https://dalam.web.id/jejak-sejarah/balikpapan-1900-wajah-asli)
 📅 **Tanggal:** 20 Jun 2010
 
 [![Wajah Asli Balikpapan 1900: Kampung dan Kota Minyak](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx-QIRJ8rlcufFt3y_AFmaf63aL7y0SyypZKFffjtiY9ukciIsMQGOh3H_JbjmsRx0BC31bG3x1IQeCezMNwecadMHfahyl8bFT7tkFVvbtoNiHgkjb42iSL44qR_1zh0-BHNiFTxQ_Om_QRMWJyHBTh0AobnnZxeDUNJs-NpSbKXocNLRjLG-ndAv63Y/s1600/bpb1900.webp)](https://dalam.web.id/jejak-sejarah/balikpapan-1900-wajah-asli)
@@ -354,7 +390,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 40. [Kisah Perjanjian Madinah & Persiapan Perang Badar](https://dalam.web.id/jejak-sejarah/perjanjian-madinah)
+### 44. [Kisah Perjanjian Madinah & Persiapan Perang Badar](https://dalam.web.id/jejak-sejarah/perjanjian-madinah)
 📅 **Tanggal:** 16 Mei 2010
 
 [![Kisah Perjanjian Madinah & Persiapan Perang Badar](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjq_LFY-Wuw5E1mxWJTil_lN04tITWx9OO8HkzkIqoirL1sEsVanoyyuQp1MSN9SP7Td6iDCY_4SPlb4iql_ULA-6OqRzLfoeFGBWaRtCg3SeO-NBK90MIDKE4IbEYe4c2HQRyo2w3bth9x5b9vHr6nrZxW7W2pGwmNVCaBkD9WI8Q6FvtPI7vuzCCYHV0/s1600/perjanjian-madinah.webp)](https://dalam.web.id/jejak-sejarah/perjanjian-madinah)
@@ -363,7 +399,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 41. [Kisah Utsman bin Affan: Khalifah Dermawan Pemilik Dua Cahaya](https://dalam.web.id/jejak-sejarah/utsman-bin-affan)
+### 45. [Kisah Utsman bin Affan: Khalifah Dermawan Pemilik Dua Cahaya](https://dalam.web.id/jejak-sejarah/utsman-bin-affan)
 📅 **Tanggal:** 14 Mei 2010
 
 [![Kisah Utsman bin Affan: Khalifah Dermawan Pemilik Dua Cahaya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZfz35_dKKXt_vzBRBy_nqLNXbFh2od5z_YT2aPyBJy5iij7eLHvZMayUis50-7xQI0dJlF7eht8IJml4E1KEjEpp23tIyJ-mh4fscgSQV07jK4tEXc72MnfoC-Re-H_O05oDOkr1wtT6ZFFGbSAUzHqvjFcRZNT55MUj4hTyeEjsC4EQOvWnNujlmroo/s1600/UtsmanbinAffan.webp)](https://dalam.web.id/jejak-sejarah/utsman-bin-affan)
@@ -372,7 +408,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 42. [Sejarah Kerajaan Seljuk - Dari Suku Nomaden ke Kekaisaran](https://dalam.web.id/jejak-sejarah/sejarah-kerajaan-seljuk)
+### 46. [Sejarah Kerajaan Seljuk - Dari Suku Nomaden ke Kekaisaran](https://dalam.web.id/jejak-sejarah/sejarah-kerajaan-seljuk)
 📅 **Tanggal:** 20 Mar 2010
 
 [![Sejarah Kerajaan Seljuk - Dari Suku Nomaden ke Kekaisaran](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgloIv3ai1cT1lE4uU7AEYq2NKHNBJTXIECDtjw-_IQ_pio2yXeRAi99Wuj_fnv3xf4oDuet-I5Vx12UbNiZqMKtzVq36SlXhkDRtTw2j4uvdfAcp3vb5Qm4eqzDgjnPwTjuDEu01rSeEvDqufJcgExovHxv3_92iEsgqYj3fHjN0EgI3o1s-mKFq9NL7c/s1600/Seljuk.webp)](https://dalam.web.id/jejak-sejarah/sejarah-kerajaan-seljuk)
@@ -381,7 +417,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 43. [Kesultanan Utsmaniyah: Dari Beylik Kecil di Anatolia hingga Kekuatan Lintas Benua](https://dalam.web.id/jejak-sejarah/kesultanan-utsmaniyah)
+### 47. [Kesultanan Utsmaniyah: Dari Beylik Kecil di Anatolia hingga Kekuatan Lintas Benua](https://dalam.web.id/jejak-sejarah/kesultanan-utsmaniyah)
 📅 **Tanggal:** 20 Mar 2010
 
 [![Kesultanan Utsmaniyah: Dari Beylik Kecil di Anatolia hingga Kekuatan Lintas Benua](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhG8mnUsEBgtAq57IXoe89E3mXdjBNTo-ueIxu7v71Kj7Y1MFMQOrsD0xGnDAfIEB-SgTKxowq0mGZyrFHLtZ7jSbhNDC4taxwoQudCw2_KKh3gcL5AN-oJvdn4rdS1o5EebZFUtrJk5zTe9uuWxBdp2ofqq_r-Hp7riBfGCNdOYQoegg3p4YFsJo7MP2I/s1600/Utsmaniyah.webp)](https://dalam.web.id/jejak-sejarah/kesultanan-utsmaniyah)
@@ -390,7 +426,7 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-### 44. [Keajaiban Istighfar: Kunci Sederhana Pembuka Pintu Rezeki](https://dalam.web.id/jejak-sejarah/istighfar-kunci-rezeki)
+### 48. [Keajaiban Istighfar: Kunci Sederhana Pembuka Pintu Rezeki](https://dalam.web.id/jejak-sejarah/istighfar-kunci-rezeki)
 📅 **Tanggal:** 20 Mar 2010
 
 [![Keajaiban Istighfar: Kunci Sederhana Pembuka Pintu Rezeki](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7hAEqKZNITVXEMt-4OuOjcvhmQr5jWjFzIJYs4kchKpWs-YoDZtJYXPVzpOmjbrbDOnznK0JLCWjkA5XpdowijuTYFEjKE_VAJzFFzrxDrBR6GHwgwlmXaN0PCO0j1y1tJIZkCqABN8REOkuLeXQN_bN-uxWmrwQ4CDWfwytapFfsXsJ8qEMqFunJJ58/s16000/Istighfar.webp)](https://dalam.web.id/jejak-sejarah/istighfar-kunci-rezeki)
@@ -399,4 +435,4 @@ Kumpulan artikel **Jejak Sejarah** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 2/10/2026, 19.03.08*
+*Diperbarui otomatis pada: 2/10/2026, 23.37.10*
