@@ -1,9 +1,45 @@
 # Opini Sosial
 
 Kumpulan artikel **Opini Sosial** di Layar Kosong.
-*Total saat ini: 16 artikel*
+*Total saat ini: 20 artikel*
 
-### 1. [Sabar dalam Rumah Tangga: Kisah Umar bin Khattab dan Hikmah Besar di Baliknya](https://dalam.web.id/opini-sosial/sabar-dalam-rumah-tangga)
+### 1. [Ide Kreatif Satlantas Grobogan Edukasi Para Pengendara](https://dalam.web.id/opini-sosial/kreativitas-satlantas-grobogan)
+📅 **Tanggal:** 16 Des 2011
+
+[![Ide Kreatif Satlantas Grobogan Edukasi Para Pengendara](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjR__hBkM2oCvdPN6hm_8-zgrt_uMvEFzG5gsiJd-XNZvHO_32eyVAXdvLGCeYmVhfKrF9Udfk_g-BhyJK1HvWq-LGHlK3NEg5aGg1EE-jKBpOrL4ItGACnhjexfmsdSjT01gUoi52TKwzs/s1600/1779778_696607060361435_964018863_n.webp)](https://dalam.web.id/opini-sosial/kreativitas-satlantas-grobogan)
+
+> Menilik kembali momen unik pada 29 Januari 2014, ketika jajaran Satlantas Grobogan menggunakan cara super kreatif dan jenaka untuk mengedukasi pengendara.
+
+---
+
+### 2. [Pentingnya Menjalankan Rencana di Era Digital: Prioritas & Produktivitas](https://dalam.web.id/opini-sosial/menjalankan-rencana)
+📅 **Tanggal:** 9 Des 2011
+
+[![Pentingnya Menjalankan Rencana di Era Digital: Prioritas & Produktivitas](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh49IbwTVMG3oKUQpzcWsqj0KoQv_kxfMBXfW1y82xwiDWNcxqKCabotR43t6GlWmjk8fpLHCwJUM8dQd489Iu-UE036k9srmw0OdhYoOiW2-Vrf9LUOF9-Rz4_MTmSUyW0zvyJhfNVhQE1/s1600/tumblr_mrerv3IRsz1qa5bf5o1_500.webp)](https://dalam.web.id/opini-sosial/menjalankan-rencana)
+
+> Di era digital, eksekusi rencana adalah kunci keberhasilan. Pelajari strategi memprioritaskan tugas, mengatasi distraksi, dan meningkatkan produktivitas kerja Anda dengan panduan lengkap ini.
+
+---
+
+### 3. [Polemik Sayyidina dalam Shalawat: Antara Ta'zhim dan Ta'abbudi](https://dalam.web.id/opini-sosial/polemik-sayyidina-shalawat)
+📅 **Tanggal:** 7 Jul 2011
+
+[![Polemik Sayyidina dalam Shalawat: Antara Ta'zhim dan Ta'abbudi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/622e120b7c667f8e.webp)](https://dalam.web.id/opini-sosial/polemik-sayyidina-shalawat)
+
+> Mengurai polemik abadi penambahan lafal Sayyidina dalam bacaan shalawat. Artikel ini membahas dalil, alasan ta’zhim, dan alasan ta’abbudi (ittiba’) dari kedua golongan Muslim.
+
+---
+
+### 4. [Kalau Itu Aib, Maka Tutuplah](https://dalam.web.id/opini-sosial/kalau-itu-aib-maka-tutuplah)
+📅 **Tanggal:** 4 Mei 2011
+
+[![Kalau Itu Aib, Maka Tutuplah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqs7-hJQy1DbMBKcmjlJ6-yJ7FoHQRqyDQ98wRuM8ntVULKe3yjbWDa34SOYEBwIIaFEZy0sE3I1CWLIDOUMjW6NBr4jKmCOSXfPE-mol-XICxICv3R8IGeuJoCNeJD3eDF5BSvQqSsHFi5BlwwkAYyOcpho7Vo9Fx3akdB_8w8PPhqHiWqCJuT3h0mdU/s1600/aib1.jpg.webp)](https://dalam.web.id/opini-sosial/kalau-itu-aib-maka-tutuplah)
+
+> Kalau itu aib, maka tutuplah. Pelajaran introspeksi dari hadits Rasulullah: jangan sibuk mencari kesalahan orang lain, tapi perbaiki aib diri sendiri. Lengkap dengan penjelasan, ilustrasi, dan nasihat praktis sehari-hari.
+
+---
+
+### 5. [Sabar dalam Rumah Tangga: Kisah Umar bin Khattab dan Hikmah Besar di Baliknya](https://dalam.web.id/opini-sosial/sabar-dalam-rumah-tangga)
 📅 **Tanggal:** 10 Apr 2011
 
 [![Sabar dalam Rumah Tangga: Kisah Umar bin Khattab dan Hikmah Besar di Baliknya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigCQvq3jLk-SmliTP92xRXqaOwsCNs5rrYpglPP5_do9XXZt3X1SCAURJd5hNbA9AiccWRGtZHkmLy4gGzRNc8cyS8tVHR1YYodKLPxO2JQKIMptwKYcqYYfTNiO3xJBhjxOGVif9y92W7d32N-UnYdwZs9vN37sUsYcu2OOxYMTOP_HYuae73IYyfCLQ/s1600/sabaristri.webp)](https://dalam.web.id/opini-sosial/sabar-dalam-rumah-tangga)
@@ -12,7 +48,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 2. [Ulasan: Saat Anak Menjadi Ujian - Perspektif Parenting Islami](https://dalam.web.id/opini-sosial/saat-anak-menjadi-ujian-ulasan)
+### 6. [Ulasan: Saat Anak Menjadi Ujian - Perspektif Parenting Islami](https://dalam.web.id/opini-sosial/saat-anak-menjadi-ujian-ulasan)
 📅 **Tanggal:** 8 Apr 2011
 
 [![Ulasan: Saat Anak Menjadi Ujian - Perspektif Parenting Islami](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihIAYuW-c_NkjA3LmAZI_S39N1kBQ_Uwr84fCdZJ1bRLkYqdkOEfuCDVvoTcgbvRbgihmeO0BpTZ1tg_zUKyEHDa6ZltyDZxmsEfP3MIc76YIQ7Y2t8UOI3U1R7cVeCbmzwb-Q3zySoWuuRMHSbYXMLqOSEeqxG7NFt18_MkFN1icRfVMJCEF-9ZY8iHc/s1600/anak.webp)](https://dalam.web.id/opini-sosial/saat-anak-menjadi-ujian-ulasan)
@@ -21,7 +57,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 3. [RIP Dilarang? ❌ Pencerahan Hukum Mengucapkan "Rest In Peace" Menurut Islam](https://dalam.web.id/opini-sosial/hukum-mengucapkan-rip)
+### 7. [RIP Dilarang? ❌ Pencerahan Hukum Mengucapkan "Rest In Peace" Menurut Islam](https://dalam.web.id/opini-sosial/hukum-mengucapkan-rip)
 📅 **Tanggal:** 21 Mar 2011
 
 [![RIP Dilarang? ❌ Pencerahan Hukum Mengucapkan "Rest In Peace" Menurut Islam](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8tabLOwtODFBDQIzetDcF6oY5UE3ON8PueYWa8kgwPqMSOyYNYW9DE4XLkvGlf46fMJdBVS28Bs_vC2D8C8wDGtQytiQKemydizmsBEYiYJcB691YrLeOJK4xzbTz22KdKBrWLnjiQzRH4g-eKf8ymR5jGmXzlG0ZAc1zp4xCSVDRddcZOn1X6hoMiSc/s1600/rip.webp)](https://dalam.web.id/opini-sosial/hukum-mengucapkan-rip)
@@ -30,7 +66,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 4. [Apa yang Keliru dari Pendidikan Indonesia? Jawabannya Bukan 'Uang'](https://dalam.web.id/opini-sosial/masalah-pendidikan-indonesia)
+### 8. [Apa yang Keliru dari Pendidikan Indonesia? Jawabannya Bukan 'Uang'](https://dalam.web.id/opini-sosial/masalah-pendidikan-indonesia)
 📅 **Tanggal:** 27 Okt 2010
 
 [![Apa yang Keliru dari Pendidikan Indonesia? Jawabannya Bukan 'Uang'](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgISbH7PLdYvWe3TCMeMwoB48v-SWm_hAuyam-vCCCmlkq_w5J-2SagGNru-4l6RWONPIkeBFunLrOWasotRstk6g5LbjqtmBSY4wjL-_L4vbqxaBYd-Bo5u82Xig6WwcBka5ccQh3m2vpbJCZj-NTpfD9Gu6aRgWThCGlHyN8pJG6OW_-QK-OrgV7dvtI/s1600/belajarmengajar.webp)](https://dalam.web.id/opini-sosial/masalah-pendidikan-indonesia)
@@ -39,7 +75,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 5. [Kejujuran: Pondasi Bisnis yang Berkah](https://dalam.web.id/opini-sosial/kejujuran-bisnis)
+### 9. [Kejujuran: Pondasi Bisnis yang Berkah](https://dalam.web.id/opini-sosial/kejujuran-bisnis)
 📅 **Tanggal:** 16 Okt 2010
 
 [![Kejujuran: Pondasi Bisnis yang Berkah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzwLoRDwZlC0AaGsO4QHO7PjdnR2QF9Px33NkbQL4tx0SjKUyJnJAi7F-zx3hPK5Bai0nZ6FBbBCwFGiqaETWlElV4I6nYd7Z4kvhsU4Y9t5XNFzq0_XZ_a7ZKgmxzlf0ryQG4eunBvFvlpAM8yac564k1_5UuiBTcIeF7Hk-mhtVVC_yB9PxrZBfiylM/s16000/n1.webp)](https://dalam.web.id/opini-sosial/kejujuran-bisnis)
@@ -48,7 +84,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 6. [POAC dan perencanaan partisipatif: pondasi organisasi yang sehat](https://dalam.web.id/opini-sosial/poac-perencanaan-partisipatif)
+### 10. [POAC dan perencanaan partisipatif: pondasi organisasi yang sehat](https://dalam.web.id/opini-sosial/poac-perencanaan-partisipatif)
 📅 **Tanggal:** 9 Okt 2010
 
 [![POAC dan perencanaan partisipatif: pondasi organisasi yang sehat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi54eXubNn7ZUI1o_7_9rs0S5ZTo_gueeZ0ZZEb1gYZEqniNSG-lmwd7oag4M9p46c3ezIIQRN1Wgw8AuvXPJ0GJrE40BMVXGPC6UWtW_di8EIw6g2acUJMv6A90ev5bksibELLvcBl7Ulv/s1600/swot-and-poac-18-638.webp)](https://dalam.web.id/opini-sosial/poac-perencanaan-partisipatif)
@@ -57,7 +93,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 7. [UANG alias DUIT - Refleksi tentang Kuasa, Godaan, dan Tanggung Jawab 💰](https://dalam.web.id/opini-sosial/uang-alias-duit)
+### 11. [UANG alias DUIT - Refleksi tentang Kuasa, Godaan, dan Tanggung Jawab 💰](https://dalam.web.id/opini-sosial/uang-alias-duit)
 📅 **Tanggal:** 20 Agu 2010
 
 [![UANG alias DUIT - Refleksi tentang Kuasa, Godaan, dan Tanggung Jawab 💰](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx-h4xLPGHGovGego6XKia77MkfbZ0PFkYn0q7Dt1QhTLB1N-pLMH9b6U5IKMV25QFwRJCpPidkV-eVCVTaztXoz2T1BvtoPP-LgkKG731uwl6m9rOZmInDOklGN2rIAibj4JAlOjxszDo/s320/KATALOG+UANG+KUNO+INDONESIA+KUKI+2015+SOFT+COVER+DEPAN.webp)](https://dalam.web.id/opini-sosial/uang-alias-duit)
@@ -66,7 +102,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 8. [Memilih Golput - Alasan Teknis, Psikologis, dan Ideologis](https://dalam.web.id/opini-sosial/memilih-golput)
+### 12. [Memilih Golput - Alasan Teknis, Psikologis, dan Ideologis](https://dalam.web.id/opini-sosial/memilih-golput)
 📅 **Tanggal:** 2 Agu 2010
 
 [![Memilih Golput - Alasan Teknis, Psikologis, dan Ideologis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifuF46Qf42v1QkoijZo-SZGZbp7Fs_LyJ0KKwWfzoRK3NOvdKr_KcGZmdebwJppv0jH0YIVlOpg7I7ijZJVc_iHllnrfNxfwqq9nbBGt71qG0E3ZCob_bRJLaBPUsFTXcyhCAkCkeNPiLb/s320/golput.webp)](https://dalam.web.id/opini-sosial/memilih-golput)
@@ -75,7 +111,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 9. [Integritas Dimulai dari Lisan: Bahaya Bohong dalam Candaan](https://dalam.web.id/opini-sosial/integritas-lisan)
+### 13. [Integritas Dimulai dari Lisan: Bahaya Bohong dalam Candaan](https://dalam.web.id/opini-sosial/integritas-lisan)
 📅 **Tanggal:** 29 Jul 2010
 
 [![Integritas Dimulai dari Lisan: Bahaya Bohong dalam Candaan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtV2g0Dg2_flMSf-W-izkP5bszLUdWXYwhjskC_riZ61noDrMe8U2K598kfAGO0zZGZyEG-v87LQcnW-zsS2XyrwT_GAZIYOvxyIerqXfs0bUbLQ9OqYZJ3JZlnHdrIJSzQsEl8fIaXL9OkobmBXCX47emAB5mwgE_2194PRpffq_ZbbMiQwIpvOK85YE/s600/janganbohong1.jpg.webp)](https://dalam.web.id/opini-sosial/integritas-lisan)
@@ -84,7 +120,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 10. [Saat Kekuasaan Jadi Dagangan Dunia - Renungan Akhir Zaman](https://dalam.web.id/opini-sosial/kekuasaan-jadi-dagangan)
+### 14. [Saat Kekuasaan Jadi Dagangan Dunia - Renungan Akhir Zaman](https://dalam.web.id/opini-sosial/kekuasaan-jadi-dagangan)
 📅 **Tanggal:** 29 Jul 2010
 
 [![Saat Kekuasaan Jadi Dagangan Dunia - Renungan Akhir Zaman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHPp8kJrlUlPdWH2NWwmbv4lER1ypBFsgo4kIYQdneS_mOAfowabjaPiPQ1MVlkhvw9e7rjoXBgFaGHUcE4QAeQ4uHKR8_-dp1JxyCUGrf9_6BMnMTVoifcFzRM17DSTMU4D7yhVAOMzeAdtOBe0pRXl96hZ9QgdXp1-3rgCDfBNPhRPrq6i2bOGVWJKM/s1600/bukanahlinya.jpg.webp)](https://dalam.web.id/opini-sosial/kekuasaan-jadi-dagangan)
@@ -93,7 +129,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 11. [Mendadak "Miskin" Demi Sekolah: Fenomena SKTM dipertanyakan](https://dalam.web.id/opini-sosial/sktm-mendadak-miskin)
+### 15. [Mendadak "Miskin" Demi Sekolah: Fenomena SKTM dipertanyakan](https://dalam.web.id/opini-sosial/sktm-mendadak-miskin)
 📅 **Tanggal:** 20 Jul 2010
 
 [![Mendadak "Miskin" Demi Sekolah: Fenomena SKTM dipertanyakan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/4df155c5f947a4ce.webp)](https://dalam.web.id/opini-sosial/sktm-mendadak-miskin)
@@ -102,7 +138,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 12. [Kasih Ibu Sepanjang Masa - Potret di Kediri Saat Senja](https://dalam.web.id/opini-sosial/kasih-ibu-kediri)
+### 16. [Kasih Ibu Sepanjang Masa - Potret di Kediri Saat Senja](https://dalam.web.id/opini-sosial/kasih-ibu-kediri)
 📅 **Tanggal:** 20 Jul 2010
 
 [![Kasih Ibu Sepanjang Masa - Potret di Kediri Saat Senja](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8wHwgVuqG8MVFGKc_qVmrZsU-TmHmqvOaXLP8geDJ0dy80G1O2kCQIv-GS7ralx8DazPur7B99DR2GCHtUathqnw7t0WDNCv5Vlub5sM0YcWbW_l417_x_p11u5voghm3kYiv7CqGMHnR/s1600/112.webp)](https://dalam.web.id/opini-sosial/kasih-ibu-kediri)
@@ -111,7 +147,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 13. [Perniagaan Paling Jitu: Ketika Tuhan Menjadi Mitra Bisnis Anda](https://dalam.web.id/opini-sosial/perniagaan-paling-jitu)
+### 17. [Perniagaan Paling Jitu: Ketika Tuhan Menjadi Mitra Bisnis Anda](https://dalam.web.id/opini-sosial/perniagaan-paling-jitu)
 📅 **Tanggal:** 20 Jul 2010
 
 [![Perniagaan Paling Jitu: Ketika Tuhan Menjadi Mitra Bisnis Anda](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_aQWB5utoOmC_7nHezWbutqsQVHdLSjFDK-tUeGvIjnmRf5BVa5m4kVS9DAeNs6WI-iuCrQ4r7vanoD1Mf0uaMm65OB5Jjjc2TXEtrjdDOIflNifi4PW_3yuS9QykJYdedthmjpuz-53J6aS442rYHWtJuzGyZfsfeLqLQIRfyp8omRkJ_cPrEplJ6Bw/s16000/Fathir29-30.webp)](https://dalam.web.id/opini-sosial/perniagaan-paling-jitu)
@@ -120,7 +156,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 14. [Menurunnya Kemampuan Kognitif di Era Media Sosial](https://dalam.web.id/opini-sosial/penurunan-kognitif)
+### 18. [Menurunnya Kemampuan Kognitif di Era Media Sosial](https://dalam.web.id/opini-sosial/penurunan-kognitif)
 📅 **Tanggal:** 6 Jul 2010
 
 [![Menurunnya Kemampuan Kognitif di Era Media Sosial](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/d2f0ef9c2ddbdfa5.webp)](https://dalam.web.id/opini-sosial/penurunan-kognitif)
@@ -129,7 +165,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 15. [Belajar Kapanpun Dimanapun – Pesan Imam Syafi'i tentang Pendidikan](https://dalam.web.id/opini-sosial/pesan-imam-syafii-belajar)
+### 19. [Belajar Kapanpun Dimanapun – Pesan Imam Syafi'i tentang Pendidikan](https://dalam.web.id/opini-sosial/pesan-imam-syafii-belajar)
 📅 **Tanggal:** 20 Mar 2010
 
 [![Belajar Kapanpun Dimanapun – Pesan Imam Syafi'i tentang Pendidikan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-mjzkKPNidknfqZPUIUU1Arvp5aUgQqC8cBGb8jEa6MhfbRzLxCCvjHkP-ihHcpjU6LD7RnsjU6kUiZoRopc_BVFDp9oGuJzmb7FPzs9YwRHpKPnwmQFhiVlBnAQzNlJsHo7RuS_artTEHiaAXrRbzJGm6h_8qhPWUadG4toidZPt5QpDiZG-omlIbVg/s1600/belajar.webp)](https://dalam.web.id/opini-sosial/pesan-imam-syafii-belajar)
@@ -138,7 +174,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 16. [Bahaya Sikap Oportunis dalam Institusi: Mengapa Kebenaran Jadi Korban?](https://dalam.web.id/opini-sosial/bahaya-penjilat-dalam-institusi)
+### 20. [Bahaya Sikap Oportunis dalam Institusi: Mengapa Kebenaran Jadi Korban?](https://dalam.web.id/opini-sosial/bahaya-penjilat-dalam-institusi)
 📅 **Tanggal:** 20 Feb 2010
 
 [![Bahaya Sikap Oportunis dalam Institusi: Mengapa Kebenaran Jadi Korban?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6qsVp5sUeTO4PMwdIsPMUMNSix5f6t6T46JAYNtCZFvidBGWpfFoBl1Wij4lCVGnbTaixzsNQSBz51N2eJ67JTvSRmgC1_EZ4-Ex5vZCU-E8iYGqRna3qu3UdvqE5FP9Hy7LZsSdHnxfemtFemkr6AmNJ-t8ta83XxT2QOKaFN25RTKV_sgpAyTpqXb0/s1600/1.webp)](https://dalam.web.id/opini-sosial/bahaya-penjilat-dalam-institusi)
@@ -147,4 +183,4 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 2/10/2026, 07.26.24*
+*Diperbarui otomatis pada: 2/10/2026, 07.33.31*
