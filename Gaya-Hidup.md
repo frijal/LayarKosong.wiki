@@ -1,9 +1,45 @@
 # Gaya Hidup
 
 Kumpulan artikel **Gaya Hidup** di Layar Kosong.
-*Total saat ini: 12 artikel*
+*Total saat ini: 16 artikel*
 
-### 1. [Hidup Bukan Sekedar Eksistensi, Tapi Pengabdian](https://dalam.web.id/gaya-hidup/hidup-bukan-sekedar-eksistensi-tapi-pengabdian)
+### 1. [Ngopi Sek Ben Ra Edan: Menjaga Waras dengan Segelas Kopi](https://dalam.web.id/gaya-hidup/ngopi-ben-ra-edan)
+📅 **Tanggal:** 16 Mei 2012
+
+[![Ngopi Sek Ben Ra Edan: Menjaga Waras dengan Segelas Kopi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqkfbd27HXDClCRcWYmjs50mBTQB0ex25NGRfBMvo20AkuoHPYdPxVPh1AszufmQOp1gIhbw8Rq1H5h4p-RguzJyt7dgia3Y4_egFQgkG8G07u4P09npCah_L4D0CueHG8V9dHYl0CWRRx/s1600/ngopi-sek-ben-ra-edan-727198.webp)](https://dalam.web.id/gaya-hidup/ngopi-ben-ra-edan)
+
+> Ternyata sudah dua hari belum ngopi rasanya ada yang kurang. Ayo gabung ngopi sek ben ra edan! Temukan alasan kenapa kopi jadi penyelamat rutinitasmu.
+
+---
+
+### 2. [Menjaga Pencernaan Tetap Sehat dan Lancar](https://dalam.web.id/gaya-hidup/rangkuman-akhir-pencernaan-sehat)
+📅 **Tanggal:** 9 Mei 2012
+
+[![Menjaga Pencernaan Tetap Sehat dan Lancar](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/2f9be43d35d912b7.webp)](https://dalam.web.id/gaya-hidup/rangkuman-akhir-pencernaan-sehat)
+
+> Rangkuman lengkap panduan pencernaan sehat — mulai dari asupan serat, pengaruh dairy, pilihan susu non-dairy, hingga gaya hidup yang mendukung kesehatan usus.
+
+---
+
+### 3. [Angkringan Jogja: Pesona Kuliner Malam yang Melegenda](https://dalam.web.id/gaya-hidup/angkringan-jogja)
+📅 **Tanggal:** 28 Apr 2012
+
+[![Angkringan Jogja: Pesona Kuliner Malam yang Melegenda](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLNoFBzPv6IPbZz9UCt9pl6yvP-SFvUIXuKZx_YvSWgfhujAZtl0eJ1uh4mTOghGA7zLDd9r3zgxPxTj8brV8uJg4hb3505IqPqDA2kfVJEOhsMNvYY-wKbDajGRPZVYXLVUvyjJSyOFz8/s800/wpid-DSC_2991.webp)](https://dalam.web.id/gaya-hidup/angkringan-jogja)
+
+> daya tarik angkringan Jogja yang melegenda. Temukan ragam menu khas seperti nasi kucing dan sate telur puyuh hingga budaya kejujurannya.
+
+---
+
+### 4. [Apa Itu Tajdid? Makna Pembaruan dan Purifikasi dalam Islam](https://dalam.web.id/gaya-hidup/apa-itu-tajdid)
+📅 **Tanggal:** 22 Apr 2012
+
+[![Apa Itu Tajdid? Makna Pembaruan dan Purifikasi dalam Islam](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioxcx11fwWs0hp42CqU3ZstSufbEFE-57QqR_A2Tkz0N0SCgwHI89OXbpfkUOpzf4BSUywuoQaGYEU4h3OtmNUdvf9CUJWwG4I2ra4m65KrV5zU0laJsfYVlsa2aoENH4ZAK41l6ufLwzhZRKgIMQu12qk1Zwg7u6IvXcJwsOSxKtktjicii05l3kDpSU/s1600/hasil_horizontal_0.webp)](https://dalam.web.id/gaya-hidup/apa-itu-tajdid)
+
+> Pahami makna sejati dari tajdid dalam Islam. Bukan sekadar pembaruan biasa, melainkan upaya memurnikan akidah sekaligus memajukan peradaban modern kita.
+
+---
+
+### 5. [Hidup Bukan Sekedar Eksistensi, Tapi Pengabdian](https://dalam.web.id/gaya-hidup/hidup-bukan-sekedar-eksistensi-tapi-pengabdian)
 📅 **Tanggal:** 6 Jan 2012
 
 [![Hidup Bukan Sekedar Eksistensi, Tapi Pengabdian](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/efbaccdf3512b96.webp)](https://dalam.web.id/gaya-hidup/hidup-bukan-sekedar-eksistensi-tapi-pengabdian)
@@ -12,7 +48,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 2. [Mengapa Tidak Buang Air Besar Setiap Hari? Penjelasan & Solusi](https://dalam.web.id/gaya-hidup/tidak-boker-tiap-hari)
+### 6. [Mengapa Tidak Buang Air Besar Setiap Hari? Penjelasan & Solusi](https://dalam.web.id/gaya-hidup/tidak-boker-tiap-hari)
 📅 **Tanggal:** 2 Des 2011
 
 [![Mengapa Tidak Buang Air Besar Setiap Hari? Penjelasan & Solusi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/10c8ab49de1ba96f.webp)](https://dalam.web.id/gaya-hidup/tidak-boker-tiap-hari)
@@ -21,7 +57,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 3. [4 Tanda Tubuh Butuh "Reset" (Bukan Detox Racun!)](https://dalam.web.id/gaya-hidup/tubuh-butuh-reset)
+### 7. [4 Tanda Tubuh Butuh "Reset" (Bukan Detox Racun!)](https://dalam.web.id/gaya-hidup/tubuh-butuh-reset)
 📅 **Tanggal:** 24 Sep 2011
 
 [![4 Tanda Tubuh Butuh "Reset" (Bukan Detox Racun!)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/tubuh-butuh-reset.webp)](https://dalam.web.id/gaya-hidup/tubuh-butuh-reset)
@@ -30,7 +66,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 4. [Bahaya Marah: Tinjauan Lengkap Islam dan Medis](https://dalam.web.id/gaya-hidup/bahaya-marah-islam-medis)
+### 8. [Bahaya Marah: Tinjauan Lengkap Islam dan Medis](https://dalam.web.id/gaya-hidup/bahaya-marah-islam-medis)
 📅 **Tanggal:** 28 Apr 2011
 
 [![Bahaya Marah: Tinjauan Lengkap Islam dan Medis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/bahayamarah.webp)](https://dalam.web.id/gaya-hidup/bahaya-marah-islam-medis)
@@ -39,7 +75,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 5. [Gaya Hijab Saat Berkendara Motor: Perbandingan dan Tips Aman](https://dalam.web.id/gaya-hidup/gaya-hijab-berkendara-motor)
+### 9. [Gaya Hijab Saat Berkendara Motor: Perbandingan dan Tips Aman](https://dalam.web.id/gaya-hidup/gaya-hijab-berkendara-motor)
 📅 **Tanggal:** 20 Apr 2011
 
 [![Gaya Hijab Saat Berkendara Motor: Perbandingan dan Tips Aman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjanj9zssYdaLu92FotqUnfS_Y_A1ArwDvRetc2G5C3GQGbTRRF3eKa0NvEYaDnIWuaxLrEBixhhW7aajlSfwfA157ysVZKeKaYNHGoMIA4jAb2lvzva3DwacVYETOIYxt-6YyJT_9DSR3e/s800/20120626_084430.webp)](https://dalam.web.id/gaya-hidup/gaya-hijab-berkendara-motor)
@@ -48,7 +84,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 6. [Pola Hidup Sehat untuk Usus yang Bahagia](https://dalam.web.id/gaya-hidup/pola-hidup-sehat-untuk-usus)
+### 10. [Pola Hidup Sehat untuk Usus yang Bahagia](https://dalam.web.id/gaya-hidup/pola-hidup-sehat-untuk-usus)
 📅 **Tanggal:** 15 Nov 2010
 
 [![Pola Hidup Sehat untuk Usus yang Bahagia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/47f43e4f49742882.webp)](https://dalam.web.id/gaya-hidup/pola-hidup-sehat-untuk-usus)
@@ -57,7 +93,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 7. [Produk Dairy & Alternatif Non-Dairy untuk Kopi Susu](https://dalam.web.id/gaya-hidup/produk-dairy-dan-alternatif)
+### 11. [Produk Dairy & Alternatif Non-Dairy untuk Kopi Susu](https://dalam.web.id/gaya-hidup/produk-dairy-dan-alternatif)
 📅 **Tanggal:** 15 Nov 2010
 
 [![Produk Dairy & Alternatif Non-Dairy untuk Kopi Susu](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/e90f0dba51eb78d9.webp)](https://dalam.web.id/gaya-hidup/produk-dairy-dan-alternatif)
@@ -66,7 +102,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 8. [Tips Melancarkan Pencernaan & Buang Air Besar](https://dalam.web.id/gaya-hidup/tips-melancarkan-pencernaan)
+### 12. [Tips Melancarkan Pencernaan & Buang Air Besar](https://dalam.web.id/gaya-hidup/tips-melancarkan-pencernaan)
 📅 **Tanggal:** 14 Nov 2010
 
 [![Tips Melancarkan Pencernaan & Buang Air Besar](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/f36b23c0c985479b.webp)](https://dalam.web.id/gaya-hidup/tips-melancarkan-pencernaan)
@@ -75,7 +111,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 9. [Sulit Buang Air Besar (Sembelit) - Penyebab, Cara Mengatasi & Pencegahan](https://dalam.web.id/gaya-hidup/sembelit)
+### 13. [Sulit Buang Air Besar (Sembelit) - Penyebab, Cara Mengatasi & Pencegahan](https://dalam.web.id/gaya-hidup/sembelit)
 📅 **Tanggal:** 15 Jun 2010
 
 [![Sulit Buang Air Besar (Sembelit) - Penyebab, Cara Mengatasi & Pencegahan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/e7c181ac598e81f2.webp)](https://dalam.web.id/gaya-hidup/sembelit)
@@ -84,7 +120,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 10. [Bahaya Menggunakan Sikat Gigi untuk Mengaduk Minuman](https://dalam.web.id/gaya-hidup/sikat-gigi-aduk)
+### 14. [Bahaya Menggunakan Sikat Gigi untuk Mengaduk Minuman](https://dalam.web.id/gaya-hidup/sikat-gigi-aduk)
 📅 **Tanggal:** 15 Jun 2010
 
 [![Bahaya Menggunakan Sikat Gigi untuk Mengaduk Minuman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzswtddIeRYMjOfMQVFSH1xeExCjZzO2739dtTmDz_dR3L752lseXIEEw9gy-O9aU10vinbFb5Fo4nASYr7DNpTHxH79tFV5n4fhY4yQ72GQ9_bjDwb_GguPrQF9KsamzS9-0NLzx5Sxj43Lw9DAK-OjRqa3D0pu74r33tR4upx3yJOvxIzfiwg4u5bYE/s1600/sikat-gigi-aduk.webp)](https://dalam.web.id/gaya-hidup/sikat-gigi-aduk)
@@ -93,7 +129,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 11. [Wifi Gratis di Taman Bekapai, Balikpapan - Catatan Siang PENGACARA](https://dalam.web.id/gaya-hidup/wifi-gratis-taman-bekapai-balikpapan)
+### 15. [Wifi Gratis di Taman Bekapai, Balikpapan - Catatan Siang PENGACARA](https://dalam.web.id/gaya-hidup/wifi-gratis-taman-bekapai-balikpapan)
 📅 **Tanggal:** 20 Mar 2010
 
 [![Wifi Gratis di Taman Bekapai, Balikpapan - Catatan Siang PENGACARA](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkd-yHixL8RHNFi0CssIxEr90Iluv04WAgg-lXjKdL9DzEk6ca7xjmPJ0GlKP86PDRlQsrX83raRPGJk8ledCpug67dhjPiSH_tBK4VgwHwR7wGm57zN1svg1E3WV_K2Z9ZVECmMxilMqy/s1600/DSC05503.webp)](https://dalam.web.id/gaya-hidup/wifi-gratis-taman-bekapai-balikpapan)
@@ -102,7 +138,7 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-### 12. [Panduan Touring Kode Isyarat Konvoi Motor Resmi: Safety Riding Ala Bikers Indonesia 🏍️](https://dalam.web.id/gaya-hidup/rumus-dan-tata-cara-touring-sepeda-motor)
+### 16. [Panduan Touring Kode Isyarat Konvoi Motor Resmi: Safety Riding Ala Bikers Indonesia 🏍️](https://dalam.web.id/gaya-hidup/rumus-dan-tata-cara-touring-sepeda-motor)
 📅 **Tanggal:** 27 Des 2009
 
 [![Panduan Touring Kode Isyarat Konvoi Motor Resmi: Safety Riding Ala Bikers Indonesia 🏍️](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhBz30q8rEsOCgA07BQV9-hCmk63P_HI-Z0u2Ew8I4Ltet_84QYKUr8fJb3PTjEOmrWTT065g7oicuXG2iBtPJq-3z2xgWk56vsIid0b53GSbkB76mHOSj1md55_FR-kxlkcA71Miancte/s1600/Rumus+dan+Tata+Cara+Touring+Sepeda+Motor.webp)](https://dalam.web.id/gaya-hidup/rumus-dan-tata-cara-touring-sepeda-motor)
@@ -111,4 +147,4 @@ Kumpulan artikel **Gaya Hidup** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 2/10/2026, 07.17.12*
+*Diperbarui otomatis pada: 2/10/2026, 07.26.24*

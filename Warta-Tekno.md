@@ -1,9 +1,45 @@
 # Warta Tekno
 
 Kumpulan artikel **Warta Tekno** di Layar Kosong.
-*Total saat ini: 12 artikel*
+*Total saat ini: 16 artikel*
 
-### 1. [Osborne 1 - Laptop Pertama Dunia](https://dalam.web.id/warta-tekno/laptop-pertama-osborne1)
+### 1. [Petunjuk Penggunaan Cleanup Tools 🪄](https://dalam.web.id/warta-tekno/cleanup-tools)
+📅 **Tanggal:** 7 Mei 2025
+
+[![Petunjuk Penggunaan Cleanup Tools 🪄](https://raw.githubusercontent.com/frijal/layarkosong/main/img/cleanup-tools.webp)](https://dalam.web.id/warta-tekno/cleanup-tools)
+
+> Panduan otomatis membersihkan dependensi Node.js yang tidak digunakan pada repositori GitHub Pages menggunakan skrip cleanup.js.
+
+---
+
+### 2. [Workflow Otomatis Build & Generate Site Files di GitHub Pages](https://dalam.web.id/warta-tekno/build-workflow)
+📅 **Tanggal:** 29 Apr 2025
+
+[![Workflow Otomatis Build & Generate Site Files di GitHub Pages](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/build-workflow.html.webp)](https://dalam.web.id/warta-tekno/build-workflow)
+
+> membuat workflow otomatis untuk membangun dan menghasilkan file situs di GitHub Pages menggunakan YAML dan GitHub Actions.
+
+---
+
+### 3. [Cara Mengaktifkan Branch Protection di GitHub](https://dalam.web.id/warta-tekno/cara-aktifkan-branch-protection)
+📅 **Tanggal:** 29 Apr 2025
+
+[![Cara Mengaktifkan Branch Protection di GitHub](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/f328b867e0f74cbd.webp)](https://dalam.web.id/warta-tekno/cara-aktifkan-branch-protection)
+
+> cara mengaktifkan branch protection di GitHub agar semua perubahan wajib melalui Pull Request (PR) dan tidak bisa langsung di-push ke branch utama.
+
+---
+
+### 4. [Branches di GitHub - Penjelasan Santai, Lengkap, dan Praktis](https://dalam.web.id/warta-tekno/branches-di-github)
+📅 **Tanggal:** 29 Apr 2025
+
+[![Branches di GitHub - Penjelasan Santai, Lengkap, dan Praktis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJgagKhVJjhVG-p99nyUUn-lSLqSNgjtVJZCQhKUAZRCOCZmRco0VhftpQKeBT_O08in5iw-EQICCvp5oBu8-8-iPQf_om9Qluf3VcdlLdexS_gn9ATl9anRzd58Xp6RWP6vLHGofKCo76K0FtyhGK8Aiw1Ng7KCc74SLcDDdAfFwik7vuRfpv1ZN4YIo/s1600/SHGShgSH.webp)](https://dalam.web.id/warta-tekno/branches-di-github)
+
+> dan lengkap tentang Branches di GitHub: konsep, fungsi, alur kerja, analogi, serta praktik terbaik.
+
+---
+
+### 5. [Osborne 1 - Laptop Pertama Dunia](https://dalam.web.id/warta-tekno/laptop-pertama-osborne1)
 📅 **Tanggal:** 9 Feb 2025
 
 [![Osborne 1 - Laptop Pertama Dunia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPIJ12idD4p30fxeu-CUycPxBnzRhr8rdJevMjqeXzd6z7vhz7rpfOaUb_EwcA9vBzplGbfkz2qcFqG6OYIj3K8nk4fqZo4psoxFcDjmRshsE78zdxDlhtUv9l3k_acKRC_LDF8wxQ7BeBUAuUaXFslh6E7oR4q-2Ocefap59LtYoFz8oOS0CveIQRiZk/s1600/osborne1.webp)](https://dalam.web.id/warta-tekno/laptop-pertama-osborne1)
@@ -12,7 +48,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 2. [Apa Bedanya target =_blank dengan target =''?](https://dalam.web.id/warta-tekno/target-blank-vs-empty)
+### 6. [Apa Bedanya target =_blank dengan target =''?](https://dalam.web.id/warta-tekno/target-blank-vs-empty)
 📅 **Tanggal:** 30 Mei 2016
 
 [![Apa Bedanya target =_blank dengan target =''?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/af4fd08582ef729d.webp)](https://dalam.web.id/warta-tekno/target-blank-vs-empty)
@@ -21,7 +57,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 3. [Dampak Akibat rel=noreferrer Tanpa target=_blank](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target-blank)
+### 7. [Dampak Akibat rel=noreferrer Tanpa target=_blank](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target-blank)
 📅 **Tanggal:** 30 Mei 2016
 
 [![Dampak Akibat rel=noreferrer Tanpa target=_blank](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/9ac33e19958dce73.webp)](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target-blank)
@@ -30,7 +66,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 4. [Apa Itu rel=noreferrer dalam HTML?](https://dalam.web.id/warta-tekno/noreferrer)
+### 8. [Apa Itu rel=noreferrer dalam HTML?](https://dalam.web.id/warta-tekno/noreferrer)
 📅 **Tanggal:** 31 Des 2015
 
 [![Apa Itu rel=noreferrer dalam HTML?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/c0d5fa4a737abebf.webp)](https://dalam.web.id/warta-tekno/noreferrer)
@@ -39,7 +75,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 5. [Belajar Perintah cURL: Cheat Sheet Lengkap untuk Pemula](https://dalam.web.id/warta-tekno/belajar-perintah-curl)
+### 9. [Belajar Perintah cURL: Cheat Sheet Lengkap untuk Pemula](https://dalam.web.id/warta-tekno/belajar-perintah-curl)
 📅 **Tanggal:** 29 Nov 2014
 
 [![Belajar Perintah cURL: Cheat Sheet Lengkap untuk Pemula](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-NJHsjiZ8ARDSEOUdSXZ2Wyxf6xh8YfTAD6S4jzM6enz0Z4U_kXFlDeBBtslX5SpZ80GkbLI5A4HqA-rMwilslrCIoREe5jyC70s-mdimAKdnKmknt9yquRHX4wJ6Rsh1dJ1zB-l0KKjpzlsTpNKIKqp0vwea8AgnKOsGuUJ4aBAHCmxQJzNcaa-RUEI/s1600/curl.webp)](https://dalam.web.id/warta-tekno/belajar-perintah-curl)
@@ -48,7 +84,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 6. [EULA (End User License Agreement) - Panduan Lengkap Memahami Lisensi Perangkat Lunak](https://dalam.web.id/warta-tekno/eula-guide)
+### 10. [EULA (End User License Agreement) - Panduan Lengkap Memahami Lisensi Perangkat Lunak](https://dalam.web.id/warta-tekno/eula-guide)
 📅 **Tanggal:** 28 Nov 2014
 
 [![EULA (End User License Agreement) - Panduan Lengkap Memahami Lisensi Perangkat Lunak](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQziDXtrcs4LjhjcsJFfNdR6VHWcdpMoa2CdnSq3CilHewNoHhyphenhyphenZL6eX7d4lGDhAs26TKRKzPDGGKX2dZRJSVxY8pO1x0l-ojQJfxw9jKe7sRAgBlwVpN5b4qRgs5mX_5OjuwOoL9UCLIx/s16000/hahahaaa_24xacehuqy.webp)](https://dalam.web.id/warta-tekno/eula-guide)
@@ -57,7 +93,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 7. [Kan Bisa Belajar, Install Ulang tidak Butuh Skill, Ngapain Bayar?](https://dalam.web.id/warta-tekno/kan-bisa-belajar-ngapain-bayar)
+### 11. [Kan Bisa Belajar, Install Ulang tidak Butuh Skill, Ngapain Bayar?](https://dalam.web.id/warta-tekno/kan-bisa-belajar-ngapain-bayar)
 📅 **Tanggal:** 4 Mei 2014
 
 [![Kan Bisa Belajar, Install Ulang tidak Butuh Skill, Ngapain Bayar?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3fZK94dAua5oq6LX4sxrj5K2phbZKkMiJDJqd4kXy6rUdDi8qceye64EfTDqx8LeR9kNhQw7TSGb0IpSLMdaYSqfpyzGEd_DYSL-znjOe7EFbu02aBDyTVus9hZOjC8GMW5ufgBF1mKRAZZ0yESgOtIGmCpXoaqo-BvAAX3tGmkKw5U-Ls2ur7lWrxQ4/s1600/inul.jpg.webp)](https://dalam.web.id/warta-tekno/kan-bisa-belajar-ngapain-bayar)
@@ -66,7 +102,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 8. [Lisensi Perangkat Lunak: Perbedaan Permisif vs Copyleft (GPL, MIT, Apache)](https://dalam.web.id/warta-tekno/lisensi-perangkat-lunak)
+### 12. [Lisensi Perangkat Lunak: Perbedaan Permisif vs Copyleft (GPL, MIT, Apache)](https://dalam.web.id/warta-tekno/lisensi-perangkat-lunak)
 📅 **Tanggal:** 5 Jan 2014
 
 [![Lisensi Perangkat Lunak: Perbedaan Permisif vs Copyleft (GPL, MIT, Apache)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/24be83456186df5e.webp)](https://dalam.web.id/warta-tekno/lisensi-perangkat-lunak)
@@ -75,7 +111,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 9. [Demo Nekat! Kekuatan Gorilla Glass Samsung Galaxy S2 🚬](https://dalam.web.id/warta-tekno/gorilla-glass-s2)
+### 13. [Demo Nekat! Kekuatan Gorilla Glass Samsung Galaxy S2 🚬](https://dalam.web.id/warta-tekno/gorilla-glass-s2)
 📅 **Tanggal:** 6 Sep 2013
 
 [![Demo Nekat! Kekuatan Gorilla Glass Samsung Galaxy S2 🚬](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtW5sjYcXyRJwMKQ9cU4_luhCw74TlBDppiVQBEd9n_0oPov7_QVUucXKalaAxELQOM2RujOk-LNHMfkSz-NAlyjaMoM5q-jRkgrIN0rpK9ZxYRFxcqxQJ91WXkLmRY2x2wHLqDvxX2IkvuApp4i0zPbvlZ92nvSE8Gbc79eBQDYriA4EUc35ZQoRYVWk/s1600/hqdefault.webp)](https://dalam.web.id/warta-tekno/gorilla-glass-s2)
@@ -84,7 +120,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 10. [Kisah FCKGW dan Windows XP: Bukan hasil tidak resmi, tapi VLK yang bocor](https://dalam.web.id/warta-tekno/fckgw-windows-xp)
+### 14. [Kisah FCKGW dan Windows XP: Bukan hasil tidak resmi, tapi VLK yang bocor](https://dalam.web.id/warta-tekno/fckgw-windows-xp)
 📅 **Tanggal:** 17 Mei 2011
 
 [![Kisah FCKGW dan Windows XP: Bukan hasil tidak resmi, tapi VLK yang bocor](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5aF9ZZi9tVuJR6mnuViMNZmMSeRM6xI40trSWEBLxt2Eo8ERglHlBGHO70HesUvuzCLEqcuYKiqqKY1PZrjWgX-VI5I9pNoPYS9YJzz1QnPyLVtk1WN6MUx1s4MZG1AcrvTRGTegtGg_sqoIYP7m-UKAP-pAIDacYL6eL1TI317SIhirJnUVioQWEWxU/s1600/fckgw.webp)](https://dalam.web.id/warta-tekno/fckgw-windows-xp)
@@ -93,7 +129,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 11. [Fungsi Refresh Desktop Windows: Kebiasaan atau Kebutuhan](https://dalam.web.id/warta-tekno/refresh-desktop)
+### 15. [Fungsi Refresh Desktop Windows: Kebiasaan atau Kebutuhan](https://dalam.web.id/warta-tekno/refresh-desktop)
 📅 **Tanggal:** 20 Des 2010
 
 [![Fungsi Refresh Desktop Windows: Kebiasaan atau Kebutuhan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWMVGpKbdPGNGhU96tKmwGCUI1XcAcTCvZCnImVjijSZ4DNkCW8F3kRXLRxNlvvbO3MKbk4yh-jDn5zGrJT-xAe4E6KOJuYTet-PxaBdCNnOZ-DDhXJ3Pf858LpWN1h_kk6hgYpoOWiZBL/s16000/windows.webp)](https://dalam.web.id/warta-tekno/refresh-desktop)
@@ -102,7 +138,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 12. [Pentingnya RTFM: Kembalikan Jati Diri Insinyur Software](https://dalam.web.id/warta-tekno/read-the-f-manual)
+### 16. [Pentingnya RTFM: Kembalikan Jati Diri Insinyur Software](https://dalam.web.id/warta-tekno/read-the-f-manual)
 📅 **Tanggal:** 20 Jun 2010
 
 [![Pentingnya RTFM: Kembalikan Jati Diri Insinyur Software](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/9d76bee39fbe5d4b.webp)](https://dalam.web.id/warta-tekno/read-the-f-manual)
@@ -111,4 +147,4 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 2/10/2026, 07.17.12*
+*Diperbarui otomatis pada: 2/10/2026, 07.26.24*
