@@ -1,9 +1,45 @@
 # Sistem Terbuka
 
 Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
-*Total saat ini: 52 artikel*
+*Total saat ini: 56 artikel*
 
-### 1. [Kegiatan KPLI Balikpapan - Rilis Party Ubuntu 16.04](https://dalam.web.id/sistem-terbuka/kpli-balikpapan)
+### 1. [Hasil 'apt --audit': Arti & Solusi Lengkapnya](https://dalam.web.id/sistem-terbuka/membedah-hasil-apt-audit)
+📅 **Tanggal:** 9 Mei 2016
+
+[![Hasil 'apt --audit': Arti & Solusi Lengkapnya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/4f60d87151d2a418.webp)](https://dalam.web.id/sistem-terbuka/membedah-hasil-apt-audit)
+
+> Memahami hasil apt --audit di Linux: arti Signature Packet v3, deb822 .sources, Missing Signed-By, dan cara memperbaikinya dengan apt modernize-sources.
+
+---
+
+### 2. [Ringkasan Keren: Windows vs Linux, Beda Kebiasaan Tanpa Debat](https://dalam.web.id/sistem-terbuka/ringkasan-windows-vs-linux)
+📅 **Tanggal:** 8 Mei 2016
+
+[![Ringkasan Keren: Windows vs Linux, Beda Kebiasaan Tanpa Debat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/e95983e5a9a95a55.webp)](https://dalam.web.id/sistem-terbuka/ringkasan-windows-vs-linux)
+
+> Ini ringkasan seru dari artikel perbandingan kebiasaan pengguna Windows dan Linux. Fokusnya pada instalasi aplikasi, kesiapan sistem, dan kesimpulan yang adil. Lengkap dengan fitur interaktif!
+
+---
+
+### 3. [Memahami Rating Distro Linux: Panduan Lengkap DistroWatch & Popularitas](https://dalam.web.id/sistem-terbuka/memahami-rating-distro-linux)
+📅 **Tanggal:** 30 Apr 2016
+
+[![Memahami Rating Distro Linux: Panduan Lengkap DistroWatch & Popularitas](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiD68Sg41i6sFMxHip_L1HTj0FD129E-zMEm3Sn88ujREqpRs2xOa4xPQ195yla_EYGeWnjvOuogtY0Oo6ozFySukUlpebLA0UDvAMknzbhCHgSWML9aVanLdBvoCJwIGU3nVi7LCGqiOTMoA2C82rpnMwuQwa_M7WNzEIt3rywiNgeSA1GxTh9dEBefTc/s1600/disrtrorating.webp)](https://dalam.web.id/sistem-terbuka/memahami-rating-distro-linux)
+
+> Pernah lihat ranking distro Linux di DistroWatch? Apa artinya? ini membahas cara kerja rating, mengapa MX Linux populer, dan cara memilih distro yang tepat untukmu.
+
+---
+
+### 4. [KPLI Balikpapan - Rilis Party Ubuntu 16.04 di DiLo Telkom](https://dalam.web.id/sistem-terbuka/kpli-balikpapan-rilis-party-ubuntu-1604)
+📅 **Tanggal:** 20 Apr 2016
+
+[![KPLI Balikpapan - Rilis Party Ubuntu 16.04 di DiLo Telkom](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0G0CmQTaZs6urVT76FlTnTwKBRrmggA4euVQHZLzHV0on0D8-iffJla7vs01N56H21vRo_D158UcBRxhqF6-AVdS1AgJsAILQjyxVUKufjAXh6Scf_MKhfLcuRvhmDUqkKXBuDe2OmA5L/s1600/IMG_20160612_141504.webp)](https://dalam.web.id/sistem-terbuka/kpli-balikpapan-rilis-party-ubuntu-1604)
+
+> KPLI Balikpapan ngisi waktu luang bareng pelajar SMK: rilis party Ubuntu 16.04 di ruang DiLo Telkom. Cerita, foto, dan semangat open source.
+
+---
+
+### 5. [Kegiatan KPLI Balikpapan - Rilis Party Ubuntu 16.04](https://dalam.web.id/sistem-terbuka/kpli-balikpapan)
 📅 **Tanggal:** 30 Mar 2016
 
 [![Kegiatan KPLI Balikpapan - Rilis Party Ubuntu 16.04](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0G0CmQTaZs6urVT76FlTnTwKBRrmggA4euVQHZLzHV0on0D8-iffJla7vs01N56H21vRo_D158UcBRxhqF6-AVdS1AgJsAILQjyxVUKufjAXh6Scf_MKhfLcuRvhmDUqkKXBuDe2OmA5L/s1600/IMG_20160612_141504.webp)](https://dalam.web.id/sistem-terbuka/kpli-balikpapan)
@@ -12,7 +48,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 2. [Mengatasi Ubuntu Sering Not Responding dengan Menghapus Driver VGA](https://dalam.web.id/sistem-terbuka/ubuntu-not-responding)
+### 6. [Mengatasi Ubuntu Sering Not Responding dengan Menghapus Driver VGA](https://dalam.web.id/sistem-terbuka/ubuntu-not-responding)
 📅 **Tanggal:** 14 Mar 2016
 
 [![Mengatasi Ubuntu Sering Not Responding dengan Menghapus Driver VGA](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhT4bXdx_j8zHalnxm0otIg5SxZiPJTDsU6pV4fuJ-G-XBocJ7ldYJ8B9XVs8FWchyphenhyphenr-fxEKQ7_DuZqdYrePjlCObBLHnnCLPyVF27s3rLCMV1dHX0RfxzmvAkwxidIYhESZgD_UrvpjU-P/s1600/ubuntu_rr.webp)](https://dalam.web.id/sistem-terbuka/ubuntu-not-responding)
@@ -21,7 +57,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 3. [Skrip Otomatis: Setup & Cleanup chroot](https://dalam.web.id/sistem-terbuka/Skrip-Otomatis-ChRoot)
+### 7. [Skrip Otomatis: Setup & Cleanup chroot](https://dalam.web.id/sistem-terbuka/Skrip-Otomatis-ChRoot)
 📅 **Tanggal:** 12 Mar 2016
 
 [![Skrip Otomatis: Setup & Cleanup chroot](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/3ca907d50945593.webp)](https://dalam.web.id/sistem-terbuka/Skrip-Otomatis-ChRoot)
@@ -30,7 +66,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 4. [Tutorial Rsync Lengkap: Cara Backup Server Tanpa Ribet](https://dalam.web.id/sistem-terbuka/workflow-backup-ke-server-remote-menggunakan-rsync-via-SSH-cron)
+### 8. [Tutorial Rsync Lengkap: Cara Backup Server Tanpa Ribet](https://dalam.web.id/sistem-terbuka/workflow-backup-ke-server-remote-menggunakan-rsync-via-SSH-cron)
 📅 **Tanggal:** 12 Mar 2016
 
 [![Tutorial Rsync Lengkap: Cara Backup Server Tanpa Ribet](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/75f422375257ba0a.webp)](https://dalam.web.id/sistem-terbuka/workflow-backup-ke-server-remote-menggunakan-rsync-via-SSH-cron)
@@ -39,7 +75,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 5. [Tips Cooling Ekstrem Laptop AMD dengan Kipas Box 🧊](https://dalam.web.id/sistem-terbuka/tips-cooling-laptop-amd)
+### 9. [Tips Cooling Ekstrem Laptop AMD dengan Kipas Box 🧊](https://dalam.web.id/sistem-terbuka/tips-cooling-laptop-amd)
 📅 **Tanggal:** 15 Feb 2016
 
 [![Tips Cooling Ekstrem Laptop AMD dengan Kipas Box 🧊](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVBY-3DKVAoxkQ6cErt9ZqKUaX0cr5rof0CJwaivsuFICz6U8Mb-N2TpZJJOVhxNLfT6iY9J4aDt7_jCCaS87SEmvzDCtnoA_Pf2xlnGgATw2fnHHZS_yhSLsPBS5aHiyseLhuJF7e4Vul/s1600/kipas2.webp)](https://dalam.web.id/sistem-terbuka/tips-cooling-laptop-amd)
@@ -48,7 +84,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 6. [Windows vs Linux: beda kebiasaan pengguna (tanpa nyinyir)](https://dalam.web.id/sistem-terbuka/windows-vs-linux-kebiasaan)
+### 10. [Windows vs Linux: beda kebiasaan pengguna (tanpa nyinyir)](https://dalam.web.id/sistem-terbuka/windows-vs-linux-kebiasaan)
 📅 **Tanggal:** 14 Feb 2016
 
 [![Windows vs Linux: beda kebiasaan pengguna (tanpa nyinyir)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/779ee4d78560a50d.webp)](https://dalam.web.id/sistem-terbuka/windows-vs-linux-kebiasaan)
@@ -57,7 +93,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 7. [Perintah Teks di Linux - Panduan Santai & Lengkap](https://dalam.web.id/sistem-terbuka/perintah-teks)
+### 11. [Perintah Teks di Linux - Panduan Santai & Lengkap](https://dalam.web.id/sistem-terbuka/perintah-teks)
 📅 **Tanggal:** 30 Jan 2016
 
 [![Perintah Teks di Linux - Panduan Santai & Lengkap](https://raw.githubusercontent.com/frijal/layarkosong/main/img/upload.wikimedia.org/wikipedia/commons/a/af/Tux.webp)](https://dalam.web.id/sistem-terbuka/perintah-teks)
@@ -66,7 +102,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 8. [Salin Isi HDD dengan dd](https://dalam.web.id/sistem-terbuka/dd-hdd-copy)
+### 12. [Salin Isi HDD dengan dd](https://dalam.web.id/sistem-terbuka/dd-hdd-copy)
 📅 **Tanggal:** 23 Jan 2016
 
 [![Salin Isi HDD dengan dd](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0V7CxStcCDAHjWsU-svtZ1XBscBMB7hE4dkGm5SHHpu_W2H1LY9T2-jfMxsEU_6lT8e7E7qjaZJnBDzZtOdtgtkD7IIdLhzaM2ueZUhge7hX3lp5-ycjN-a4SFe_VXA72FsG-SimHUa61aRq0h44nX3-dNoyA6Oo-paborGutLooXcayZv22kJlBRNJI/s1600/Disk-Cloning-using-DD-CAT.webp)](https://dalam.web.id/sistem-terbuka/dd-hdd-copy)
@@ -75,7 +111,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 9. [Sejarah Linux - Dari Linus Torvalds hingga Dunia Open Source](https://dalam.web.id/sistem-terbuka/sejarah-linux)
+### 13. [Sejarah Linux - Dari Linus Torvalds hingga Dunia Open Source](https://dalam.web.id/sistem-terbuka/sejarah-linux)
 📅 **Tanggal:** 30 Des 2015
 
 [![Sejarah Linux - Dari Linus Torvalds hingga Dunia Open Source](https://raw.githubusercontent.com/frijal/layarkosong/main/img/upload.wikimedia.org/wikipedia/commons/3/35/Tux.webp)](https://dalam.web.id/sistem-terbuka/sejarah-linux)
@@ -84,7 +120,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 10. [Kereta SL Linux: Animasi Terminal Akibat Salah Ketik](https://dalam.web.id/sistem-terbuka/kereta-api-di-terminal-sl)
+### 14. [Kereta SL Linux: Animasi Terminal Akibat Salah Ketik](https://dalam.web.id/sistem-terbuka/kereta-api-di-terminal-sl)
 📅 **Tanggal:** 15 Des 2014
 
 [![Kereta SL Linux: Animasi Terminal Akibat Salah Ketik](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGZbA0kod-u1RbKj1qnRoLL-5fxRo_pP8HV-oUiHJ7wOAOXKMpha5_dvIbLQgDG023nfPcKVzhqzW0JLi658am_pkq_CJlikqnJs5xfJicpQDsOVhsOr6nk5_ENfkrNHY0MWZYE0xuNGamDKNN416ZQfIGvYWkDB-LEB357dNToSA6bXw6FxjwdTQD_SM/s1920/sl-linux.webp)](https://dalam.web.id/sistem-terbuka/kereta-api-di-terminal-sl)
@@ -93,7 +129,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 11. [Install VirtualBox 4 di Ubuntu Jadul](https://dalam.web.id/sistem-terbuka/install-virtualbox-4-ubuntu)
+### 15. [Install VirtualBox 4 di Ubuntu Jadul](https://dalam.web.id/sistem-terbuka/install-virtualbox-4-ubuntu)
 📅 **Tanggal:** 15 Nov 2014
 
 [![Install VirtualBox 4 di Ubuntu Jadul](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4JPM9E8qR23bDLeghlz9Qp-0Xdut1D25JC0xi-Tv4FXOedxs1eY5ZtLD5j-j1oEpV8OoWfxk7qvAN30sJSEZLKWRjkXwzbykQ2x-MsgntwtND-JyCLiqz5vsZCTwV9PIxdHGGE3_nqSox/s1600/Oracle-VM-VirtualBox-Manager_001.webp)](https://dalam.web.id/sistem-terbuka/install-virtualbox-4-ubuntu)
@@ -102,7 +138,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 12. [Compiz Instan: Impor Profil Biar Demo Ubuntu Makin Mudah](https://dalam.web.id/sistem-terbuka/compiz-profil-instan)
+### 16. [Compiz Instan: Impor Profil Biar Demo Ubuntu Makin Mudah](https://dalam.web.id/sistem-terbuka/compiz-profil-instan)
 📅 **Tanggal:** 7 Nov 2014
 
 [![Compiz Instan: Impor Profil Biar Demo Ubuntu Makin Mudah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-rWWK8goCfyqq0BKxRZEEnKbGkQjcrKB8p71v7TMa1wZ82hg8gwd2kENr9t-KByTMagp7gIyMZ8RmIMzqbh9ewinXUU3nrlujxbdMtndvNUNcb-rv8L3c3qfZz5AxurOMmbNktM4xJLFY/s1600/19.webp)](https://dalam.web.id/sistem-terbuka/compiz-profil-instan)
@@ -111,7 +147,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 13. [KeyRing: Menyimpan Kata Sandi di Ubuntu](https://dalam.web.id/sistem-terbuka/keyring)
+### 17. [KeyRing: Menyimpan Kata Sandi di Ubuntu](https://dalam.web.id/sistem-terbuka/keyring)
 📅 **Tanggal:** 2 Nov 2014
 
 [![KeyRing: Menyimpan Kata Sandi di Ubuntu](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWAVKSHaXnbrs0akwFYHU5NKq36WE5rUumtx8G2i_cNscjLk-WTG21L6HgtmNaPhoO9qKnBQODWxrUdBccDPiCpl_FT_eLnqA5P-q3dLaIlCIBAPWI1Axgx2Rk9uHOvj0XqAxbs5khttEr/s320/keyring.webp)](https://dalam.web.id/sistem-terbuka/keyring)
@@ -120,7 +156,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 14. [Open Source: Kisah Sukses Sumber Terbuka](https://dalam.web.id/sistem-terbuka/open-source)
+### 18. [Open Source: Kisah Sukses Sumber Terbuka](https://dalam.web.id/sistem-terbuka/open-source)
 📅 **Tanggal:** 31 Okt 2014
 
 [![Open Source: Kisah Sukses Sumber Terbuka](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9dlmEkkH8WwY7n8mweRXffj4hm-1Q9HLZdiYkmlThXZA3MMW3lb0sxIEEOUVD3Dps66lJhp0uWEQXpmAkXtOEj60T74IwJ2bRepS1gTZoChzc-KYR8Mv7uB__9Pp6kZQbhyOoX_Eucb_FfSSlpz0bcCOD0zBdIJhU_1ihj7YIpoyNgqzi13COaxZx7X8/s960/Wikipedia_Wallpaper.webp)](https://dalam.web.id/sistem-terbuka/open-source)
@@ -129,7 +165,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 15. [Struktur Berkas Direktori Linux - Panduan Lengkap & Penjelasan Santai](https://dalam.web.id/sistem-terbuka/struktur-berkas-direktori-linux)
+### 19. [Struktur Berkas Direktori Linux - Panduan Lengkap & Penjelasan Santai](https://dalam.web.id/sistem-terbuka/struktur-berkas-direktori-linux)
 📅 **Tanggal:** 30 Mei 2014
 
 [![Struktur Berkas Direktori Linux - Panduan Lengkap & Penjelasan Santai](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/9324610aa10f5db0.webp)](https://dalam.web.id/sistem-terbuka/struktur-berkas-direktori-linux)
@@ -138,7 +174,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 16. [Kupas Tuntas File Permission di Linux (chmod, chown)](https://dalam.web.id/sistem-terbuka/file-permission)
+### 20. [Kupas Tuntas File Permission di Linux (chmod, chown)](https://dalam.web.id/sistem-terbuka/file-permission)
 📅 **Tanggal:** 30 Mei 2014
 
 [![Kupas Tuntas File Permission di Linux (chmod, chown)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/file-permission.webp)](https://dalam.web.id/sistem-terbuka/file-permission)
@@ -147,7 +183,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 17. [Pemasangan Ubuntu 10.10 - Panduan Santai & Lengkap](https://dalam.web.id/sistem-terbuka/pemasangan-ubuntu-10-10)
+### 21. [Pemasangan Ubuntu 10.10 - Panduan Santai & Lengkap](https://dalam.web.id/sistem-terbuka/pemasangan-ubuntu-10-10)
 📅 **Tanggal:** 30 Mei 2014
 
 [![Pemasangan Ubuntu 10.10 - Panduan Santai & Lengkap](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pemasangan-ubuntu-10-10.webp)](https://dalam.web.id/sistem-terbuka/pemasangan-ubuntu-10-10)
@@ -156,7 +192,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 18. [Panduan ZSync untuk ISO BlankOn Rote](https://dalam.web.id/sistem-terbuka/zsync-blankon)
+### 22. [Panduan ZSync untuk ISO BlankOn Rote](https://dalam.web.id/sistem-terbuka/zsync-blankon)
 📅 **Tanggal:** 12 Mar 2014
 
 [![Panduan ZSync untuk ISO BlankOn Rote](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/d13b6458935ea399.webp)](https://dalam.web.id/sistem-terbuka/zsync-blankon)
@@ -165,7 +201,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 19. [Sejarah Linux BlankOn: Distro Kebanggaan Indonesia](https://dalam.web.id/sistem-terbuka/sejarah-blankon)
+### 23. [Sejarah Linux BlankOn: Distro Kebanggaan Indonesia](https://dalam.web.id/sistem-terbuka/sejarah-blankon)
 📅 **Tanggal:** 8 Mar 2014
 
 [![Sejarah Linux BlankOn: Distro Kebanggaan Indonesia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/fea0ee9c94502cb4.webp)](https://dalam.web.id/sistem-terbuka/sejarah-blankon)
@@ -174,7 +210,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 20. [Eksperimen Desktop BlankOn: Compiz, Gnome-Do, dan XFishtank](https://dalam.web.id/sistem-terbuka/desktop-blankon-compiz)
+### 24. [Eksperimen Desktop BlankOn: Compiz, Gnome-Do, dan XFishtank](https://dalam.web.id/sistem-terbuka/desktop-blankon-compiz)
 📅 **Tanggal:** 7 Mar 2014
 
 [![Eksperimen Desktop BlankOn: Compiz, Gnome-Do, dan XFishtank](https://raw.githubusercontent.com/frijal/layarkosong/main/img/images.unsplash.com/photo-1587620962725-abab7fe55159.webp)](https://dalam.web.id/sistem-terbuka/desktop-blankon-compiz)
@@ -183,7 +219,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 21. [BlankOn 9.0 Suroboyo Telah Rilis!](https://dalam.web.id/sistem-terbuka/blankon-9-suroboyo)
+### 25. [BlankOn 9.0 Suroboyo Telah Rilis!](https://dalam.web.id/sistem-terbuka/blankon-9-suroboyo)
 📅 **Tanggal:** 1 Mar 2014
 
 [![BlankOn 9.0 Suroboyo Telah Rilis!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiucNZVgeR7UvetlbsOUWbUheJ7EXrAIzej0VM6i5T2_R6Sfqn3X7fg6a8B_yPz9rLJ7DUimfPyADvR95cpUkIXHUhZ4d7mM5jdtgfDG37BCWQP8vv09uc-J-usC7dUq8j4Sq6reAiNee_rF1lMtKVJXRRRUOavaE654PrQvCBKHJV8dZc5uWc2NUODU7k/s1600/1manokwari.webp)](https://dalam.web.id/sistem-terbuka/blankon-9-suroboyo)
@@ -192,7 +228,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 22. [Kisah #SebarUbuntu: Komunitas Jogja Turun ke Jalan](https://dalam.web.id/sistem-terbuka/kisah-sebarubuntu-2014)
+### 26. [Kisah #SebarUbuntu: Komunitas Jogja Turun ke Jalan](https://dalam.web.id/sistem-terbuka/kisah-sebarubuntu-2014)
 📅 **Tanggal:** 20 Feb 2014
 
 [![Kisah #SebarUbuntu: Komunitas Jogja Turun ke Jalan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9ldpPK6bVRUFqRLJQY8eIOhpeC10J0pbixK8-SWDOvI5NQoJhJ8nf86y3-Nc2f-J_QamXXcrYDceB21Lb71cy2hyphenhyphenFOzSPBFnk1JP1dp72ikRg7ZXOvXbJD3n4NRTxWtcqWAb9sQc-Auo/s1600/sebarubuntu1.webp)](https://dalam.web.id/sistem-terbuka/kisah-sebarubuntu-2014)
@@ -201,7 +237,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 23. [Jangan Jadi "Crying Baby" di Linux!](https://dalam.web.id/sistem-terbuka/jangan-crying-baby-linux)
+### 27. [Jangan Jadi "Crying Baby" di Linux!](https://dalam.web.id/sistem-terbuka/jangan-crying-baby-linux)
 📅 **Tanggal:** 4 Feb 2014
 
 [![Jangan Jadi "Crying Baby" di Linux!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/1536c2f3f47b7e19.webp)](https://dalam.web.id/sistem-terbuka/jangan-crying-baby-linux)
@@ -210,7 +246,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 24. [Aplikasi 'Cycle' di Fedora: Kalender Siklus Bulanan](https://dalam.web.id/sistem-terbuka/cycle-ubuntu-fedora)
+### 28. [Aplikasi 'Cycle' di Fedora: Kalender Siklus Bulanan](https://dalam.web.id/sistem-terbuka/cycle-ubuntu-fedora)
 📅 **Tanggal:** 1 Feb 2014
 
 [![Aplikasi 'Cycle' di Fedora: Kalender Siklus Bulanan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCYAOy2GM45fNQQPLtGEwGLAjsENSFxQxrZwUmfD6OD_G6XvPrdktKRuhJyefvgjP63tFHrGZ-6PDn6rICcMXkj68bqRelY_WC-o7akg9INAWixzTq-lCTG3O4b9stxAbFheTWAZta-WXU1M20PswJN7wtBAAghlITwE2fO5t-o2JsiTRSgfACCO9ajdQ/s1600/cycle1.webp)](https://dalam.web.id/sistem-terbuka/cycle-ubuntu-fedora)
@@ -219,7 +255,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 25. [Pengenalan SSH di Linux - Terminal Interaktif](https://dalam.web.id/sistem-terbuka/ssh-linux)
+### 29. [Pengenalan SSH di Linux - Terminal Interaktif](https://dalam.web.id/sistem-terbuka/ssh-linux)
 📅 **Tanggal:** 30 Jan 2014
 
 [![Pengenalan SSH di Linux - Terminal Interaktif](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/5224244c2d30ab38.webp)](https://dalam.web.id/sistem-terbuka/ssh-linux)
@@ -228,7 +264,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 26. [Bagaimana Melihat Paket Debian yang Diinstal Manual (Tanpa Dependensi Ribet)?](https://dalam.web.id/sistem-terbuka/paket-debian-manual-install)
+### 30. [Bagaimana Melihat Paket Debian yang Diinstal Manual (Tanpa Dependensi Ribet)?](https://dalam.web.id/sistem-terbuka/paket-debian-manual-install)
 📅 **Tanggal:** 20 Okt 2013
 
 [![Bagaimana Melihat Paket Debian yang Diinstal Manual (Tanpa Dependensi Ribet)?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhXrk8f9bCSBpoV0GvqtWu1HbsQs7sGVX42clz3-YCeZ1fEtNjYcCtc7Lx5si8bRS5ksie5UdNVTNz9Ll8I5Y1EtCtMb4lyIiIzzTenXHT8fAJfPJS_6_g61iWYN4CZviwJg6CBaFbKBt_4JzVGTSJXSQFz5i0sd_SYI1opphz8p4Go9M0ZxSxSlJkC1A/s1600/apt-debian.webp)](https://dalam.web.id/sistem-terbuka/paket-debian-manual-install)
@@ -237,7 +273,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 27. [Mau Pindah ke Linux? Baca Ini Dulu: Jawaban Pertanyaan Pemula!](https://dalam.web.id/sistem-terbuka/pindah-ke-linux-pemula)
+### 31. [Mau Pindah ke Linux? Baca Ini Dulu: Jawaban Pertanyaan Pemula!](https://dalam.web.id/sistem-terbuka/pindah-ke-linux-pemula)
 📅 **Tanggal:** 20 Okt 2013
 
 [![Mau Pindah ke Linux? Baca Ini Dulu: Jawaban Pertanyaan Pemula!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9zY1gjmjRvwC2VtgaAfTZ3Ri7fHfRV9FsYbxDKZQOYq0xAztkc0XzT9E2VSMaEnVwH2iJEdQ5ipGMeSQucj8I3lQnSRLG57m0LOR34UVpzpoo7zIvYZuBJQVnF5e39gmGbnPNkFKZuV4pPYkz8OxNqqblfAzfT89MLqUk_LLvhKyQLMfbzoIitdKtFb0/s1600/054-wallpaper.webp)](https://dalam.web.id/sistem-terbuka/pindah-ke-linux-pemula)
@@ -246,7 +282,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 28. [Apa Itu Linux Sebenarnya? Penjelasan Santai Buat Yang Baru Mau Nyemplung!](https://dalam.web.id/sistem-terbuka/apa-itu-linux-sebenarnya)
+### 32. [Apa Itu Linux Sebenarnya? Penjelasan Santai Buat Yang Baru Mau Nyemplung!](https://dalam.web.id/sistem-terbuka/apa-itu-linux-sebenarnya)
 📅 **Tanggal:** 3 Okt 2013
 
 [![Apa Itu Linux Sebenarnya? Penjelasan Santai Buat Yang Baru Mau Nyemplung!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqX2xyLmkljYZNjVEHvb3U_tJIjJeRYKo3UrSZkWmeh0fly-WKzj42aXhKIBJdQ197pJDLJDw35MEMuLzbeFvgDL2JJjxK5KnciJkORg7nb3lUqiVf7s8ro-m-XxWKxMlimr0_dg_OQ1OZO4DR7JOryaoONryHeZxnsxUP3K1TqHccC0oCP9Ofw2QM0BE/s1600/086-wallpaper.webp)](https://dalam.web.id/sistem-terbuka/apa-itu-linux-sebenarnya)
@@ -255,7 +291,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 29. [Linus Torvalds, Sang Jenius di Balik Linux dan Git: Open Source untuk Semua](https://dalam.web.id/sistem-terbuka/linus-torvalds-linux)
+### 33. [Linus Torvalds, Sang Jenius di Balik Linux dan Git: Open Source untuk Semua](https://dalam.web.id/sistem-terbuka/linus-torvalds-linux)
 📅 **Tanggal:** 30 Sep 2013
 
 [![Linus Torvalds, Sang Jenius di Balik Linux dan Git: Open Source untuk Semua](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJfsoqgEo7izugZ8XJqNzJHex5Ux0A1gvkBCncgJVOj3C1Yq5KzqliMhoOEk4zZAnHardHBnip2ivgjFDOCBhlW2tiyUWVhFA76X_Rt04NVtHGLHsI9mszcYDQxmIPhONDkNcog36V0vEye9yXObOMfwJxRd8fdBbs-AJyiWXD4vaqemsYCM1HFprlNyY/s1600/hasil_horizontal_0.webp)](https://dalam.web.id/sistem-terbuka/linus-torvalds-linux)
@@ -264,7 +300,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 30. [Panduan Lengkap du di Linux: Cek Pemakaian Ruang Disk 📂](https://dalam.web.id/sistem-terbuka/du-linux-panduan)
+### 34. [Panduan Lengkap du di Linux: Cek Pemakaian Ruang Disk 📂](https://dalam.web.id/sistem-terbuka/du-linux-panduan)
 📅 **Tanggal:** 20 Jul 2013
 
 [![Panduan Lengkap du di Linux: Cek Pemakaian Ruang Disk 📂](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/c23ef4564d8db73f.webp)](https://dalam.web.id/sistem-terbuka/du-linux-panduan)
@@ -273,7 +309,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 31. [Tips & Trik Linux: Pahami Perintah 'Alias' Biar Nge-terminal Lebih Cepat! ⚡](https://dalam.web.id/sistem-terbuka/alias-linux)
+### 35. [Tips & Trik Linux: Pahami Perintah 'Alias' Biar Nge-terminal Lebih Cepat! ⚡](https://dalam.web.id/sistem-terbuka/alias-linux)
 📅 **Tanggal:** 20 Jul 2013
 
 [![Tips & Trik Linux: Pahami Perintah 'Alias' Biar Nge-terminal Lebih Cepat! ⚡](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/240a3726952fdfb0.webp)](https://dalam.web.id/sistem-terbuka/alias-linux)
@@ -282,7 +318,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 32. [Cara Install Coffee di Linux Biar Gak Ngantuk Lagi ☕](https://dalam.web.id/sistem-terbuka/install-coffee-linux)
+### 36. [Cara Install Coffee di Linux Biar Gak Ngantuk Lagi ☕](https://dalam.web.id/sistem-terbuka/install-coffee-linux)
 📅 **Tanggal:** 8 Jul 2013
 
 [![Cara Install Coffee di Linux Biar Gak Ngantuk Lagi ☕](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC3bgljtQcodNavAjkAz7XSnYjE9EeFklQWcl175ku7xRepodzLoBbJx5FyUmJCPJ6bK88NSVU2K04t8sIdX7Ukr37NjASHX6iF9MGcMjp0soAxPDieSsuHdU8JyQAMzI5gBgBXBCIaH7iJ8br5pmP8zxUQh5UJMquF33I-XUaX9-tS7sTcOcEPmMBEh0/s1600/1.webp)](https://dalam.web.id/sistem-terbuka/install-coffee-linux)
@@ -291,7 +327,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 33. [Analisis RAM Laptop Anda: Tipe, Kapasitas, dan Upgrade (dmidecode) ⚡](https://dalam.web.id/sistem-terbuka/analisis-ram-dmidecode)
+### 37. [Analisis RAM Laptop Anda: Tipe, Kapasitas, dan Upgrade (dmidecode) ⚡](https://dalam.web.id/sistem-terbuka/analisis-ram-dmidecode)
 📅 **Tanggal:** 4 Jul 2013
 
 [![Analisis RAM Laptop Anda: Tipe, Kapasitas, dan Upgrade (dmidecode) ⚡](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh039DqQVNWSf6LYEMM0AWBAN1OLtoFz6zSTeScSeD8-2KB-kQ2v30EkEBCkoyEVDb66ZjR6NaFm3dJJNp87bWBOG7BNnhshB6R4aKEo3xPlsDgr9E-nrF-YglCxXijS7dpiUKQfqpozoXcki4u2rSy_htvHd8YJLzv7Aw8EPs1qJJbMDek_pkxp8mhIX4/s1600/sodimmdimm.webp)](https://dalam.web.id/sistem-terbuka/analisis-ram-dmidecode)
@@ -300,7 +336,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 34. [Panduan Lengkap Migrasi Windows ke GNU/Linux Perusahaan](https://dalam.web.id/sistem-terbuka/migrasi-windows-linux)
+### 38. [Panduan Lengkap Migrasi Windows ke GNU/Linux Perusahaan](https://dalam.web.id/sistem-terbuka/migrasi-windows-linux)
 📅 **Tanggal:** 20 Jul 2012
 
 [![Panduan Lengkap Migrasi Windows ke GNU/Linux Perusahaan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhFd6EHgt4f6xjcA4QvpsjpRJ4uW7zFjfRShxy52StZfhbQ46VX964DgnG1-i1FDi7CVKEGZvx4QaXRueFrtLG-I-9KjUpyQayQ-OvZAWnPkfHTdW_uUWeQrW-6hhmHCUBdG_o7PzsY1zIL1k7rm518WjL0yQc6CfDRjC2Ex6YRdWi5LFyEz2A3OYZhZQ/s1600/20-wallpaper.webp)](https://dalam.web.id/sistem-terbuka/migrasi-windows-linux)
@@ -309,7 +345,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 35. [Install Sabily - Panduan Lengkap Linux Muslim Edition](https://dalam.web.id/sistem-terbuka/install-sabily)
+### 39. [Install Sabily - Panduan Lengkap Linux Muslim Edition](https://dalam.web.id/sistem-terbuka/install-sabily)
 📅 **Tanggal:** 29 Sep 2011
 
 [![Install Sabily - Panduan Lengkap Linux Muslim Edition](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/629ddf2af6bbd2c0.webp)](https://dalam.web.id/sistem-terbuka/install-sabily)
@@ -318,7 +354,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 36. [Kubuntu 11.10 - Panduan dan Pengalaman](https://dalam.web.id/sistem-terbuka/kubuntu-11-10)
+### 40. [Kubuntu 11.10 - Panduan dan Pengalaman](https://dalam.web.id/sistem-terbuka/kubuntu-11-10)
 📅 **Tanggal:** 29 Sep 2011
 
 [![Kubuntu 11.10 - Panduan dan Pengalaman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/bbf471cd1c977d0c.webp)](https://dalam.web.id/sistem-terbuka/kubuntu-11-10)
@@ -327,7 +363,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 37. [Upgrade Online Ubuntu 10.04 - Panduan Lengkap](https://dalam.web.id/sistem-terbuka/upgrade-online-10-04)
+### 41. [Upgrade Online Ubuntu 10.04 - Panduan Lengkap](https://dalam.web.id/sistem-terbuka/upgrade-online-10-04)
 📅 **Tanggal:** 29 Sep 2011
 
 [![Upgrade Online Ubuntu 10.04 - Panduan Lengkap](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/4b70ea2ddb9a125a.webp)](https://dalam.web.id/sistem-terbuka/upgrade-online-10-04)
@@ -336,7 +372,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 38. [Rsync -a vs Rsync -a --delete: Pilih Mana untuk Backup?](https://dalam.web.id/sistem-terbuka/rsync-a-vs-delete)
+### 42. [Rsync -a vs Rsync -a --delete: Pilih Mana untuk Backup?](https://dalam.web.id/sistem-terbuka/rsync-a-vs-delete)
 📅 **Tanggal:** 24 Jul 2011
 
 [![Rsync -a vs Rsync -a --delete: Pilih Mana untuk Backup?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsCWWASF3qWLxAxozNMaX5uIOo9DMOA8Je9stiJcPgvUwaA0zM3vntYPPMSg-qVAdM9gRLDZzfXquvzClBBaQk58eDTs_t67CoNRMJTsmpLzoEnn0gtQ-yppewn_ghqWbC_ey-Uq0zGmoXj8SH-sTpXmR4R19uy5TthtBlVtgXEKzjSKPkUQMG43dAv6c/s1600/Screenshot_20251027_092645.webp)](https://dalam.web.id/sistem-terbuka/rsync-a-vs-delete)
@@ -345,7 +381,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 39. [Cara Setting Sudo Tanpa Password di Ubuntu (Aman & Gampang)](https://dalam.web.id/sistem-terbuka/sudo-tanpa-password)
+### 43. [Cara Setting Sudo Tanpa Password di Ubuntu (Aman & Gampang)](https://dalam.web.id/sistem-terbuka/sudo-tanpa-password)
 📅 **Tanggal:** 1 Jul 2011
 
 [![Cara Setting Sudo Tanpa Password di Ubuntu (Aman & Gampang)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/5666a1c59c11307b.webp)](https://dalam.web.id/sistem-terbuka/sudo-tanpa-password)
@@ -354,7 +390,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 40. [Semangat Belajar Open Source di Kamar Kos: Kisah Natty Release Party](https://dalam.web.id/sistem-terbuka/natty-release-party-SMKN3)
+### 44. [Semangat Belajar Open Source di Kamar Kos: Kisah Natty Release Party](https://dalam.web.id/sistem-terbuka/natty-release-party-SMKN3)
 📅 **Tanggal:** 12 Jun 2011
 
 [![Semangat Belajar Open Source di Kamar Kos: Kisah Natty Release Party](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/93ab23316c3706b9.webp)](https://dalam.web.id/sistem-terbuka/natty-release-party-SMKN3)
@@ -363,7 +399,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 41. [Dilema Pengguna Biasa Pindah ke Linux: Nyaman Tanpa Terminal](https://dalam.web.id/sistem-terbuka/linux-tanpa-terminal)
+### 45. [Dilema Pengguna Biasa Pindah ke Linux: Nyaman Tanpa Terminal](https://dalam.web.id/sistem-terbuka/linux-tanpa-terminal)
 📅 **Tanggal:** 20 Jan 2011
 
 [![Dilema Pengguna Biasa Pindah ke Linux: Nyaman Tanpa Terminal](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO_tHGWGURdkubbWYaysqwezM71H5YfHjE1_MX45TXtDXK3EN6P2KVCIOOY2EJ6A_GA585bCNomUAS88X0TQKU5QEHgnQuQm8c1I2Qgi3M2jqk0NMsJ9DKlYxSojfUO33CveDrkGnM7kkeqcKTVvENvvXn9qKcT7CnHzosnqLKqK0mO0ghfQ4GyrpjIks/s1600/softwaremanger.webp)](https://dalam.web.id/sistem-terbuka/linux-tanpa-terminal)
@@ -372,7 +408,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 42. [Ngoprek Conky Bahasa Indonesia: Monitor Sistem Jadi Lebih Keren! 🖥️](https://dalam.web.id/sistem-terbuka/conky-bahasa-indonesia)
+### 46. [Ngoprek Conky Bahasa Indonesia: Monitor Sistem Jadi Lebih Keren! 🖥️](https://dalam.web.id/sistem-terbuka/conky-bahasa-indonesia)
 📅 **Tanggal:** 20 Jan 2011
 
 [![Ngoprek Conky Bahasa Indonesia: Monitor Sistem Jadi Lebih Keren! 🖥️](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFnlE7f7oXiYTtblRfXHVBsMgDh01nsqUu6eInFU5qd1GBvn4MGaBtKeJtZ8Wj2qPiwk3-Sw97w9FpTDjqyRdNpAIMKGhkVD86Z0TCssFGxKxJT9qfbZyQ-ohX1nh9xYaaPsOeDOkHHGufIAAKsxFpoiyIremi_gad7Uq5rFl85ZLPHWyoLe2A9WlR9qk/s1600/congky-indonesia.webp)](https://dalam.web.id/sistem-terbuka/conky-bahasa-indonesia)
@@ -381,7 +417,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 43. [Migrasi Windows ke Linux Itu Gampang: Panduan Langkah Demi Langkah](https://dalam.web.id/sistem-terbuka/migrasi-windows-ke-linux)
+### 47. [Migrasi Windows ke Linux Itu Gampang: Panduan Langkah Demi Langkah](https://dalam.web.id/sistem-terbuka/migrasi-windows-ke-linux)
 📅 **Tanggal:** 20 Des 2010
 
 [![Migrasi Windows ke Linux Itu Gampang: Panduan Langkah Demi Langkah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju3a1gH1r5DKoINQPuJ7OpOimN7UMdN4xhAxTjPDFfgS0cIWxnVSdOtBkT4GVMkRbrql0HGTsZypVdKRBEm7MOsrSra8KES9QgJcnjrgyEpHsfTMw8T-ncuMTADcv957NSMZmMQxbbRMo1rGDH0kG4_2m5CftvB7SphgupfpJ6pfw2Ee9F2yYMG1MzK2Y/s1600/zxzxzx.webp)](https://dalam.web.id/sistem-terbuka/migrasi-windows-ke-linux)
@@ -390,7 +426,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 44. [Kenapa Sekolah Wajib Beralih ke OSS Demi Hemat Anggaran](https://dalam.web.id/sistem-terbuka/oss-di-sekolah)
+### 48. [Kenapa Sekolah Wajib Beralih ke OSS Demi Hemat Anggaran](https://dalam.web.id/sistem-terbuka/oss-di-sekolah)
 📅 **Tanggal:** 15 Nov 2010
 
 [![Kenapa Sekolah Wajib Beralih ke OSS Demi Hemat Anggaran](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/3c9cafba4de4d9df.webp)](https://dalam.web.id/sistem-terbuka/oss-di-sekolah)
@@ -399,7 +435,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 45. [Pesta Rilis Ubuntu 10.10 Maverick Meerkat - STMIK STIKOM Balikpapan](https://dalam.web.id/sistem-terbuka/ubuntu-1010-maverick)
+### 49. [Pesta Rilis Ubuntu 10.10 Maverick Meerkat - STMIK STIKOM Balikpapan](https://dalam.web.id/sistem-terbuka/ubuntu-1010-maverick)
 📅 **Tanggal:** 14 Okt 2010
 
 [![Pesta Rilis Ubuntu 10.10 Maverick Meerkat - STMIK STIKOM Balikpapan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilSHAjh-EvIbI38A1X3YOEzX3dwSa2aAsbHQjXutcbkERcJLdEor1nAiZvE_jc5NXFtw506ZR2ym-tm2tJSFJDYSQ20cW7PxmNos0HVldcQMyUNy22fj30ryxFxyd4_k0J9ODKAwEd5EjO/s600/photobersamapanitiapese.webp)](https://dalam.web.id/sistem-terbuka/ubuntu-1010-maverick)
@@ -408,7 +444,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 46. [Ubuntu Sampai Bontang: Antara Bangga dan Luruskan Informasi](https://dalam.web.id/sistem-terbuka/ubuntu-di-bontang)
+### 50. [Ubuntu Sampai Bontang: Antara Bangga dan Luruskan Informasi](https://dalam.web.id/sistem-terbuka/ubuntu-di-bontang)
 📅 **Tanggal:** 14 Okt 2010
 
 [![Ubuntu Sampai Bontang: Antara Bangga dan Luruskan Informasi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDmqZIXUzjQWX0OrmoLNakYGMmsAt8g8MoVST2gtJSFui2Bli8kasho7PlFd4W2G4amOU1a6wcCqxuPSSmIRxT5IEqegKhn6f9IV-2lWumuJk1ugZo0SpjWzZ31BxvamDi7-nTzm4YY1KO/s16000/angkotubuntu.webp)](https://dalam.web.id/sistem-terbuka/ubuntu-di-bontang)
@@ -417,7 +453,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 47. [XPenguins: Animasi Penguin Lucu di Layar Linux](https://dalam.web.id/sistem-terbuka/xpenguins)
+### 51. [XPenguins: Animasi Penguin Lucu di Layar Linux](https://dalam.web.id/sistem-terbuka/xpenguins)
 📅 **Tanggal:** 14 Okt 2010
 
 [![XPenguins: Animasi Penguin Lucu di Layar Linux](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/3bea39bc6058d4f1.webp)](https://dalam.web.id/sistem-terbuka/xpenguins)
@@ -426,7 +462,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 48. [Satu Hari Bersama Komunitas Ubuntu](https://dalam.web.id/sistem-terbuka/ergonomi-darurat-ubuntu)
+### 52. [Satu Hari Bersama Komunitas Ubuntu](https://dalam.web.id/sistem-terbuka/ergonomi-darurat-ubuntu)
 📅 **Tanggal:** 25 Feb 2010
 
 [![Satu Hari Bersama Komunitas Ubuntu](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYiLxXhgJ2KEDvnxk0wO6e7aOSXZnbCgA0Rl7HB8AHrgR4cXHigI5MS3PCAsJLCn-NrI_cRvPjrSwk9IMq5y0k3VSthtXxLiq-1zIxo9h1Lv5i9rGzs-7WTyV3Dud4v_Y-ZNdt-puwYBHq/s1600/mbre_1jkndl8j31.webp)](https://dalam.web.id/sistem-terbuka/ergonomi-darurat-ubuntu)
@@ -435,7 +471,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 49. [Ngoprek Bareng SPG Ubuntu Jogja di GCOS 2009 Jakarta](https://dalam.web.id/sistem-terbuka/gcos-2009-ngoprek-spg-ubuntu-jogja)
+### 53. [Ngoprek Bareng SPG Ubuntu Jogja di GCOS 2009 Jakarta](https://dalam.web.id/sistem-terbuka/gcos-2009-ngoprek-spg-ubuntu-jogja)
 📅 **Tanggal:** 20 Nov 2009
 
 [![Ngoprek Bareng SPG Ubuntu Jogja di GCOS 2009 Jakarta](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdW4blweq_8XOLDjC6FZptgnqp1YsR1GQG6qcGtXFN9opwknEGhDlwcLUwKtsg_TB0tlNg8OwAfbYpkS2TMuDganL6oPPmtEF4U-p1RT_xitvR274wByfSWyE8G75Vgw1-JIfAdgM3728/s1600/geeks+at+aryaduta+2.resized.webp)](https://dalam.web.id/sistem-terbuka/gcos-2009-ngoprek-spg-ubuntu-jogja)
@@ -444,7 +480,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 50. [Celana Batik Ubuntu Jogja GCOS 2009](https://dalam.web.id/sistem-terbuka/ubuntu-jogja-gcos-2009-celana-batik)
+### 54. [Celana Batik Ubuntu Jogja GCOS 2009](https://dalam.web.id/sistem-terbuka/ubuntu-jogja-gcos-2009-celana-batik)
 📅 **Tanggal:** 4 Nov 2009
 
 [![Celana Batik Ubuntu Jogja GCOS 2009](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEit8xsZCcvCA8Z52ndiv4bJTfmv13kqcJK75E5BoQxuisot9Comb_OUToCANc0R6nX_EjeSC9gr5uWY2SxcvWy9JdvQqwXL3D6mNdu6EUwDEKxT2KTQTrGhlhRI3loOIfXQ-7hsYTdP3_M/s16000/screenshot_004.webp)](https://dalam.web.id/sistem-terbuka/ubuntu-jogja-gcos-2009-celana-batik)
@@ -453,7 +489,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 51. [Ubuntu Jogja Juara FOSS GCOS 2009](https://dalam.web.id/sistem-terbuka/ubuntu-jogja-juara-foss-gcos-2009)
+### 55. [Ubuntu Jogja Juara FOSS GCOS 2009](https://dalam.web.id/sistem-terbuka/ubuntu-jogja-juara-foss-gcos-2009)
 📅 **Tanggal:** 4 Nov 2009
 
 [![Ubuntu Jogja Juara FOSS GCOS 2009](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgghkB7Y8an0qGjNM-4fAHLvnt8VOqfrvA3fSKQzv5SzfHtRHmuovZC93o3EclL8BvTgYAupfBbYDo16HQ2BPyJgKdzvgVtNS7VIbSkKO_huQRL9BQhY5bx9GTiY3B1jF-lJfkE_-EoAy4/s320/terima-penghargaan.webp)](https://dalam.web.id/sistem-terbuka/ubuntu-jogja-juara-foss-gcos-2009)
@@ -462,7 +498,7 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-### 52. [Ubuntu Jogja ke GCOS Jakarta](https://dalam.web.id/sistem-terbuka/perjalanan-ubuntu-jogja-gcos)
+### 56. [Ubuntu Jogja ke GCOS Jakarta](https://dalam.web.id/sistem-terbuka/perjalanan-ubuntu-jogja-gcos)
 📅 **Tanggal:** 31 Okt 2009
 
 [![Ubuntu Jogja ke GCOS Jakarta](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB_2Lo7l8GxQOg7vWjozbH2wo4WMFXd6fZudBp2bBwnQU80WCRxWJmYD_RSmrTNBpE-Qi3znMvXZfn05vV8yh_45venwb9Tjv6TiTJJNgVXKVwggOa6IRsC3l8SpBIC6sdS47VmU6VTnQ/s16000/DSCN2857.webp)](https://dalam.web.id/sistem-terbuka/perjalanan-ubuntu-jogja-gcos)
@@ -471,4 +507,4 @@ Kumpulan artikel **Sistem Terbuka** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 3/10/2026, 07.46.21*
+*Diperbarui otomatis pada: 3/10/2026, 13.09.13*

@@ -1,9 +1,45 @@
 # Warta Tekno
 
 Kumpulan artikel **Warta Tekno** di Layar Kosong.
-*Total saat ini: 52 artikel*
+*Total saat ini: 56 artikel*
 
-### 1. [Mengatasi Git Merge Conflict dengan Santai](https://dalam.web.id/warta-tekno/git-merge-conflict)
+### 1. [npm audit Menemukan Vulnerability 'High'? Jangan Panik, Ini Penjelasannya!](https://dalam.web.id/warta-tekno/memahami-npm-audit-vulnerability)
+📅 **Tanggal:** 13 Sep 2025
+
+[![npm audit Menemukan Vulnerability 'High'? Jangan Panik, Ini Penjelasannya!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/images.unsplash.com/photo-1542831371-29b0f74f9713.webp)](https://dalam.web.id/warta-tekno/memahami-npm-audit-vulnerability)
+
+> Mendapat laporan kerentanan (vulnerability) high severity dari npm audit seperti ReDoS? ini menjelaskan artinya, risikonya, dan apa yang harus dilakukan.
+
+---
+
+### 2. [Membongkar Misteri Ikon di Log GitHub Actions - Panduan Lengkap](https://dalam.web.id/warta-tekno/memahami-ikon-github-actions)
+📅 **Tanggal:** 13 Sep 2025
+
+[![Membongkar Misteri Ikon di Log GitHub Actions - Panduan Lengkap](https://raw.githubusercontent.com/frijal/layarkosong/main/img/memahami-ikon-github-actions.webp)](https://dalam.web.id/warta-tekno/memahami-ikon-github-actions)
+
+> Pernah bingung dengan arti ikon centang hijau, silang merah, atau lingkaran biru di log GitHub Actions? Artikel ini membahas tuntas arti setiap ikon secara santai dan mudah dipahami.
+
+---
+
+### 3. [Error 'Non-Fast-Forward' Saat git push? Ini Penjelasan dan Solusinya!](https://dalam.web.id/warta-tekno/mengatasi-error-git-push-non-fast-forward)
+📅 **Tanggal:** 13 Sep 2025
+
+[![Error 'Non-Fast-Forward' Saat git push? Ini Penjelasan dan Solusinya!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/mengatasi-error-git-push-non-fast-forward.webp)](https://dalam.web.id/warta-tekno/mengatasi-error-git-push-non-fast-forward)
+
+> dan mudah dipahami untuk mengatasi error
+
+---
+
+### 4. [Git Fetch vs Pull: Cara Aman Update Repo Lokal Tanpa Kehilangan Perubahan](https://dalam.web.id/warta-tekno/git-fetch-vs-pull)
+📅 **Tanggal:** 11 Sep 2025
+
+[![Git Fetch vs Pull: Cara Aman Update Repo Lokal Tanpa Kehilangan Perubahan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/git-fetch-vs-pull.webp)](https://dalam.web.id/warta-tekno/git-fetch-vs-pull)
+
+> dan detail untuk memperbarui repository Git lokal Anda dengan aman menggunakan git fetch dan git stash, menghindari konflik dan perubahan tak terduga dari git pull.
+
+---
+
+### 5. [Mengatasi Git Merge Conflict dengan Santai](https://dalam.web.id/warta-tekno/git-merge-conflict)
 📅 **Tanggal:** 11 Sep 2025
 
 [![Mengatasi Git Merge Conflict dengan Santai](https://raw.githubusercontent.com/frijal/layarkosong/main/img/git-merge-conflict.webp)](https://dalam.web.id/warta-tekno/git-merge-conflict)
@@ -12,7 +48,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 2. [Cara Jitu Membuat Windows 11 Lebih Ringan di CPU Lawas](https://dalam.web.id/warta-tekno/Windows-11-lebih-ringan-untuk-CPU-lawas)
+### 6. [Cara Jitu Membuat Windows 11 Lebih Ringan di CPU Lawas](https://dalam.web.id/warta-tekno/Windows-11-lebih-ringan-untuk-CPU-lawas)
 📅 **Tanggal:** 10 Sep 2025
 
 [![Cara Jitu Membuat Windows 11 Lebih Ringan di CPU Lawas](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/dac8523bd6a000a8.webp)](https://dalam.web.id/warta-tekno/Windows-11-lebih-ringan-untuk-CPU-lawas)
@@ -21,7 +57,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 3. [Panduan Lengkap: Perbaiki “cannot run ssh” di Git (Semua Platform)](https://dalam.web.id/warta-tekno/fix-git-ssh-index)
+### 7. [Panduan Lengkap: Perbaiki “cannot run ssh” di Git (Semua Platform)](https://dalam.web.id/warta-tekno/fix-git-ssh-index)
 📅 **Tanggal:** 22 Agu 2025
 
 [![Panduan Lengkap: Perbaiki “cannot run ssh” di Git (Semua Platform)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/upload.wikimedia.org/wikipedia/commons/3/34/Slackware_logo.webp)](https://dalam.web.id/warta-tekno/fix-git-ssh-index)
@@ -30,7 +66,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 4. [Perbaiki Error “cannot run ssh” di Git - macOS](https://dalam.web.id/warta-tekno/fix-git-ssh-macos)
+### 8. [Perbaiki Error “cannot run ssh” di Git - macOS](https://dalam.web.id/warta-tekno/fix-git-ssh-macos)
 📅 **Tanggal:** 22 Agu 2025
 
 [![Perbaiki Error “cannot run ssh” di Git - macOS](https://raw.githubusercontent.com/frijal/layarkosong/main/img/fix-git-ssh-macos.webp)](https://dalam.web.id/warta-tekno/fix-git-ssh-macos)
@@ -39,7 +75,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 5. [Claude - AI Jagoan Buat Coding dan Matematika](https://dalam.web.id/warta-tekno/claude-ai-terbaik)
+### 9. [Claude - AI Jagoan Buat Coding dan Matematika](https://dalam.web.id/warta-tekno/claude-ai-terbaik)
 📅 **Tanggal:** 14 Agu 2025
 
 [![Claude - AI Jagoan Buat Coding dan Matematika](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgK5ydH9pJ1GayVywJNImQDcbuTIC3QBtcAW045ZOBczjn9Mj44HJmttQBfUiTZeoIS9011xtiPRCzVGNqaITPM4t8OsIWxBFvQVkejMDMs9uTn9AA4qRqGMPbYgK_ZclGY-1m57izLDXWLrF2paABsWi5Mtp-CtAMjSYmxOye1Z-Wy2bw-rDr4TiShRl8/s1600/claude-ai.webp)](https://dalam.web.id/warta-tekno/claude-ai-terbaik)
@@ -48,7 +84,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 6. [ChatGPT - AI Chatbot Paling Asyik dan Serbaguna](https://dalam.web.id/warta-tekno/chatgpt-terbaik-umum)
+### 10. [ChatGPT - AI Chatbot Paling Asyik dan Serbaguna](https://dalam.web.id/warta-tekno/chatgpt-terbaik-umum)
 📅 **Tanggal:** 14 Agu 2025
 
 [![ChatGPT - AI Chatbot Paling Asyik dan Serbaguna](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixJG3kWuEgLqPIqZrOvcR6PC-i-wa19ViIdqtvpJJQGjSG6ponPSX0OZZzwbcfe-gAKrLj1-Qhx9HvLYicgdaPfDnrEl_Ucg5e1xaASkpa97UdGHhILbQDH0OmUErWdM3t2yle54RKDfEpYV4PWpzqthG16F4cwAmYExI71BDMJJsyb6EDfkJUGU6NgQw/s1600/chtgpt.webp)](https://dalam.web.id/warta-tekno/chatgpt-terbaik-umum)
@@ -57,7 +93,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 7. [Jangan Cuma Andalkan Satu AI, Manfaatkan Kelebihan Masing-Masing!](https://dalam.web.id/warta-tekno/jangan-andalkan-satu-ai)
+### 11. [Jangan Cuma Andalkan Satu AI, Manfaatkan Kelebihan Masing-Masing!](https://dalam.web.id/warta-tekno/jangan-andalkan-satu-ai)
 📅 **Tanggal:** 14 Agu 2025
 
 [![Jangan Cuma Andalkan Satu AI, Manfaatkan Kelebihan Masing-Masing!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixJG3kWuEgLqPIqZrOvcR6PC-i-wa19ViIdqtvpJJQGjSG6ponPSX0OZZzwbcfe-gAKrLj1-Qhx9HvLYicgdaPfDnrEl_Ucg5e1xaASkpa97UdGHhILbQDH0OmUErWdM3t2yle54RKDfEpYV4PWpzqthG16F4cwAmYExI71BDMJJsyb6EDfkJUGU6NgQw/s1600/chtgpt.webp)](https://dalam.web.id/warta-tekno/jangan-andalkan-satu-ai)
@@ -66,7 +102,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 8. [Grammarly: Nulis Keren dan Profesional Pakai Bantuan AI](https://dalam.web.id/warta-tekno/grammarly-ai-writing-assistant)
+### 12. [Grammarly: Nulis Keren dan Profesional Pakai Bantuan AI](https://dalam.web.id/warta-tekno/grammarly-ai-writing-assistant)
 📅 **Tanggal:** 6 Agu 2025
 
 [![Grammarly: Nulis Keren dan Profesional Pakai Bantuan AI](https://raw.githubusercontent.com/frijal/layarkosong/main/img/grammarly-ai-writing-assistant.webp)](https://dalam.web.id/warta-tekno/grammarly-ai-writing-assistant)
@@ -75,7 +111,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 9. [.ai: membuat Konten Iklan yang Menjual dalam Sekejap](https://dalam.web.id/warta-tekno/copy-ai-konten-otomatis)
+### 13. [.ai: membuat Konten Iklan yang Menjual dalam Sekejap](https://dalam.web.id/warta-tekno/copy-ai-konten-otomatis)
 📅 **Tanggal:** 6 Agu 2025
 
 [![.ai: membuat Konten Iklan yang Menjual dalam Sekejap](https://raw.githubusercontent.com/frijal/layarkosong/main/img/copy-ai-konten-otomatis.webp)](https://dalam.web.id/warta-tekno/copy-ai-konten-otomatis)
@@ -84,7 +120,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 10. [ChatGPT: Asisten Virtual Serbaguna untuk UMKM & Pelajar](https://dalam.web.id/warta-tekno/chatgpt-asisten-virtual-umkm)
+### 14. [ChatGPT: Asisten Virtual Serbaguna untuk UMKM & Pelajar](https://dalam.web.id/warta-tekno/chatgpt-asisten-virtual-umkm)
 📅 **Tanggal:** 6 Agu 2025
 
 [![ChatGPT: Asisten Virtual Serbaguna untuk UMKM & Pelajar](https://raw.githubusercontent.com/frijal/layarkosong/main/img/chatgpt-asisten-virtual-umkm.webp)](https://dalam.web.id/warta-tekno/chatgpt-asisten-virtual-umkm)
@@ -93,7 +129,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 11. [Canva Magic Studio: Desain Keren Tanpa rumit Pakai AI](https://dalam.web.id/warta-tekno/canva-magic-studio-desain-ai)
+### 15. [Canva Magic Studio: Desain Keren Tanpa rumit Pakai AI](https://dalam.web.id/warta-tekno/canva-magic-studio-desain-ai)
 📅 **Tanggal:** 6 Agu 2025
 
 [![Canva Magic Studio: Desain Keren Tanpa rumit Pakai AI](https://raw.githubusercontent.com/frijal/layarkosong/main/img/canva-magic-studio-desain-ai.webp)](https://dalam.web.id/warta-tekno/canva-magic-studio-desain-ai)
@@ -102,7 +138,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 12. [Pertanyaan Umum tentang AI untuk UMKM](https://dalam.web.id/warta-tekno/faq-ai-umkm)
+### 16. [Pertanyaan Umum tentang AI untuk UMKM](https://dalam.web.id/warta-tekno/faq-ai-umkm)
 📅 **Tanggal:** 6 Agu 2025
 
 [![Pertanyaan Umum tentang AI untuk UMKM](https://raw.githubusercontent.com/frijal/layarkosong/main/img/faq-ai-umkm.webp)](https://dalam.web.id/warta-tekno/faq-ai-umkm)
@@ -111,7 +147,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 13. [Gemini AI: Asisten Virtual Serbaguna untuk UMKM & Pelajar](https://dalam.web.id/warta-tekno/gemini-asisten-virtual-umkm)
+### 17. [Gemini AI: Asisten Virtual Serbaguna untuk UMKM & Pelajar](https://dalam.web.id/warta-tekno/gemini-asisten-virtual-umkm)
 📅 **Tanggal:** 6 Agu 2025
 
 [![Gemini AI: Asisten Virtual Serbaguna untuk UMKM & Pelajar](https://raw.githubusercontent.com/frijal/layarkosong/main/img/gemini-asisten-virtual-umkm.webp)](https://dalam.web.id/warta-tekno/gemini-asisten-virtual-umkm)
@@ -120,7 +156,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 14. [Jasper AI: Mesin Penulis Konten Super Cepat](https://dalam.web.id/warta-tekno/jasper-ai-content-writer)
+### 18. [Jasper AI: Mesin Penulis Konten Super Cepat](https://dalam.web.id/warta-tekno/jasper-ai-content-writer)
 📅 **Tanggal:** 6 Agu 2025
 
 [![Jasper AI: Mesin Penulis Konten Super Cepat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/jasper-ai-content-writer.webp)](https://dalam.web.id/warta-tekno/jasper-ai-content-writer)
@@ -129,7 +165,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 15. [Mengatasi Error Private Email di GitHub: Panduan Konfigurasi Noreply](https://dalam.web.id/warta-tekno/konfigurasi-git-email-noreply)
+### 19. [Mengatasi Error Private Email di GitHub: Panduan Konfigurasi Noreply](https://dalam.web.id/warta-tekno/konfigurasi-git-email-noreply)
 📅 **Tanggal:** 29 Jul 2025
 
 [![Mengatasi Error Private Email di GitHub: Panduan Konfigurasi Noreply](https://raw.githubusercontent.com/frijal/layarkosong/main/img/konfigurasi-git-email-noreply.webp)](https://dalam.web.id/warta-tekno/konfigurasi-git-email-noreply)
@@ -138,7 +174,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 16. [Cara Mematikan Laptop yang Benar dan Aman](https://dalam.web.id/warta-tekno/cara-mematikan-laptop-yang-benar)
+### 20. [Cara Mematikan Laptop yang Benar dan Aman](https://dalam.web.id/warta-tekno/cara-mematikan-laptop-yang-benar)
 📅 **Tanggal:** 13 Jul 2025
 
 [![Cara Mematikan Laptop yang Benar dan Aman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/28356d4a6198aff6.webp)](https://dalam.web.id/warta-tekno/cara-mematikan-laptop-yang-benar)
@@ -147,7 +183,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 17. [Mengenal Wine Linux: Penerjemah Ajaib, Bukan Sekadar Emulator](https://dalam.web.id/warta-tekno/wine-bukan-emulator)
+### 21. [Mengenal Wine Linux: Penerjemah Ajaib, Bukan Sekadar Emulator](https://dalam.web.id/warta-tekno/wine-bukan-emulator)
 📅 **Tanggal:** 12 Jul 2025
 
 [![Mengenal Wine Linux: Penerjemah Ajaib, Bukan Sekadar Emulator](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/e99eeca710f62b00.webp)](https://dalam.web.id/warta-tekno/wine-bukan-emulator)
@@ -156,7 +192,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 18. [Refresh GitHub Codespaces dari browser: Rebuild, Full Rebuild, Restart](https://dalam.web.id/warta-tekno/refresh-codespaces-browser-github)
+### 22. [Refresh GitHub Codespaces dari browser: Rebuild, Full Rebuild, Restart](https://dalam.web.id/warta-tekno/refresh-codespaces-browser-github)
 📅 **Tanggal:** 8 Jun 2025
 
 [![Refresh GitHub Codespaces dari browser: Rebuild, Full Rebuild, Restart](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOxYcyBbPN-C9uuE7TIR7rRoO1JA9OCZRoXze_Tc87jcbAyPffQkSljn9UiyfLZrZVW33-ItxUUbnrZse-5izb7XYzWGaLnEXhwFIjbStJKPfC1LDcoYIwoMOOVEUyPAcnpCwFTNRiJf1nfU2xYs59sRUq-CkFjHrxxR4mzj317JUK8asTKAYJ8UfBP98/s1600/Copilot_20251006_215118.webp)](https://dalam.web.id/warta-tekno/refresh-codespaces-browser-github)
@@ -165,7 +201,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 19. [SSH3: Evolusi Keamanan dan Kecepatan di Era Internet Modern](https://dalam.web.id/warta-tekno/ssh3-evolusi-keamanan)
+### 23. [SSH3: Evolusi Keamanan dan Kecepatan di Era Internet Modern](https://dalam.web.id/warta-tekno/ssh3-evolusi-keamanan)
 📅 **Tanggal:** 8 Jun 2025
 
 [![SSH3: Evolusi Keamanan dan Kecepatan di Era Internet Modern](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaupjz-fdFQV0A_v0YyQgVyVylHGjgPX684A5qgSH_44BaahHcOudPRKWjpkEh_b0BDxL2vFsMa_foPKT9eWBBtbGgBe3dPwl8jlux8krkBXChY5TVJw0oK9E-G4DYAKlf52BnRwK-DNCKEqhxFnATCL6N2EazUCWjNI1hUKoK8tAb6XDiHV0YAsh3kBY/s1600/ssh3.webp)](https://dalam.web.id/warta-tekno/ssh3-evolusi-keamanan)
@@ -174,7 +210,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 20. [Kenalan Sama Strategi Branching Populer di GitHub 📊](https://dalam.web.id/warta-tekno/strategi-branching-github)
+### 24. [Kenalan Sama Strategi Branching Populer di GitHub 📊](https://dalam.web.id/warta-tekno/strategi-branching-github)
 📅 **Tanggal:** 8 Jun 2025
 
 [![Kenalan Sama Strategi Branching Populer di GitHub 📊](https://raw.githubusercontent.com/frijal/layarkosong/main/img/strategi-branching-github.webp)](https://dalam.web.id/warta-tekno/strategi-branching-github)
@@ -183,7 +219,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 21. [4 Cara Mempercepat Shutdown Windows - Tips Ampuh](https://dalam.web.id/warta-tekno/shutdown-windows-cepat)
+### 25. [4 Cara Mempercepat Shutdown Windows - Tips Ampuh](https://dalam.web.id/warta-tekno/shutdown-windows-cepat)
 📅 **Tanggal:** 8 Jun 2025
 
 [![4 Cara Mempercepat Shutdown Windows - Tips Ampuh](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-KMdK8ieHOuYwZi5QHDkPFr2Wtt-g_X6JE8gFkFQcsHTCdRULKv837UjUt87yFLOg0op43P4e3i3fqUg7cRC1vLCao1Q4p9rIw_xgLGEiWNR9hyQc1773BUosjhXNVqw6Wl_DEzYksbIR/s1600/waittokillservicetimeout_zrn5mjryip.webp)](https://dalam.web.id/warta-tekno/shutdown-windows-cepat)
@@ -192,7 +228,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 22. [Thunderbird 144: Dukungan Microsoft Exchange Hadir Oktober 2025](https://dalam.web.id/warta-tekno/thunderbird-exchange-144)
+### 26. [Thunderbird 144: Dukungan Microsoft Exchange Hadir Oktober 2025](https://dalam.web.id/warta-tekno/thunderbird-exchange-144)
 📅 **Tanggal:** 8 Jun 2025
 
 [![Thunderbird 144: Dukungan Microsoft Exchange Hadir Oktober 2025](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjq3fZWSfUH3WElJYSwVA8dSTWI_ceYZQK2NiC50pt5rgXOG4LlqlbJf9Bg0Q0lO2NBUAt-BpSkjL2MmBZ5sUB7itEBtXf4RmtEN3F8j2GtJNKTEu2TnzsXlWE6M1RfNiTHFckZ9RPbAWezhGtVz8uDOITNXDGALfQJBPI8aH1mU1CMm6nyIwyoRbc5qdU/s1600/thunderbird-exchange.webp)](https://dalam.web.id/warta-tekno/thunderbird-exchange-144)
@@ -201,7 +237,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 23. [Gemini - Jagoan Terbaik Buat Belajar dan Eksplorasi](https://dalam.web.id/warta-tekno/gemini-ai-terbaik)
+### 27. [Gemini - Jagoan Terbaik Buat Belajar dan Eksplorasi](https://dalam.web.id/warta-tekno/gemini-ai-terbaik)
 📅 **Tanggal:** 2 Jun 2025
 
 [![Gemini - Jagoan Terbaik Buat Belajar dan Eksplorasi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjT6g_iOZl1Ooh4YIvHTbLTaBiUbW1uBRM8qrsO3kXJtczJ-RrUHsRtuaNVtg6ACEZtFeq3qAI-8Bnv1AiZI6Yqimd4y-0B2G9DNtGBGYYj0KC1bzjfpUAFML_zgmEEXEGXo_vaNRlbMVNjSJBaxFfcpObZDGWzXDq1S4NJVJOfUt_kGZsnHetCCknwbco/s1600/gemini-ai.webp)](https://dalam.web.id/warta-tekno/gemini-ai-terbaik)
@@ -210,7 +246,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 24. [Panduan Lengkap Robots.txt: Rahasia SEO Mengontrol Crawling](https://dalam.web.id/warta-tekno/panduan-robots-txt)
+### 28. [Panduan Lengkap Robots.txt: Rahasia SEO Mengontrol Crawling](https://dalam.web.id/warta-tekno/panduan-robots-txt)
 📅 **Tanggal:** 31 Mei 2025
 
 [![Panduan Lengkap Robots.txt: Rahasia SEO Mengontrol Crawling](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/8c0fb81443198f90.webp)](https://dalam.web.id/warta-tekno/panduan-robots-txt)
@@ -219,7 +255,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 25. [Perangkat AI Canggih Buat UMKM dan Pelajar Naik Kelas](https://dalam.web.id/warta-tekno/tools-ai-untuk-umkm)
+### 29. [Perangkat AI Canggih Buat UMKM dan Pelajar Naik Kelas](https://dalam.web.id/warta-tekno/tools-ai-untuk-umkm)
 📅 **Tanggal:** 29 Mei 2025
 
 [![Perangkat AI Canggih Buat UMKM dan Pelajar Naik Kelas](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/1498a637b22aba98.webp)](https://dalam.web.id/warta-tekno/tools-ai-untuk-umkm)
@@ -228,7 +264,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 26. [AI: Senjata Rahasia UMKM Buat Nyaingin Raksasa](https://dalam.web.id/warta-tekno/peran-ai-bantu-umkm-bersaing)
+### 30. [AI: Senjata Rahasia UMKM Buat Nyaingin Raksasa](https://dalam.web.id/warta-tekno/peran-ai-bantu-umkm-bersaing)
 📅 **Tanggal:** 29 Mei 2025
 
 [![AI: Senjata Rahasia UMKM Buat Nyaingin Raksasa](https://raw.githubusercontent.com/frijal/layarkosong/main/img/images.unsplash.com/bf1c59742de568f5.webp)](https://dalam.web.id/warta-tekno/peran-ai-bantu-umkm-bersaing)
@@ -237,7 +273,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 27. [QuickBooks AI: Asisten Keuangan Cerdas untuk UMKM](https://dalam.web.id/warta-tekno/quickbooks-ai-keuangan-umkm)
+### 31. [QuickBooks AI: Asisten Keuangan Cerdas untuk UMKM](https://dalam.web.id/warta-tekno/quickbooks-ai-keuangan-umkm)
 📅 **Tanggal:** 29 Mei 2025
 
 [![QuickBooks AI: Asisten Keuangan Cerdas untuk UMKM](https://raw.githubusercontent.com/frijal/layarkosong/main/img/quickbooks-ai-keuangan-umkm.webp)](https://dalam.web.id/warta-tekno/quickbooks-ai-keuangan-umkm)
@@ -246,7 +282,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 28. [Notion AI: Partner Produktivitas Cerdas untuk Semua Kalangan](https://dalam.web.id/warta-tekno/notion-ai-productivity-partner)
+### 32. [Notion AI: Partner Produktivitas Cerdas untuk Semua Kalangan](https://dalam.web.id/warta-tekno/notion-ai-productivity-partner)
 📅 **Tanggal:** 29 Mei 2025
 
 [![Notion AI: Partner Produktivitas Cerdas untuk Semua Kalangan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/notion-ai-productivity-partner.webp)](https://dalam.web.id/warta-tekno/notion-ai-productivity-partner)
@@ -255,7 +291,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 29. [Tren AI di Masa Depan dan Nasib UMKM](https://dalam.web.id/warta-tekno/tren-masa-depan-ai-umkm)
+### 33. [Tren AI di Masa Depan dan Nasib UMKM](https://dalam.web.id/warta-tekno/tren-masa-depan-ai-umkm)
 📅 **Tanggal:** 29 Mei 2025
 
 [![Tren AI di Masa Depan dan Nasib UMKM](https://raw.githubusercontent.com/frijal/layarkosong/main/img/tren-masa-depan-ai-umkm.webp)](https://dalam.web.id/warta-tekno/tren-masa-depan-ai-umkm)
@@ -264,7 +300,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 30. [Tidio: Chatbot Cerdas untuk Layanan Pelanggan 24/7](https://dalam.web.id/warta-tekno/tidio-chatbot-ai)
+### 34. [Tidio: Chatbot Cerdas untuk Layanan Pelanggan 24/7](https://dalam.web.id/warta-tekno/tidio-chatbot-ai)
 📅 **Tanggal:** 29 Mei 2025
 
 [![Tidio: Chatbot Cerdas untuk Layanan Pelanggan 24/7](https://raw.githubusercontent.com/frijal/layarkosong/main/img/tidio-chatbot-ai.webp)](https://dalam.web.id/warta-tekno/tidio-chatbot-ai)
@@ -273,7 +309,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 31. [Panduan Lengkap: Membuat Skrip dapat untuk Memperbaiki HTML](https://dalam.web.id/warta-tekno/panduan-skrip-fix-html)
+### 35. [Panduan Lengkap: Membuat Skrip dapat untuk Memperbaiki HTML](https://dalam.web.id/warta-tekno/panduan-skrip-fix-html)
 📅 **Tanggal:** 29 Mei 2025
 
 [![Panduan Lengkap: Membuat Skrip dapat untuk Memperbaiki HTML](https://raw.githubusercontent.com/frijal/layarkosong/main/img/panduan-skrip-fix-html.webp)](https://dalam.web.id/warta-tekno/panduan-skrip-fix-html)
@@ -282,7 +318,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 32. [Apa Dampaknya rel="noreferrer" Tanpa target="_blank"](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target)
+### 36. [Apa Dampaknya rel="noreferrer" Tanpa target="_blank"](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target)
 📅 **Tanggal:** 23 Mei 2025
 
 [![Apa Dampaknya rel="noreferrer" Tanpa target="_blank"](https://raw.githubusercontent.com/frijal/layarkosong/main/img/noreferrer-tanpa-target.webp)](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target)
@@ -291,7 +327,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 33. [Menolak Data Anda untuk Pelatihan AI Meta: Cara, Hoaks, dan Privasi](https://dalam.web.id/warta-tekno/meta-opt-out)
+### 37. [Menolak Data Anda untuk Pelatihan AI Meta: Cara, Hoaks, dan Privasi](https://dalam.web.id/warta-tekno/meta-opt-out)
 📅 **Tanggal:** 23 Mei 2025
 
 [![Menolak Data Anda untuk Pelatihan AI Meta: Cara, Hoaks, dan Privasi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiq7K_ryLz7ORz3JCz-kZT66VfLZa9k6ADP1WTUVNz8BBZ1ejLeDzJZl8OYsUwg6lePQF3ahUAuvt-Jj7r2xTGrHozHdbwKfoXk2B2TN8ugqPn5XcpHyDvuEDQFi2xmO8kKYpV7NNn5z4LW7cMRU7me66vrOg9jZg73XmpDFZxPo3hZHEDnHfQ84_9L8JY/s1600/nsa_facebook_google_mind_control.webp)](https://dalam.web.id/warta-tekno/meta-opt-out)
@@ -300,7 +336,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 34. [Panduan GitHub CLI Interaktif: Login, Commit, PR, & Issue](https://dalam.web.id/warta-tekno/github-cli-guide)
+### 38. [Panduan GitHub CLI Interaktif: Login, Commit, PR, & Issue](https://dalam.web.id/warta-tekno/github-cli-guide)
 📅 **Tanggal:** 15 Mei 2025
 
 [![Panduan GitHub CLI Interaktif: Login, Commit, PR, & Issue](https://raw.githubusercontent.com/frijal/layarkosong/main/img/github-cli-guide.webp)](https://dalam.web.id/warta-tekno/github-cli-guide)
@@ -309,7 +345,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 35. [Kisah Migrasi Software Legal di Kutai Kartanegara](https://dalam.web.id/warta-tekno/kisah-migrasi-oss-kutai)
+### 39. [Kisah Migrasi Software Legal di Kutai Kartanegara](https://dalam.web.id/warta-tekno/kisah-migrasi-oss-kutai)
 📅 **Tanggal:** 15 Mei 2025
 
 [![Kisah Migrasi Software Legal di Kutai Kartanegara](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1UyeLmW3xXbYWK52wxfAaWeToDtM6BVqNXGyDjNQ2LMtvfVSHZVOk5D3t29vj5NncO6vnF7fZzwBXwtl-mqwcXGBuiuEOBuO2ZEVWS8MfQbMo5uBD-jVHeVjZgWK3b4get9paJmAQAxRU_w4CneNqCnIj-wtGfS0RnEd2Ni11bhgcYKMP0QU-owOo914/s1600/Gemini_Generated_Image_rar5ysrar5ysrar5.webp)](https://dalam.web.id/warta-tekno/kisah-migrasi-oss-kutai)
@@ -318,7 +354,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 36. [Cleanup Interaktif Paket Node.js untuk GitHub Pages](https://dalam.web.id/warta-tekno/cleanup)
+### 40. [Cleanup Interaktif Paket Node.js untuk GitHub Pages](https://dalam.web.id/warta-tekno/cleanup)
 📅 **Tanggal:** 7 Mei 2025
 
 [![Cleanup Interaktif Paket Node.js untuk GitHub Pages](https://raw.githubusercontent.com/frijal/layarkosong/main/img/cleanup.webp)](https://dalam.web.id/warta-tekno/cleanup)
@@ -327,7 +363,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 37. [Petunjuk Penggunaan Cleanup Tools 🪄](https://dalam.web.id/warta-tekno/cleanup-tools)
+### 41. [Petunjuk Penggunaan Cleanup Tools 🪄](https://dalam.web.id/warta-tekno/cleanup-tools)
 📅 **Tanggal:** 7 Mei 2025
 
 [![Petunjuk Penggunaan Cleanup Tools 🪄](https://raw.githubusercontent.com/frijal/layarkosong/main/img/cleanup-tools.webp)](https://dalam.web.id/warta-tekno/cleanup-tools)
@@ -336,7 +372,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 38. [Workflow Otomatis Build & Generate Site Files di GitHub Pages](https://dalam.web.id/warta-tekno/build-workflow)
+### 42. [Workflow Otomatis Build & Generate Site Files di GitHub Pages](https://dalam.web.id/warta-tekno/build-workflow)
 📅 **Tanggal:** 29 Apr 2025
 
 [![Workflow Otomatis Build & Generate Site Files di GitHub Pages](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/build-workflow.html.webp)](https://dalam.web.id/warta-tekno/build-workflow)
@@ -345,7 +381,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 39. [Cara Mengaktifkan Branch Protection di GitHub](https://dalam.web.id/warta-tekno/cara-aktifkan-branch-protection)
+### 43. [Cara Mengaktifkan Branch Protection di GitHub](https://dalam.web.id/warta-tekno/cara-aktifkan-branch-protection)
 📅 **Tanggal:** 29 Apr 2025
 
 [![Cara Mengaktifkan Branch Protection di GitHub](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/f328b867e0f74cbd.webp)](https://dalam.web.id/warta-tekno/cara-aktifkan-branch-protection)
@@ -354,7 +390,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 40. [Branches di GitHub - Penjelasan Santai, Lengkap, dan Praktis](https://dalam.web.id/warta-tekno/branches-di-github)
+### 44. [Branches di GitHub - Penjelasan Santai, Lengkap, dan Praktis](https://dalam.web.id/warta-tekno/branches-di-github)
 📅 **Tanggal:** 29 Apr 2025
 
 [![Branches di GitHub - Penjelasan Santai, Lengkap, dan Praktis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJgagKhVJjhVG-p99nyUUn-lSLqSNgjtVJZCQhKUAZRCOCZmRco0VhftpQKeBT_O08in5iw-EQICCvp5oBu8-8-iPQf_om9Qluf3VcdlLdexS_gn9ATl9anRzd58Xp6RWP6vLHGofKCo76K0FtyhGK8Aiw1Ng7KCc74SLcDDdAfFwik7vuRfpv1ZN4YIo/s1600/SHGShgSH.webp)](https://dalam.web.id/warta-tekno/branches-di-github)
@@ -363,7 +399,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 41. [Osborne 1 - Laptop Pertama Dunia](https://dalam.web.id/warta-tekno/laptop-pertama-osborne1)
+### 45. [Osborne 1 - Laptop Pertama Dunia](https://dalam.web.id/warta-tekno/laptop-pertama-osborne1)
 📅 **Tanggal:** 9 Feb 2025
 
 [![Osborne 1 - Laptop Pertama Dunia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPIJ12idD4p30fxeu-CUycPxBnzRhr8rdJevMjqeXzd6z7vhz7rpfOaUb_EwcA9vBzplGbfkz2qcFqG6OYIj3K8nk4fqZo4psoxFcDjmRshsE78zdxDlhtUv9l3k_acKRC_LDF8wxQ7BeBUAuUaXFslh6E7oR4q-2Ocefap59LtYoFz8oOS0CveIQRiZk/s1600/osborne1.webp)](https://dalam.web.id/warta-tekno/laptop-pertama-osborne1)
@@ -372,7 +408,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 42. [Apa Bedanya target =_blank dengan target =''?](https://dalam.web.id/warta-tekno/target-blank-vs-empty)
+### 46. [Apa Bedanya target =_blank dengan target =''?](https://dalam.web.id/warta-tekno/target-blank-vs-empty)
 📅 **Tanggal:** 30 Mei 2016
 
 [![Apa Bedanya target =_blank dengan target =''?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/af4fd08582ef729d.webp)](https://dalam.web.id/warta-tekno/target-blank-vs-empty)
@@ -381,7 +417,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 43. [Dampak Akibat rel=noreferrer Tanpa target=_blank](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target-blank)
+### 47. [Dampak Akibat rel=noreferrer Tanpa target=_blank](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target-blank)
 📅 **Tanggal:** 30 Mei 2016
 
 [![Dampak Akibat rel=noreferrer Tanpa target=_blank](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/9ac33e19958dce73.webp)](https://dalam.web.id/warta-tekno/noreferrer-tanpa-target-blank)
@@ -390,7 +426,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 44. [Apa Itu rel=noreferrer dalam HTML?](https://dalam.web.id/warta-tekno/noreferrer)
+### 48. [Apa Itu rel=noreferrer dalam HTML?](https://dalam.web.id/warta-tekno/noreferrer)
 📅 **Tanggal:** 31 Des 2015
 
 [![Apa Itu rel=noreferrer dalam HTML?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/c0d5fa4a737abebf.webp)](https://dalam.web.id/warta-tekno/noreferrer)
@@ -399,7 +435,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 45. [Belajar Perintah cURL: Cheat Sheet Lengkap untuk Pemula](https://dalam.web.id/warta-tekno/belajar-perintah-curl)
+### 49. [Belajar Perintah cURL: Cheat Sheet Lengkap untuk Pemula](https://dalam.web.id/warta-tekno/belajar-perintah-curl)
 📅 **Tanggal:** 29 Nov 2014
 
 [![Belajar Perintah cURL: Cheat Sheet Lengkap untuk Pemula](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-NJHsjiZ8ARDSEOUdSXZ2Wyxf6xh8YfTAD6S4jzM6enz0Z4U_kXFlDeBBtslX5SpZ80GkbLI5A4HqA-rMwilslrCIoREe5jyC70s-mdimAKdnKmknt9yquRHX4wJ6Rsh1dJ1zB-l0KKjpzlsTpNKIKqp0vwea8AgnKOsGuUJ4aBAHCmxQJzNcaa-RUEI/s1600/curl.webp)](https://dalam.web.id/warta-tekno/belajar-perintah-curl)
@@ -408,7 +444,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 46. [EULA (End User License Agreement) - Panduan Lengkap Memahami Lisensi Perangkat Lunak](https://dalam.web.id/warta-tekno/eula-guide)
+### 50. [EULA (End User License Agreement) - Panduan Lengkap Memahami Lisensi Perangkat Lunak](https://dalam.web.id/warta-tekno/eula-guide)
 📅 **Tanggal:** 28 Nov 2014
 
 [![EULA (End User License Agreement) - Panduan Lengkap Memahami Lisensi Perangkat Lunak](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQziDXtrcs4LjhjcsJFfNdR6VHWcdpMoa2CdnSq3CilHewNoHhyphenhyphenZL6eX7d4lGDhAs26TKRKzPDGGKX2dZRJSVxY8pO1x0l-ojQJfxw9jKe7sRAgBlwVpN5b4qRgs5mX_5OjuwOoL9UCLIx/s16000/hahahaaa_24xacehuqy.webp)](https://dalam.web.id/warta-tekno/eula-guide)
@@ -417,7 +453,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 47. [Kan Bisa Belajar, Install Ulang tidak Butuh Skill, Ngapain Bayar?](https://dalam.web.id/warta-tekno/kan-bisa-belajar-ngapain-bayar)
+### 51. [Kan Bisa Belajar, Install Ulang tidak Butuh Skill, Ngapain Bayar?](https://dalam.web.id/warta-tekno/kan-bisa-belajar-ngapain-bayar)
 📅 **Tanggal:** 4 Mei 2014
 
 [![Kan Bisa Belajar, Install Ulang tidak Butuh Skill, Ngapain Bayar?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3fZK94dAua5oq6LX4sxrj5K2phbZKkMiJDJqd4kXy6rUdDi8qceye64EfTDqx8LeR9kNhQw7TSGb0IpSLMdaYSqfpyzGEd_DYSL-znjOe7EFbu02aBDyTVus9hZOjC8GMW5ufgBF1mKRAZZ0yESgOtIGmCpXoaqo-BvAAX3tGmkKw5U-Ls2ur7lWrxQ4/s1600/inul.jpg.webp)](https://dalam.web.id/warta-tekno/kan-bisa-belajar-ngapain-bayar)
@@ -426,7 +462,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 48. [Lisensi Perangkat Lunak: Perbedaan Permisif vs Copyleft (GPL, MIT, Apache)](https://dalam.web.id/warta-tekno/lisensi-perangkat-lunak)
+### 52. [Lisensi Perangkat Lunak: Perbedaan Permisif vs Copyleft (GPL, MIT, Apache)](https://dalam.web.id/warta-tekno/lisensi-perangkat-lunak)
 📅 **Tanggal:** 5 Jan 2014
 
 [![Lisensi Perangkat Lunak: Perbedaan Permisif vs Copyleft (GPL, MIT, Apache)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/24be83456186df5e.webp)](https://dalam.web.id/warta-tekno/lisensi-perangkat-lunak)
@@ -435,7 +471,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 49. [Demo Nekat! Kekuatan Gorilla Glass Samsung Galaxy S2 🚬](https://dalam.web.id/warta-tekno/gorilla-glass-s2)
+### 53. [Demo Nekat! Kekuatan Gorilla Glass Samsung Galaxy S2 🚬](https://dalam.web.id/warta-tekno/gorilla-glass-s2)
 📅 **Tanggal:** 6 Sep 2013
 
 [![Demo Nekat! Kekuatan Gorilla Glass Samsung Galaxy S2 🚬](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtW5sjYcXyRJwMKQ9cU4_luhCw74TlBDppiVQBEd9n_0oPov7_QVUucXKalaAxELQOM2RujOk-LNHMfkSz-NAlyjaMoM5q-jRkgrIN0rpK9ZxYRFxcqxQJ91WXkLmRY2x2wHLqDvxX2IkvuApp4i0zPbvlZ92nvSE8Gbc79eBQDYriA4EUc35ZQoRYVWk/s1600/hqdefault.webp)](https://dalam.web.id/warta-tekno/gorilla-glass-s2)
@@ -444,7 +480,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 50. [Kisah FCKGW dan Windows XP: Bukan hasil tidak resmi, tapi VLK yang bocor](https://dalam.web.id/warta-tekno/fckgw-windows-xp)
+### 54. [Kisah FCKGW dan Windows XP: Bukan hasil tidak resmi, tapi VLK yang bocor](https://dalam.web.id/warta-tekno/fckgw-windows-xp)
 📅 **Tanggal:** 17 Mei 2011
 
 [![Kisah FCKGW dan Windows XP: Bukan hasil tidak resmi, tapi VLK yang bocor](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5aF9ZZi9tVuJR6mnuViMNZmMSeRM6xI40trSWEBLxt2Eo8ERglHlBGHO70HesUvuzCLEqcuYKiqqKY1PZrjWgX-VI5I9pNoPYS9YJzz1QnPyLVtk1WN6MUx1s4MZG1AcrvTRGTegtGg_sqoIYP7m-UKAP-pAIDacYL6eL1TI317SIhirJnUVioQWEWxU/s1600/fckgw.webp)](https://dalam.web.id/warta-tekno/fckgw-windows-xp)
@@ -453,7 +489,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 51. [Fungsi Refresh Desktop Windows: Kebiasaan atau Kebutuhan](https://dalam.web.id/warta-tekno/refresh-desktop)
+### 55. [Fungsi Refresh Desktop Windows: Kebiasaan atau Kebutuhan](https://dalam.web.id/warta-tekno/refresh-desktop)
 📅 **Tanggal:** 20 Des 2010
 
 [![Fungsi Refresh Desktop Windows: Kebiasaan atau Kebutuhan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWMVGpKbdPGNGhU96tKmwGCUI1XcAcTCvZCnImVjijSZ4DNkCW8F3kRXLRxNlvvbO3MKbk4yh-jDn5zGrJT-xAe4E6KOJuYTet-PxaBdCNnOZ-DDhXJ3Pf858LpWN1h_kk6hgYpoOWiZBL/s16000/windows.webp)](https://dalam.web.id/warta-tekno/refresh-desktop)
@@ -462,7 +498,7 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-### 52. [Pentingnya RTFM: Kembalikan Jati Diri Insinyur Software](https://dalam.web.id/warta-tekno/read-the-f-manual)
+### 56. [Pentingnya RTFM: Kembalikan Jati Diri Insinyur Software](https://dalam.web.id/warta-tekno/read-the-f-manual)
 📅 **Tanggal:** 20 Jun 2010
 
 [![Pentingnya RTFM: Kembalikan Jati Diri Insinyur Software](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/9d76bee39fbe5d4b.webp)](https://dalam.web.id/warta-tekno/read-the-f-manual)
@@ -471,4 +507,4 @@ Kumpulan artikel **Warta Tekno** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 3/10/2026, 07.46.21*
+*Diperbarui otomatis pada: 3/10/2026, 13.09.13*
