@@ -1,8 +1,8 @@
 ### 📚 Kategori Layar Kosong
 
 - [🏠 Home](Home)
-- [Warta Tekno](Warta-Tekno)
 - [Lainnya](Lainnya)
+- [Warta Tekno](Warta-Tekno)
 - [Jejak Sejarah](Jejak-Sejarah)
 - [Opini Sosial](Opini-Sosial)
 - [Sistem Terbuka](Sistem-Terbuka)
