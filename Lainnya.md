@@ -1,9 +1,45 @@
 # Lainnya
 
 Kumpulan artikel **Lainnya** di Layar Kosong.
-*Total saat ini: 88 artikel*
+*Total saat ini: 92 artikel*
 
-### 1. [Cara Login Muhammadiyah: Daftar KTAM Online & Tren Viral](https://dalam.web.id/lainnya/login-muhammadiyah-ktam-online)
+### 1. [Ketimpangan Pendidikan: Sekolah Negeri vs Madrasah Swasta, Keadilan yang Tertunda](https://dalam.web.id/lainnya/ketimpangan-pendidikan-sekolah-negeri-madrasah-swasta)
+📅 **Tanggal:** 7 Apr 2026
+
+[![Ketimpangan Pendidikan: Sekolah Negeri vs Madrasah Swasta, Keadilan yang Tertunda](https://raw.githubusercontent.com/frijal/layarkosong/main/img/scontent_cgk2_2.xx.fbcdn.net/e75f520fceb49f13.webp)](https://dalam.web.id/lainnya/ketimpangan-pendidikan-sekolah-negeri-madrasah-swasta)
+
+> Ketimpangan pendidikan antara sekolah binaan Kemendikbud dan madrasah di bawah Kemenag semakin parah. Guru madrasah swasta hanya digaji Rp300 ribu, sementara guru negeri sejahtera. Analisis 5W+1H dan solusi.
+
+---
+
+### 2. [Kenapa Hanya Rasulullah yang Punya Gelar SAW? Penjelasan Lengkap + 7 Fakta](https://dalam.web.id/lainnya/kenapa-rasulullah-gelar-saw)
+📅 **Tanggal:** 5 Apr 2026
+
+[![Kenapa Hanya Rasulullah yang Punya Gelar SAW? Penjelasan Lengkap + 7 Fakta](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/666cce1fd52aa7ac.webp)](https://dalam.web.id/lainnya/kenapa-rasulullah-gelar-saw)
+
+> Kenapa hanya Rasulullah yang punya gelar SAW sedangkan nabi lain AS? Simak penjelasan lengkap, dalil Al-Quran, perbedaan makna, serta hikmah di baliknya. Bahasa Indonesia santai dan mendalam.
+
+---
+
+### 3. [Penolakan Pemindahan Madrasah ke Kemendikbud: Identitas dan Solusi](https://dalam.web.id/lainnya/penolakan-pemindahan-madrasah)
+📅 **Tanggal:** 5 Apr 2026
+
+[![Penolakan Pemindahan Madrasah ke Kemendikbud: Identitas dan Solusi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/611a10693a1483e2.webp)](https://dalam.web.id/lainnya/penolakan-pemindahan-madrasah)
+
+> Penolakan pemindahan madrasah ke Kementerian Pendidikan bukan tanpa alasan. Madrasah adalah warisan peradaban Islam. Artikel ini mengulas 7 alasan kuat mengapa madrasah tetap di bawah Kemenag beserta solusi penguatan.
+
+---
+
+### 4. [MBG: Membangun Sistem Makan Bergizi yang Segar, Efisien & Anti Korupsi](https://dalam.web.id/lainnya/mbg-sistem-berkelanjutan)
+📅 **Tanggal:** 3 Apr 2026
+
+[![MBG: Membangun Sistem Makan Bergizi yang Segar, Efisien & Anti Korupsi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/be7dbaf3cbd00c0.webp)](https://dalam.web.id/lainnya/mbg-sistem-berkelanjutan)
+
+> Makan Bergizi Gratis (MBG) menghadapi masalah basi &amp; kurang efisien. Solusi: sistem segar (produksi dekat konsumsi), efisien (sederhana), dan transparan anti korupsi. Pelajaran dari Jepang, Finlandia, Korsel.
+
+---
+
+### 5. [Cara Login Muhammadiyah: Daftar KTAM Online & Tren Viral](https://dalam.web.id/lainnya/login-muhammadiyah-ktam-online)
 📅 **Tanggal:** 3 Apr 2026
 
 [![Cara Login Muhammadiyah: Daftar KTAM Online & Tren Viral](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/loginmuh.webp)](https://dalam.web.id/lainnya/login-muhammadiyah-ktam-online)
@@ -12,7 +48,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 2. [Cara Menghitung Pesangon: Panduan Lengkap dengan Contoh & Kalkulator](https://dalam.web.id/lainnya/cara-menghitung-pesangon)
+### 6. [Cara Menghitung Pesangon: Panduan Lengkap dengan Contoh & Kalkulator](https://dalam.web.id/lainnya/cara-menghitung-pesangon)
 📅 **Tanggal:** 31 Mar 2026
 
 [![Cara Menghitung Pesangon: Panduan Lengkap dengan Contoh & Kalkulator](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/e2b48d62d032b3.webp)](https://dalam.web.id/lainnya/cara-menghitung-pesangon)
@@ -21,7 +57,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 3. [Seni Mengatur Porsi: Rahasia Makan Saat Lapar Berhenti Sebelum Kenyang](https://dalam.web.id/lainnya/seni-mengatur-porsi-makan)
+### 7. [Seni Mengatur Porsi: Rahasia Makan Saat Lapar Berhenti Sebelum Kenyang](https://dalam.web.id/lainnya/seni-mengatur-porsi-makan)
 📅 **Tanggal:** 28 Mar 2026
 
 [![Seni Mengatur Porsi: Rahasia Makan Saat Lapar Berhenti Sebelum Kenyang](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/21f1dc4e053939a6.webp)](https://dalam.web.id/lainnya/seni-mengatur-porsi-makan)
@@ -30,7 +66,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 4. [Cara Daftar UTBK SNBT 2026 dan Perubahan Kebijakannya](https://dalam.web.id/lainnya/utbk-snbt-2026-cara-daftar-dan-perubahan-kebijakan)
+### 8. [Cara Daftar UTBK SNBT 2026 dan Perubahan Kebijakannya](https://dalam.web.id/lainnya/utbk-snbt-2026-cara-daftar-dan-perubahan-kebijakan)
 📅 **Tanggal:** 28 Mar 2026
 
 [![Cara Daftar UTBK SNBT 2026 dan Perubahan Kebijakannya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/c82fb2d6b1eec2e9.webp)](https://dalam.web.id/lainnya/utbk-snbt-2026-cara-daftar-dan-perubahan-kebijakan)
@@ -39,7 +75,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 5. [Dilema Penjual Soto dan Bakso: Efisiensi vs Rasa di Tengah Imbauan Hemat Gas](https://dalam.web.id/lainnya/dilema-hemat-gas-pedagang-makanan)
+### 9. [Dilema Penjual Soto dan Bakso: Efisiensi vs Rasa di Tengah Imbauan Hemat Gas](https://dalam.web.id/lainnya/dilema-hemat-gas-pedagang-makanan)
 📅 **Tanggal:** 27 Mar 2026
 
 [![Dilema Penjual Soto dan Bakso: Efisiensi vs Rasa di Tengah Imbauan Hemat Gas](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/dff3686974f21a2a.webp)](https://dalam.web.id/lainnya/dilema-hemat-gas-pedagang-makanan)
@@ -48,7 +84,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 6. [Rashdul Qibla: 2 Waktu Emas Cek Arah Kiblat Paling Akurat Tanpa Kompas](https://dalam.web.id/lainnya/rashdul-qibla)
+### 10. [Rashdul Qibla: 2 Waktu Emas Cek Arah Kiblat Paling Akurat Tanpa Kompas](https://dalam.web.id/lainnya/rashdul-qibla)
 📅 **Tanggal:** 27 Mar 2026
 
 [![Rashdul Qibla: 2 Waktu Emas Cek Arah Kiblat Paling Akurat Tanpa Kompas](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/6d90f283ff0f8445.webp)](https://dalam.web.id/lainnya/rashdul-qibla)
@@ -57,7 +93,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 7. [Kebiasaan Pagi Rasulullah yang Powerful untuk Hidup Lebih Produktif dan Berkah](https://dalam.web.id/lainnya/kebiasaan-pagi-rasulullah)
+### 11. [Kebiasaan Pagi Rasulullah yang Powerful untuk Hidup Lebih Produktif dan Berkah](https://dalam.web.id/lainnya/kebiasaan-pagi-rasulullah)
 📅 **Tanggal:** 27 Mar 2026
 
 [![Kebiasaan Pagi Rasulullah yang Powerful untuk Hidup Lebih Produktif dan Berkah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/cab5b5e4aa6cef68.webp)](https://dalam.web.id/lainnya/kebiasaan-pagi-rasulullah)
@@ -66,7 +102,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 8. [Diesel Runaway: Horor Mesin Ngamuk, Penyebab & Cara Membunuhnya](https://dalam.web.id/lainnya/diesel-runaway-horor-mesin-ngamuk)
+### 12. [Diesel Runaway: Horor Mesin Ngamuk, Penyebab & Cara Membunuhnya](https://dalam.web.id/lainnya/diesel-runaway-horor-mesin-ngamuk)
 📅 **Tanggal:** 27 Mar 2026
 
 [![Diesel Runaway: Horor Mesin Ngamuk, Penyebab & Cara Membunuhnya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/scontent_sin2_2.xx.fbcdn.net/49e7594b9f28c099.webp)](https://dalam.web.id/lainnya/diesel-runaway-horor-mesin-ngamuk)
@@ -75,7 +111,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 9. [MENGGUGAT OTORITAS KEAGAMAAN MUI: Tuhan Kok Diwakili?](https://dalam.web.id/lainnya/menggugat-otoritas-keagamaan-mui)
+### 13. [MENGGUGAT OTORITAS KEAGAMAAN MUI: Tuhan Kok Diwakili?](https://dalam.web.id/lainnya/menggugat-otoritas-keagamaan-mui)
 📅 **Tanggal:** 19 Mar 2026
 
 [![MENGGUGAT OTORITAS KEAGAMAAN MUI: Tuhan Kok Diwakili?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/f7cc513b27dcef81.webp)](https://dalam.web.id/lainnya/menggugat-otoritas-keagamaan-mui)
@@ -84,7 +120,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 10. [Gaji Layak Guru: Hadiah atau Prasyarat Kualitas Pendidikan?](https://dalam.web.id/lainnya/gaji-guru-layak-prasyarat-kualitas)
+### 14. [Gaji Layak Guru: Hadiah atau Prasyarat Kualitas Pendidikan?](https://dalam.web.id/lainnya/gaji-guru-layak-prasyarat-kualitas)
 📅 **Tanggal:** 17 Mar 2026
 
 [![Gaji Layak Guru: Hadiah atau Prasyarat Kualitas Pendidikan?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/ecf82d79b705c253.webp)](https://dalam.web.id/lainnya/gaji-guru-layak-prasyarat-kualitas)
@@ -93,7 +129,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 11. [WFA dan Sekolah Daring untuk Hemat BBM: Efektifkah? Analisis 5W+1H dari Pengalaman Orang Tua](https://dalam.web.id/lainnya/rencana-wfa-sekolah-daring-hemat-bbm)
+### 15. [WFA dan Sekolah Daring untuk Hemat BBM: Efektifkah? Analisis 5W+1H dari Pengalaman Orang Tua](https://dalam.web.id/lainnya/rencana-wfa-sekolah-daring-hemat-bbm)
 📅 **Tanggal:** 16 Mar 2026
 
 [![WFA dan Sekolah Daring untuk Hemat BBM: Efektifkah? Analisis 5W+1H dari Pengalaman Orang Tua](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/feb18bb9e44b78e0.webp)](https://dalam.web.id/lainnya/rencana-wfa-sekolah-daring-hemat-bbm)
@@ -102,7 +138,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 12. [WFA dan Sekolah Daring untuk Hemat BBM: Solusi Tepat atau Salah Sasaran?](https://dalam.web.id/lainnya/wfa-sekolah-daring-hemat-bbm)
+### 16. [WFA dan Sekolah Daring untuk Hemat BBM: Solusi Tepat atau Salah Sasaran?](https://dalam.web.id/lainnya/wfa-sekolah-daring-hemat-bbm)
 📅 **Tanggal:** 16 Mar 2026
 
 [![WFA dan Sekolah Daring untuk Hemat BBM: Solusi Tepat atau Salah Sasaran?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/b5f5802d9fe381a0.webp)](https://dalam.web.id/lainnya/wfa-sekolah-daring-hemat-bbm)
@@ -111,7 +147,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 13. [Sekolah Daring Demi Hemat BBM: Solusi Cerdas atau Bikin Orang Tua Ngelus Dada?](https://dalam.web.id/lainnya/sekolah-daring-hemat-bbm)
+### 17. [Sekolah Daring Demi Hemat BBM: Solusi Cerdas atau Bikin Orang Tua Ngelus Dada?](https://dalam.web.id/lainnya/sekolah-daring-hemat-bbm)
 📅 **Tanggal:** 16 Mar 2026
 
 [![Sekolah Daring Demi Hemat BBM: Solusi Cerdas atau Bikin Orang Tua Ngelus Dada?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/d356495ec6d9add5.webp)](https://dalam.web.id/lainnya/sekolah-daring-hemat-bbm)
@@ -120,7 +156,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 14. [WFA dan Sekolah Daring 2026 Efektif atau Masalah Baru](https://dalam.web.id/lainnya/wfa-sekolah-daring-2026)
+### 18. [WFA dan Sekolah Daring 2026 Efektif atau Masalah Baru](https://dalam.web.id/lainnya/wfa-sekolah-daring-2026)
 📅 **Tanggal:** 16 Mar 2026
 
 [![WFA dan Sekolah Daring 2026 Efektif atau Masalah Baru](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/8adab53e904dad06.webp)](https://dalam.web.id/lainnya/wfa-sekolah-daring-2026)
@@ -129,7 +165,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 15. [Pelajaran dari Malaysia: Mahathir, Jet Tempur, dan Kemandirian Teknologi](https://dalam.web.id/lainnya/pelajaran-mahathir-jet-tempur-kemandirian)
+### 19. [Pelajaran dari Malaysia: Mahathir, Jet Tempur, dan Kemandirian Teknologi](https://dalam.web.id/lainnya/pelajaran-mahathir-jet-tempur-kemandirian)
 📅 **Tanggal:** 15 Mar 2026
 
 [![Pelajaran dari Malaysia: Mahathir, Jet Tempur, dan Kemandirian Teknologi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/fcd00f9a543b7f07.webp)](https://dalam.web.id/lainnya/pelajaran-mahathir-jet-tempur-kemandirian)
@@ -138,7 +174,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 16. [MK Nyatakan UU Pensiun Pejabat No.12/1980 Inkonstitusional Bersyarat](https://dalam.web.id/lainnya/mk-nyatakan-uu-pensiun-pejabat-inkonstitusional)
+### 20. [MK Nyatakan UU Pensiun Pejabat No.12/1980 Inkonstitusional Bersyarat](https://dalam.web.id/lainnya/mk-nyatakan-uu-pensiun-pejabat-inkonstitusional)
 📅 **Tanggal:** 13 Mar 2026
 
 [![MK Nyatakan UU Pensiun Pejabat No.12/1980 Inkonstitusional Bersyarat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/images.openai.com/b75a47db9181db07.webp)](https://dalam.web.id/lainnya/mk-nyatakan-uu-pensiun-pejabat-inkonstitusional)
@@ -147,7 +183,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 17. [Analisis Putusan MK 111: Menko YIM vs Menkes BGS Menurut IDAI](https://dalam.web.id/lainnya/analisis-putusan-mk-yim-vs-bgs)
+### 21. [Analisis Putusan MK 111: Menko YIM vs Menkes BGS Menurut IDAI](https://dalam.web.id/lainnya/analisis-putusan-mk-yim-vs-bgs)
 📅 **Tanggal:** 13 Mar 2026
 
 [![Analisis Putusan MK 111: Menko YIM vs Menkes BGS Menurut IDAI](https://raw.githubusercontent.com/frijal/layarkosong/main/img/scontent_sin6_3.xx.fbcdn.net/d3d68fb4d40ffc66.webp)](https://dalam.web.id/lainnya/analisis-putusan-mk-yim-vs-bgs)
@@ -156,7 +192,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 18. [Rumus Upah Lembur Lengkap dan Cara Hitungnya](https://dalam.web.id/lainnya/rumus-upah-lembur)
+### 22. [Rumus Upah Lembur Lengkap dan Cara Hitungnya](https://dalam.web.id/lainnya/rumus-upah-lembur)
 📅 **Tanggal:** 13 Mar 2026
 
 [![Rumus Upah Lembur Lengkap dan Cara Hitungnya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/ed8cb351522b2d3.webp)](https://dalam.web.id/lainnya/rumus-upah-lembur)
@@ -165,7 +201,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 19. [Kalkulator Zakat Fitrah: Panduan Lengkap Keluarga](https://dalam.web.id/lainnya/kalkulator-zakat-fitrah-lengkap-laporan)
+### 23. [Kalkulator Zakat Fitrah: Panduan Lengkap Keluarga](https://dalam.web.id/lainnya/kalkulator-zakat-fitrah-lengkap-laporan)
 📅 **Tanggal:** 8 Mar 2026
 
 [![Kalkulator Zakat Fitrah: Panduan Lengkap Keluarga](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/34c78fcf87655727.webp)](https://dalam.web.id/lainnya/kalkulator-zakat-fitrah-lengkap-laporan)
@@ -174,7 +210,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 20. [Harga Sebuah Kapal Induk dan Sepiring Makan Anak Sekolah](https://dalam.web.id/lainnya/harga-sebuah-kapal-induk-dan-sepiring-makan-anak-sekolah)
+### 24. [Harga Sebuah Kapal Induk dan Sepiring Makan Anak Sekolah](https://dalam.web.id/lainnya/harga-sebuah-kapal-induk-dan-sepiring-makan-anak-sekolah)
 📅 **Tanggal:** 8 Mar 2026
 
 [![Harga Sebuah Kapal Induk dan Sepiring Makan Anak Sekolah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/16b85dd1ab3e262e.webp)](https://dalam.web.id/lainnya/harga-sebuah-kapal-induk-dan-sepiring-makan-anak-sekolah)
@@ -183,7 +219,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 21. [KDMP Fase Baru: Investasi Desa atau Risiko Fiskal Tersembunyi? Tentang Skema Koperasi Desa Merah Putih](https://dalam.web.id/lainnya/kdmp-fase-baru-investasi-desa-atau-risiko-fiskal-tersembunyi)
+### 25. [KDMP Fase Baru: Investasi Desa atau Risiko Fiskal Tersembunyi? Tentang Skema Koperasi Desa Merah Putih](https://dalam.web.id/lainnya/kdmp-fase-baru-investasi-desa-atau-risiko-fiskal-tersembunyi)
 📅 **Tanggal:** 3 Mar 2026
 
 [![KDMP Fase Baru: Investasi Desa atau Risiko Fiskal Tersembunyi? Tentang Skema Koperasi Desa Merah Putih](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HCqTBrCa4AABAsz.webp)](https://dalam.web.id/lainnya/kdmp-fase-baru-investasi-desa-atau-risiko-fiskal-tersembunyi)
@@ -192,7 +228,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 22. [Saldi Isra Bawa Kartu Perdana ke MK: Debat Kuota Internet Hangus](https://dalam.web.id/lainnya/saldi-isra-sidang-mk-kuota-hangus)
+### 26. [Saldi Isra Bawa Kartu Perdana ke MK: Debat Kuota Internet Hangus](https://dalam.web.id/lainnya/saldi-isra-sidang-mk-kuota-hangus)
 📅 **Tanggal:** 2 Mar 2026
 
 [![Saldi Isra Bawa Kartu Perdana ke MK: Debat Kuota Internet Hangus](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HCnk5KFawAEJhKY.webp)](https://dalam.web.id/lainnya/saldi-isra-sidang-mk-kuota-hangus)
@@ -201,7 +237,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 23. [Satu Sekolah Satu Dapur MBG: Gagasan Abdul Mu'ti yang Lebih Sehat dan Berkelanjutan](https://dalam.web.id/lainnya/satu-sekolah-satu-dapur-mbg)
+### 27. [Satu Sekolah Satu Dapur MBG: Gagasan Abdul Mu'ti yang Lebih Sehat dan Berkelanjutan](https://dalam.web.id/lainnya/satu-sekolah-satu-dapur-mbg)
 📅 **Tanggal:** 27 Feb 2026
 
 [![Satu Sekolah Satu Dapur MBG: Gagasan Abdul Mu'ti yang Lebih Sehat dan Berkelanjutan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/mbgsek.webp)](https://dalam.web.id/lainnya/satu-sekolah-satu-dapur-mbg)
@@ -210,7 +246,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 24. [Parlemen Bisu di Tengah Sejumlah Isu](https://dalam.web.id/lainnya/parlemen-bisu-2026)
+### 28. [Parlemen Bisu di Tengah Sejumlah Isu](https://dalam.web.id/lainnya/parlemen-bisu-2026)
 📅 **Tanggal:** 26 Feb 2026
 
 [![Parlemen Bisu di Tengah Sejumlah Isu](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HCRbUJ5a0AAnme2.webp)](https://dalam.web.id/lainnya/parlemen-bisu-2026)
@@ -219,7 +255,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 25. [Ujian bagi Rakyat Karena Pemimpin yang Kurang Kompeten: Realita atau Takdir?](https://dalam.web.id/lainnya/ujian-rakyat-pemimpin-bodoh)
+### 29. [Ujian bagi Rakyat Karena Pemimpin yang Kurang Kompeten: Realita atau Takdir?](https://dalam.web.id/lainnya/ujian-rakyat-pemimpin-bodoh)
 📅 **Tanggal:** 25 Feb 2026
 
 [![Ujian bagi Rakyat Karena Pemimpin yang Kurang Kompeten: Realita atau Takdir?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/vi/nKAYFbBkexk/maxresdefault.webp)](https://dalam.web.id/lainnya/ujian-rakyat-pemimpin-bodoh)
@@ -228,7 +264,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 26. [Zakat Lebih Utama Dibanding Sedekah? Jangan Salah Prioritas dalam Beramal](https://dalam.web.id/lainnya/zakat-lebih-utama-dari-sodaqoh)
+### 30. [Zakat Lebih Utama Dibanding Sedekah? Jangan Salah Prioritas dalam Beramal](https://dalam.web.id/lainnya/zakat-lebih-utama-dari-sodaqoh)
 📅 **Tanggal:** 25 Feb 2026
 
 [![Zakat Lebih Utama Dibanding Sedekah? Jangan Salah Prioritas dalam Beramal](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/vi/N13RuBGjaHM/maxresdefault.webp)](https://dalam.web.id/lainnya/zakat-lebih-utama-dari-sodaqoh)
@@ -237,7 +273,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 27. [Invoices Tagihan DP Penjualan Produk Diskon](https://dalam.web.id/lainnya/invoizy)
+### 31. [Invoices Tagihan DP Penjualan Produk Diskon](https://dalam.web.id/lainnya/invoizy)
 📅 **Tanggal:** 24 Feb 2026
 
 [![Invoices Tagihan DP Penjualan Produk Diskon](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/a88eac035e964b76.webp)](https://dalam.web.id/lainnya/invoizy)
@@ -246,7 +282,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 28. [Koperasi Desa Merah Putih Analisis Finansial, Resiko, dan Realitasnya](https://dalam.web.id/lainnya/kdmp-analisis-finansial)
+### 32. [Koperasi Desa Merah Putih Analisis Finansial, Resiko, dan Realitasnya](https://dalam.web.id/lainnya/kdmp-analisis-finansial)
 📅 **Tanggal:** 23 Feb 2026
 
 [![Koperasi Desa Merah Putih Analisis Finansial, Resiko, dan Realitasnya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/mmc.kalteng.go.id/files/berita/11072025093108_0.webp)](https://dalam.web.id/lainnya/kdmp-analisis-finansial)
@@ -255,7 +291,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 29. [Kontroversi Beasiswa LPDP: 7 Fakta Penting Soal Keadilan, Elitisme, dan Reformasi Total](https://dalam.web.id/lainnya/kontroversi-beasiswa-lpdp-reformasi)
+### 33. [Kontroversi Beasiswa LPDP: 7 Fakta Penting Soal Keadilan, Elitisme, dan Reformasi Total](https://dalam.web.id/lainnya/kontroversi-beasiswa-lpdp-reformasi)
 📅 **Tanggal:** 23 Feb 2026
 
 [![Kontroversi Beasiswa LPDP: 7 Fakta Penting Soal Keadilan, Elitisme, dan Reformasi Total](https://raw.githubusercontent.com/frijal/layarkosong/main/img/upload.wikimedia.org/wikipedia/commons/2/27/Logo_resmi_LPDP.webp)](https://dalam.web.id/lainnya/kontroversi-beasiswa-lpdp-reformasi)
@@ -264,7 +300,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 30. [Misteri Sang Pionir: Bagaimana Rumus B.J. Habibie Menyelamatkan Ribuan Nyawa di Udara](https://dalam.web.id/lainnya/misteri-mr-crack-bj-habibie)
+### 34. [Misteri Sang Pionir: Bagaimana Rumus B.J. Habibie Menyelamatkan Ribuan Nyawa di Udara](https://dalam.web.id/lainnya/misteri-mr-crack-bj-habibie)
 📅 **Tanggal:** 23 Feb 2026
 
 [![Misteri Sang Pionir: Bagaimana Rumus B.J. Habibie Menyelamatkan Ribuan Nyawa di Udara](https://raw.githubusercontent.com/frijal/layarkosong/main/img/upload.wikimedia.org/wikipedia/commons/f/f1/Bacharuddin_Jusuf_Habibie_official_portrait.webp)](https://dalam.web.id/lainnya/misteri-mr-crack-bj-habibie)
@@ -273,7 +309,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 31. [Sebenarnya rakyat tidak minta yang macam-macam: 3 Kebutuhan Dasar yang Bisa Mengubah Bangsa Secara Drastis](https://dalam.web.id/lainnya/kebutuhan-dasar-rakyat-2026)
+### 35. [Sebenarnya rakyat tidak minta yang macam-macam: 3 Kebutuhan Dasar yang Bisa Mengubah Bangsa Secara Drastis](https://dalam.web.id/lainnya/kebutuhan-dasar-rakyat-2026)
 📅 **Tanggal:** 23 Feb 2026
 
 [![Sebenarnya rakyat tidak minta yang macam-macam: 3 Kebutuhan Dasar yang Bisa Mengubah Bangsa Secara Drastis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HCBDnB1aMAY3J_y.webp)](https://dalam.web.id/lainnya/kebutuhan-dasar-rakyat-2026)
@@ -282,7 +318,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 32. [Defisit di Meja Perundingan Analisis Kedaulatan Pangan dan Komitmen Impor 2026](https://dalam.web.id/lainnya/defisit-di-meja-perundingan)
+### 36. [Defisit di Meja Perundingan Analisis Kedaulatan Pangan dan Komitmen Impor 2026](https://dalam.web.id/lainnya/defisit-di-meja-perundingan)
 📅 **Tanggal:** 20 Feb 2026
 
 [![Defisit di Meja Perundingan Analisis Kedaulatan Pangan dan Komitmen Impor 2026](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HB2lOyoaUAA9ipP.webp)](https://dalam.web.id/lainnya/defisit-di-meja-perundingan)
@@ -291,7 +327,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 33. [Barter Besar di Washington: Akses Ekspor Ditukar Pasar Domestik Dipertaruhkan](https://dalam.web.id/lainnya/barter-besar-washington-art-agreement)
+### 37. [Barter Besar di Washington: Akses Ekspor Ditukar Pasar Domestik Dipertaruhkan](https://dalam.web.id/lainnya/barter-besar-washington-art-agreement)
 📅 **Tanggal:** 18 Feb 2026
 
 [![Barter Besar di Washington: Akses Ekspor Ditukar Pasar Domestik Dipertaruhkan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HBsGlpba8AArp_s.webp)](https://dalam.web.id/lainnya/barter-besar-washington-art-agreement)
@@ -300,7 +336,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 34. [Borongan 24 Triliun: Koperasi Merah Putih, Mobil India, dan Nasib Esemka yang Terlupakan 🇮🇳🚗](https://dalam.web.id/lainnya/koperasi-merah-putih-mobil-india)
+### 38. [Borongan 24 Triliun: Koperasi Merah Putih, Mobil India, dan Nasib Esemka yang Terlupakan 🇮🇳🚗](https://dalam.web.id/lainnya/koperasi-merah-putih-mobil-india)
 📅 **Tanggal:** 18 Feb 2026
 
 [![Borongan 24 Triliun: Koperasi Merah Putih, Mobil India, dan Nasib Esemka yang Terlupakan 🇮🇳🚗](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAzGfnRaAAEhxLG.webp)](https://dalam.web.id/lainnya/koperasi-merah-putih-mobil-india)
@@ -309,7 +345,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 35. [Jejak Geopolitik: Barter Iuran BoP dan Gurita Freeport di Danantara](https://dalam.web.id/lainnya/jejak-negosiasi-geopolitik-gaza-freeport-danantara)
+### 39. [Jejak Geopolitik: Barter Iuran BoP dan Gurita Freeport di Danantara](https://dalam.web.id/lainnya/jejak-negosiasi-geopolitik-gaza-freeport-danantara)
 📅 **Tanggal:** 18 Feb 2026
 
 [![Jejak Geopolitik: Barter Iuran BoP dan Gurita Freeport di Danantara](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HBsN3lhbgAYsg4s.webp)](https://dalam.web.id/lainnya/jejak-negosiasi-geopolitik-gaza-freeport-danantara)
@@ -318,7 +354,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 36. [Meksiko Tolak Undangan ke Board of Peace](https://dalam.web.id/lainnya/mexico-tolak-trump-board-of-peace)
+### 40. [Meksiko Tolak Undangan ke Board of Peace](https://dalam.web.id/lainnya/mexico-tolak-trump-board-of-peace)
 📅 **Tanggal:** 17 Feb 2026
 
 [![Meksiko Tolak Undangan ke Board of Peace](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HBiMBIrbUAQY5On.webp)](https://dalam.web.id/lainnya/mexico-tolak-trump-board-of-peace)
@@ -327,7 +363,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 37. [Menggugat Koperasi Merah Putih: Proyek Rakyat atau Cuan Pejabat?](https://dalam.web.id/lainnya/menggugat-koperasi-merah-putih)
+### 41. [Menggugat Koperasi Merah Putih: Proyek Rakyat atau Cuan Pejabat?](https://dalam.web.id/lainnya/menggugat-koperasi-merah-putih)
 📅 **Tanggal:** 14 Feb 2026
 
 [![Menggugat Koperasi Merah Putih: Proyek Rakyat atau Cuan Pejabat?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HBVoY9vbcAMYxgk.webp)](https://dalam.web.id/lainnya/menggugat-koperasi-merah-putih)
@@ -336,7 +372,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 38. [Polemik MBG Ramadan 2026: Antara Gizi Anak, Nasib UMKM, dan Ujian Iman](https://dalam.web.id/lainnya/polemik-mbg-bulan-puasa-2026)
+### 42. [Polemik MBG Ramadan 2026: Antara Gizi Anak, Nasib UMKM, dan Ujian Iman](https://dalam.web.id/lainnya/polemik-mbg-bulan-puasa-2026)
 📅 **Tanggal:** 24 Jan 2026
 
 [![Polemik MBG Ramadan 2026: Antara Gizi Anak, Nasib UMKM, dan Ujian Iman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_nN1SqaAAA0pPt.webp)](https://dalam.web.id/lainnya/polemik-mbg-bulan-puasa-2026)
@@ -345,7 +381,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 39. [MBG dan Koperasi Merah Putih: Infrastruktur Kekuasaan Berkedok Kesejahteraan](https://dalam.web.id/lainnya/mbg-dan-koperasi-merah-putih)
+### 43. [MBG dan Koperasi Merah Putih: Infrastruktur Kekuasaan Berkedok Kesejahteraan](https://dalam.web.id/lainnya/mbg-dan-koperasi-merah-putih)
 📅 **Tanggal:** 22 Jan 2026
 
 [![MBG dan Koperasi Merah Putih: Infrastruktur Kekuasaan Berkedok Kesejahteraan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_cZCwkbEAAkfu1.webp)](https://dalam.web.id/lainnya/mbg-dan-koperasi-merah-putih)
@@ -354,7 +390,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 40. [Hoaks Mati Listrik Nasional dan Bisnis Ketakutan](https://dalam.web.id/lainnya/hoaks-mati-listrik-nasional)
+### 44. [Hoaks Mati Listrik Nasional dan Bisnis Ketakutan](https://dalam.web.id/lainnya/hoaks-mati-listrik-nasional)
 📅 **Tanggal:** 22 Jan 2026
 
 [![Hoaks Mati Listrik Nasional dan Bisnis Ketakutan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_cBiDaagAAJUFw.webp)](https://dalam.web.id/lainnya/hoaks-mati-listrik-nasional)
@@ -363,7 +399,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 41. [Hutang Konsumtif Negara dan Dosa Antar Generasi](https://dalam.web.id/lainnya/hutang-konsumtif-dan-dosa-antar-generasi)
+### 45. [Hutang Konsumtif Negara dan Dosa Antar Generasi](https://dalam.web.id/lainnya/hutang-konsumtif-dan-dosa-antar-generasi)
 📅 **Tanggal:** 22 Jan 2026
 
 [![Hutang Konsumtif Negara dan Dosa Antar Generasi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_cMVGabgAALUNe.webp)](https://dalam.web.id/lainnya/hutang-konsumtif-dan-dosa-antar-generasi)
@@ -372,7 +408,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 42. [Waspada 2026: Dua Jenis Usaha Berisiko Tinggi yang Harus Kamu Hindari!](https://dalam.web.id/lainnya/dua-usaha-dihindari-2026)
+### 46. [Waspada 2026: Dua Jenis Usaha Berisiko Tinggi yang Harus Kamu Hindari!](https://dalam.web.id/lainnya/dua-usaha-dihindari-2026)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Waspada 2026: Dua Jenis Usaha Berisiko Tinggi yang Harus Kamu Hindari!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_QSEXibUAEvFF6.webp)](https://dalam.web.id/lainnya/dua-usaha-dihindari-2026)
@@ -381,7 +417,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 43. [Terjebak dalam Dopamine Loop: Mengapa Scroll Medsos Bikin Lelah Mental?](https://dalam.web.id/lainnya/terjebak-dopamine-loop-scroll-medsos)
+### 47. [Terjebak dalam Dopamine Loop: Mengapa Scroll Medsos Bikin Lelah Mental?](https://dalam.web.id/lainnya/terjebak-dopamine-loop-scroll-medsos)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Terjebak dalam Dopamine Loop: Mengapa Scroll Medsos Bikin Lelah Mental?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_PIjZmWgAARE68.webp)](https://dalam.web.id/lainnya/terjebak-dopamine-loop-scroll-medsos)
@@ -390,7 +426,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 44. [Bahaya Memilih Pemimpin Pikun: Bedah Medis & Geopolitik](https://dalam.web.id/lainnya/bahaya-memilih-presiden-pikun)
+### 48. [Bahaya Memilih Pemimpin Pikun: Bedah Medis & Geopolitik](https://dalam.web.id/lainnya/bahaya-memilih-presiden-pikun)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Bahaya Memilih Pemimpin Pikun: Bedah Medis & Geopolitik](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_QAO5cbsAAwLaJ.webp)](https://dalam.web.id/lainnya/bahaya-memilih-presiden-pikun)
@@ -399,7 +435,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 45. [Cara Melapor ke Polisi Agar Diterima & Diproses](https://dalam.web.id/lainnya/prosedur-laporan-polisi-diterima)
+### 49. [Cara Melapor ke Polisi Agar Diterima & Diproses](https://dalam.web.id/lainnya/prosedur-laporan-polisi-diterima)
 📅 **Tanggal:** 18 Jan 2026
 
 [![Cara Melapor ke Polisi Agar Diterima & Diproses](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-7RC9zXgAAiCFr.webp)](https://dalam.web.id/lainnya/prosedur-laporan-polisi-diterima)
@@ -408,7 +444,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 46. [ASML: Mesin Paling Kompleks di Muka Bumi](https://dalam.web.id/lainnya/asml-mesin-paling-kompleks-manusia)
+### 50. [ASML: Mesin Paling Kompleks di Muka Bumi](https://dalam.web.id/lainnya/asml-mesin-paling-kompleks-manusia)
 📅 **Tanggal:** 12 Jan 2026
 
 [![ASML: Mesin Paling Kompleks di Muka Bumi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-rcchRaoAA70jH.webp)](https://dalam.web.id/lainnya/asml-mesin-paling-kompleks-manusia)
@@ -417,7 +453,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 47. [Menguasai 5W+1H: Rahasia Artikel Berbobot](https://dalam.web.id/lainnya/menguasai-5w1h-penulisan-artikel)
+### 51. [Menguasai 5W+1H: Rahasia Artikel Berbobot](https://dalam.web.id/lainnya/menguasai-5w1h-penulisan-artikel)
 📅 **Tanggal:** 9 Jan 2026
 
 [![Menguasai 5W+1H: Rahasia Artikel Berbobot](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-Y4o8pa8AAX4cQ.webp)](https://dalam.web.id/lainnya/menguasai-5w1h-penulisan-artikel)
@@ -426,7 +462,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 48. [Layar Kosong Bookmark Link Manager](https://dalam.web.id/lainnya/bookmark-link-manager)
+### 52. [Layar Kosong Bookmark Link Manager](https://dalam.web.id/lainnya/bookmark-link-manager)
 📅 **Tanggal:** 9 Jan 2026
 
 [![Layar Kosong Bookmark Link Manager](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-eL-WWbUAIe9vu.webp)](https://dalam.web.id/lainnya/bookmark-link-manager)
@@ -435,7 +471,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 49. [Editor Artikel JSON Pro - Kelola Konten Layar Kosong](https://dalam.web.id/lainnya/editor-json-pro)
+### 53. [Editor Artikel JSON Pro - Kelola Konten Layar Kosong](https://dalam.web.id/lainnya/editor-json-pro)
 📅 **Tanggal:** 6 Jan 2026
 
 [![Editor Artikel JSON Pro - Kelola Konten Layar Kosong](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/fd90d46944300e4c.webp)](https://dalam.web.id/lainnya/editor-json-pro)
@@ -444,7 +480,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 50. [Panduan Resmi SNBP 2026: Kuota, Jadwal, Portofolio & Aturan TKA Validator](https://dalam.web.id/lainnya/panduan-lengkap-snbp-2026)
+### 54. [Panduan Resmi SNBP 2026: Kuota, Jadwal, Portofolio & Aturan TKA Validator](https://dalam.web.id/lainnya/panduan-lengkap-snbp-2026)
 📅 **Tanggal:** 5 Jan 2026
 
 [![Panduan Resmi SNBP 2026: Kuota, Jadwal, Portofolio & Aturan TKA Validator](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-IsJ_IaEAAbw7q.webp)](https://dalam.web.id/lainnya/panduan-lengkap-snbp-2026)
@@ -453,7 +489,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 51. [Analisis: Mengapa Kartun Era 90-an Mulai Lenyap dari Televisi Nasional?](https://dalam.web.id/lainnya/kenapa-kartun-90an-hilang-dari-tv)
+### 55. [Analisis: Mengapa Kartun Era 90-an Mulai Lenyap dari Televisi Nasional?](https://dalam.web.id/lainnya/kenapa-kartun-90an-hilang-dari-tv)
 📅 **Tanggal:** 5 Jan 2026
 
 [![Analisis: Mengapa Kartun Era 90-an Mulai Lenyap dari Televisi Nasional?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-D86KTaIAAZTqa.webp)](https://dalam.web.id/lainnya/kenapa-kartun-90an-hilang-dari-tv)
@@ -462,7 +498,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 52. [Privasi Kamu Prioritas Kami: Sistem Hapus Data Baru di Layar Kosong](https://dalam.web.id/lainnya/privasi-layar-kosong)
+### 56. [Privasi Kamu Prioritas Kami: Sistem Hapus Data Baru di Layar Kosong](https://dalam.web.id/lainnya/privasi-layar-kosong)
 📅 **Tanggal:** 3 Jan 2026
 
 [![Privasi Kamu Prioritas Kami: Sistem Hapus Data Baru di Layar Kosong](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G97MHicbcAQvQFp.webp)](https://dalam.web.id/lainnya/privasi-layar-kosong)
@@ -471,7 +507,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 53. [Tarif Listrik 2026 Fix Tidak Naik! Simak Cara Hitung dan Daftar Harganya](https://dalam.web.id/lainnya/tarif-listrik-januari-maret-2026)
+### 57. [Tarif Listrik 2026 Fix Tidak Naik! Simak Cara Hitung dan Daftar Harganya](https://dalam.web.id/lainnya/tarif-listrik-januari-maret-2026)
 📅 **Tanggal:** 31 Des 2025
 
 [![Tarif Listrik 2026 Fix Tidak Naik! Simak Cara Hitung dan Daftar Harganya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G9rCMNubQAAahl9.webp)](https://dalam.web.id/lainnya/tarif-listrik-januari-maret-2026)
@@ -480,7 +516,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 54. [Kalkulator Listrik Real-Time: Hitung Tagihan Listrik Anda](https://dalam.web.id/lainnya/kalkulator-listrik-real-time-2026)
+### 58. [Kalkulator Listrik Real-Time: Hitung Tagihan Listrik Anda](https://dalam.web.id/lainnya/kalkulator-listrik-real-time-2026)
 📅 **Tanggal:** 31 Des 2025
 
 [![Kalkulator Listrik Real-Time: Hitung Tagihan Listrik Anda](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G9rLUCkaQAA4VLO.webp)](https://dalam.web.id/lainnya/kalkulator-listrik-real-time-2026)
@@ -489,7 +525,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 55. [Kado Tahun Baru 2026: Harga BBM Non-Subsidi Turun! Pertamina, Shell, BP, Vivo Kompak Kasih Diskon 🚀](https://dalam.web.id/lainnya/harga-bbm-turun-2026)
+### 59. [Kado Tahun Baru 2026: Harga BBM Non-Subsidi Turun! Pertamina, Shell, BP, Vivo Kompak Kasih Diskon 🚀](https://dalam.web.id/lainnya/harga-bbm-turun-2026)
 📅 **Tanggal:** 31 Des 2025
 
 [![Kado Tahun Baru 2026: Harga BBM Non-Subsidi Turun! Pertamina, Shell, BP, Vivo Kompak Kasih Diskon 🚀](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G9tmTjjbMAEtTBn.webp)](https://dalam.web.id/lainnya/harga-bbm-turun-2026)
@@ -498,7 +534,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 56. [Kalkulator Laundry Berkah](https://dalam.web.id/lainnya/Kalkulator-Laundry-Berkah)
+### 60. [Kalkulator Laundry Berkah](https://dalam.web.id/lainnya/Kalkulator-Laundry-Berkah)
 📅 **Tanggal:** 26 Okt 2025
 
 [![Kalkulator Laundry Berkah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/Kalkulator-Laundry-Berkah.webp)](https://dalam.web.id/lainnya/Kalkulator-Laundry-Berkah)
@@ -507,7 +543,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 57. [Mengapa Dilarang Mengecas Powerbank di Kereta? Ini Alasan Keamanannya!](https://dalam.web.id/lainnya/larangan-cas-powerbank-di-kereta)
+### 61. [Mengapa Dilarang Mengecas Powerbank di Kereta? Ini Alasan Keamanannya!](https://dalam.web.id/lainnya/larangan-cas-powerbank-di-kereta)
 📅 **Tanggal:** 24 Okt 2025
 
 [![Mengapa Dilarang Mengecas Powerbank di Kereta? Ini Alasan Keamanannya!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4CDudkPPy-Zszzz9VjapJYOa5YdgCaiCY45N-gGl90PDvPVgZb3jDZsGy0HzIbcwhx7nKM-uBDp8U0W0-d_BqoOAMoovogmRsIHHmWydOyesHNYWYs1Gm_if4ItGLrYOPlpz2hj_FQXCl65ucX2fwweGe8ImGYx8PUmmGTR_qUnSY5Y_Ynbq65GcpEBc/s1600/chargekeretaapi.webp)](https://dalam.web.id/lainnya/larangan-cas-powerbank-di-kereta)
@@ -516,7 +552,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 58. [Revolusi Dapur: Indonesia Siap Ganti LPG dengan DME Batu Bara!](https://dalam.web.id/lainnya/revolusi-dapur-dme)
+### 62. [Revolusi Dapur: Indonesia Siap Ganti LPG dengan DME Batu Bara!](https://dalam.web.id/lainnya/revolusi-dapur-dme)
 📅 **Tanggal:** 24 Okt 2025
 
 [![Revolusi Dapur: Indonesia Siap Ganti LPG dengan DME Batu Bara!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRUhSySbQSwj8_-Brf6pxQQh5JcPL9x5rojrtBaOHKQGqImGbb6s0xH-MSBA2u_H65JzQYadLnpKEHB6nrKA0xNSYRBc8zHenQZJBR26MYsDoYc_kNVd3PewYL2U3MTD652hQnVOH2kp5PQSOpO-h72HgavdTUuWUpm0El4EQKwfNSmXfxux7kpIqkzTk/s1600/dme.webp)](https://dalam.web.id/lainnya/revolusi-dapur-dme)
@@ -525,7 +561,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 59. [Ujian Nasional: catatan singkat, video, dan visual](https://dalam.web.id/lainnya/ujian-nasional-catatan-video)
+### 63. [Ujian Nasional: catatan singkat, video, dan visual](https://dalam.web.id/lainnya/ujian-nasional-catatan-video)
 📅 **Tanggal:** 19 Sep 2025
 
 [![Ujian Nasional: catatan singkat, video, dan visual](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/9cf857aaeb97302b.webp)](https://dalam.web.id/lainnya/ujian-nasional-catatan-video)
@@ -534,7 +570,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 60. [Fakhrul Rijal - HRGA Supervisor - Talent Acquisition Specialist](https://dalam.web.id/lainnya/fakhrul-rijal-hrga-supervisor-talent-acquisition)
+### 64. [Fakhrul Rijal - HRGA Supervisor - Talent Acquisition Specialist](https://dalam.web.id/lainnya/fakhrul-rijal-hrga-supervisor-talent-acquisition)
 📅 **Tanggal:** 12 Jan 2024
 
 [![Fakhrul Rijal - HRGA Supervisor - Talent Acquisition Specialist](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhp6kWSFBQfE_sjsJGKFMfuWVbxACKsa6ycYDgetxlPBE66S9XQI7PO6XC_xQUCIBZCVD5vaFpSeu4Jzs22cv_JUJRj-oOIvSD0sTuVWMsb6Sbo8zHT48c2J88T05g7myyJnwc3Man-gIZSin5fbB6GhdqnI2iONqMPyp-xHtuhHm0xbkdB8dYgZLRzna8/s1600/Gemini_Generated_Image_x15xgdx15xgdx15x.webp)](https://dalam.web.id/lainnya/fakhrul-rijal-hrga-supervisor-talent-acquisition)
@@ -543,7 +579,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 61. [Mengenal Adaro Energy: Profil & Fakta Penting Perusahaan Tambang](https://dalam.web.id/lainnya/adaro-perusahaan-tambang-batu-bara)
+### 65. [Mengenal Adaro Energy: Profil & Fakta Penting Perusahaan Tambang](https://dalam.web.id/lainnya/adaro-perusahaan-tambang-batu-bara)
 📅 **Tanggal:** 23 Feb 2014
 
 [![Mengenal Adaro Energy: Profil & Fakta Penting Perusahaan Tambang](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/4096a440e02ebec9.webp)](https://dalam.web.id/lainnya/adaro-perusahaan-tambang-batu-bara)
@@ -552,7 +588,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 62. [Bikin Kata Sandi Kuat & Aman: Panduan Lengkap + Generator](https://dalam.web.id/lainnya/password-generator-bikin-kata-sandi)
+### 66. [Bikin Kata Sandi Kuat & Aman: Panduan Lengkap + Generator](https://dalam.web.id/lainnya/password-generator-bikin-kata-sandi)
 📅 **Tanggal:** 10 Jan 2014
 
 [![Bikin Kata Sandi Kuat & Aman: Panduan Lengkap + Generator](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/password-generator-bikin-kata-sandi.webp)](https://dalam.web.id/lainnya/password-generator-bikin-kata-sandi)
@@ -561,7 +597,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 63. [Daftar Cuti Bersama dan Hari Libur Nasional Tahun 2012](https://dalam.web.id/lainnya/Cuti-Tahun-2012)
+### 67. [Daftar Cuti Bersama dan Hari Libur Nasional Tahun 2012](https://dalam.web.id/lainnya/Cuti-Tahun-2012)
 📅 **Tanggal:** 10 Sep 2013
 
 [![Daftar Cuti Bersama dan Hari Libur Nasional Tahun 2012](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW1aHLmti_J5Ex2F1b03eq0si5h-8l5yRtI1R6c9G1JURYwyAQWnEFMdEEapYJtqa-j8WbL-9WG6McBjvSeQR-7-Hiy5eWmnSVTMaiNd2wHQi8qs_U9M4dMG6iw4GxBXjbNHcpADldeIjy/s1600/IMG_20121218_180722.webp)](https://dalam.web.id/lainnya/Cuti-Tahun-2012)
@@ -570,7 +606,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 64. [Kisah Jenderal Soedirman: Dari Guru Ngaji Hingga Panglima Gerilya](https://dalam.web.id/lainnya/kisah-jenderal-soedirman)
+### 68. [Kisah Jenderal Soedirman: Dari Guru Ngaji Hingga Panglima Gerilya](https://dalam.web.id/lainnya/kisah-jenderal-soedirman)
 📅 **Tanggal:** 29 Sep 2012
 
 [![Kisah Jenderal Soedirman: Dari Guru Ngaji Hingga Panglima Gerilya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2VEfUH7A6Gw_zhBcBoxYnHYOM7zNh4Npp1CL2vfH7MMwOQ7GK8F4mVnngC1qDCV_J_Z2nYTorEs7n4BcMDGi-8gfYLh9MklarjtoMveKzofONgBghcZIN4cNAVa_x5BU-nc-4QT_40Rnzz6e6MFPipg-mmCkeNphoYi094uEGRqEWMbk1H0iiN1p7o3Y/s1600/jendsoedirman.jpg.webp)](https://dalam.web.id/lainnya/kisah-jenderal-soedirman)
@@ -579,7 +615,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 65. [Makna Lagu Pulang: Nostalgia, Rindu, dan Senyum Kecil](https://dalam.web.id/lainnya/lirik-pulang-nostalgia)
+### 69. [Makna Lagu Pulang: Nostalgia, Rindu, dan Senyum Kecil](https://dalam.web.id/lainnya/lirik-pulang-nostalgia)
 📅 **Tanggal:** 20 Jul 2012
 
 [![Makna Lagu Pulang: Nostalgia, Rindu, dan Senyum Kecil](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/2ba3a0d69d1390db.webp)](https://dalam.web.id/lainnya/lirik-pulang-nostalgia)
@@ -588,7 +624,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 66. [WiGO 4G dan Komunitas Blogger Balikpapan: Catatan Kunjungan](https://dalam.web.id/lainnya/wigo-balikpapan)
+### 70. [WiGO 4G dan Komunitas Blogger Balikpapan: Catatan Kunjungan](https://dalam.web.id/lainnya/wigo-balikpapan)
 📅 **Tanggal:** 14 Apr 2012
 
 [![WiGO 4G dan Komunitas Blogger Balikpapan: Catatan Kunjungan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO_YbYMLDMx-AitlYZII1bs7P1kZBRhRFUcpP5fgSWWoxQLY8hDMN5ykd0gHwh3d_QDE64MQz1xSsvAXksQK_joN2GqffBjNlhCugcMowTTKONNOhR57if5AwxJe2Hm8n4XRJb3-3oSlN4/s1600/IMG_4338.webp)](https://dalam.web.id/lainnya/wigo-balikpapan)
@@ -597,7 +633,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 67. [10 Kalimat Mulia yang Wajib Dibiasakan Setiap Hari 🌙](https://dalam.web.id/lainnya/10-kalimat-muslim)
+### 71. [10 Kalimat Mulia yang Wajib Dibiasakan Setiap Hari 🌙](https://dalam.web.id/lainnya/10-kalimat-muslim)
 📅 **Tanggal:** 18 Jan 2012
 
 [![10 Kalimat Mulia yang Wajib Dibiasakan Setiap Hari 🌙](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiszs3xKFruxJs_wbn8xmzKf1UwstX-d7UvshLsQb7GdeyLjBVlYrRKToNR9_omcQe3hFk1ur6IaP9F6sGtqMoAfOb27ok7WI8vCT5JM3no0GW7aze4I19sTfP0gkvtEVGFy0zHqA2v27ou/s1600/1072168_10200715146018901_1734749230_o-710526.webp)](https://dalam.web.id/lainnya/10-kalimat-muslim)
@@ -606,7 +642,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 68. [Kontroversi Larangan Jilbab di Sekolah Negeri (1980-1990)](https://dalam.web.id/lainnya/larangan-jilbab-1980-1990)
+### 72. [Kontroversi Larangan Jilbab di Sekolah Negeri (1980-1990)](https://dalam.web.id/lainnya/larangan-jilbab-1980-1990)
 📅 **Tanggal:** 2 Jan 2012
 
 [![Kontroversi Larangan Jilbab di Sekolah Negeri (1980-1990)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8XR9eALGG8QfRiwpUo3JB8JaAalEiR7lvpbfKikzgggc0-AwKeEGCij7JVhXZsMg3YRZa1jCLkvlHUXKNSpBsqZe4VTiXm0QZdpFtIHTRT0MP2qkjY-8JbRqrvjev6ZLHOd1771QEIJkoqxqMMVAW5bskFInw9byr5p1irwM_OdXMVsnck98z7RNelkE/s1600/laranganjilbab.webp)](https://dalam.web.id/lainnya/larangan-jilbab-1980-1990)
@@ -615,7 +651,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 69. [Profil PT Badak NGL: Lokasi, Peran, dan Info Singkat](https://dalam.web.id/lainnya/pt-badak-ngl)
+### 73. [Profil PT Badak NGL: Lokasi, Peran, dan Info Singkat](https://dalam.web.id/lainnya/pt-badak-ngl)
 📅 **Tanggal:** 10 Des 2011
 
 [![Profil PT Badak NGL: Lokasi, Peran, dan Info Singkat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/5df3b9394ed61b23.webp)](https://dalam.web.id/lainnya/pt-badak-ngl)
@@ -624,7 +660,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 70. [ACI 1985: Mengenang Serial Anak Penuh Nilai Karakter](https://dalam.web.id/lainnya/aku-cinta-indonesia)
+### 74. [ACI 1985: Mengenang Serial Anak Penuh Nilai Karakter](https://dalam.web.id/lainnya/aku-cinta-indonesia)
 📅 **Tanggal:** 13 Nov 2011
 
 [![ACI 1985: Mengenang Serial Anak Penuh Nilai Karakter](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqsGvA6h5GpXtlRm-xO3oNtemgYUU1_vnoBApmWIlok4aMkzOVMuRxCiyflHZdTfvrd9TAvXD2Xm0rIE98VrWMh_Y-9l_tMgfXO6lgH8doZSmPfrbpwmgJd25GqTpcMH909_GXRrGY7dCj/s800/aci.webp)](https://dalam.web.id/lainnya/aku-cinta-indonesia)
@@ -633,7 +669,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 71. [100 Pedoman Al-Qur'an untuk Kehidupan Disusun Urut Berdasarkan Surat](https://dalam.web.id/lainnya/100-perintah-allah-dalam-quran)
+### 75. [100 Pedoman Al-Qur'an untuk Kehidupan Disusun Urut Berdasarkan Surat](https://dalam.web.id/lainnya/100-perintah-allah-dalam-quran)
 📅 **Tanggal:** 23 Okt 2011
 
 [![100 Pedoman Al-Qur'an untuk Kehidupan Disusun Urut Berdasarkan Surat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/c478ea9a3f005322.webp)](https://dalam.web.id/lainnya/100-perintah-allah-dalam-quran)
@@ -642,7 +678,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 72. [Panduan Islam Atasi Buruk Sangka dan Kebiasaan Ghibah](https://dalam.web.id/lainnya/buruk-sangka-menggunjing)
+### 76. [Panduan Islam Atasi Buruk Sangka dan Kebiasaan Ghibah](https://dalam.web.id/lainnya/buruk-sangka-menggunjing)
 📅 **Tanggal:** 2 Okt 2011
 
 [![Panduan Islam Atasi Buruk Sangka dan Kebiasaan Ghibah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/561119c0a1e21442.webp)](https://dalam.web.id/lainnya/buruk-sangka-menggunjing)
@@ -651,7 +687,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 73. [Perangkat Lunak Bebas Terbuka di Sekolah: Solusi Hemat & Kreatif](https://dalam.web.id/lainnya/oss-sekolah)
+### 77. [Perangkat Lunak Bebas Terbuka di Sekolah: Solusi Hemat & Kreatif](https://dalam.web.id/lainnya/oss-sekolah)
 📅 **Tanggal:** 30 Sep 2011
 
 [![Perangkat Lunak Bebas Terbuka di Sekolah: Solusi Hemat & Kreatif](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/c32e7cb0e881cf8a.webp)](https://dalam.web.id/lainnya/oss-sekolah)
@@ -660,7 +696,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 74. [Makan untuk Hidup: Rahasia Seimbang Jasmani dan Rohani](https://dalam.web.id/lainnya/makan-untuk-hidup-hidup-untuk-makan)
+### 78. [Makan untuk Hidup: Rahasia Seimbang Jasmani dan Rohani](https://dalam.web.id/lainnya/makan-untuk-hidup-hidup-untuk-makan)
 📅 **Tanggal:** 28 Sep 2011
 
 [![Makan untuk Hidup: Rahasia Seimbang Jasmani dan Rohani](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/bf2ba61253bddcff.webp)](https://dalam.web.id/lainnya/makan-untuk-hidup-hidup-untuk-makan)
@@ -669,7 +705,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 75. [KDRT: Lebih dari Sekadar Luka Lebam (Memahami Kekerasan dalam Rumah Tangga)](https://dalam.web.id/lainnya/memahami-kdrt-lebih-dalam)
+### 79. [KDRT: Lebih dari Sekadar Luka Lebam (Memahami Kekerasan dalam Rumah Tangga)](https://dalam.web.id/lainnya/memahami-kdrt-lebih-dalam)
 📅 **Tanggal:** 23 Sep 2011
 
 [![KDRT: Lebih dari Sekadar Luka Lebam (Memahami Kekerasan dalam Rumah Tangga)](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlW9VSkHRkDISLrrLhdIAk5dXDOiOrOHM1g-XOfmFjI1VajJmrSn3FXLTYF2ElV-vUpesTpjI5F5NAqVJYdNleXnB2FQ4Ti-L1gLxcIi7RDX0l2hsNDlazzqSDUZSTxdV6JWobjNwUgmiONmKJD5xM_VLIj-4h6iyUNEx97DrOt8wd6ZQ0OPjMYzk7WyA/s1600/kdrt.webp)](https://dalam.web.id/lainnya/memahami-kdrt-lebih-dalam)
@@ -678,7 +714,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 76. [AWAS!! Jangan Suka Ngumpat!](https://dalam.web.id/lainnya/jangan-suka-ngumpat)
+### 80. [AWAS!! Jangan Suka Ngumpat!](https://dalam.web.id/lainnya/jangan-suka-ngumpat)
 📅 **Tanggal:** 29 Agu 2011
 
 [![AWAS!! Jangan Suka Ngumpat!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKGalxXx3HIXs-c5XWHJUgRMVRl10EBxJNrYOSW8vkAnfaqHO_ytTHG-dC1FIPa-quBu77X2bFD85B3cE_p2qPXVexe6QyjLdTlowD1ztoL_VFQM6f5DwcYV83VmuPEm3YKhJImcH2u4QdUZSMF-mQQmrsC2ilZFa4SdvOaVMyteRBFbRVNn-uQqhHtX4/s1600/umpat2.jpg.webp)](https://dalam.web.id/lainnya/jangan-suka-ngumpat)
@@ -687,7 +723,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 77. [Kacamata yang Salah: Membandingkan Dunia vs Akhirat](https://dalam.web.id/lainnya/kacamata-dunia-akhirat)
+### 81. [Kacamata yang Salah: Membandingkan Dunia vs Akhirat](https://dalam.web.id/lainnya/kacamata-dunia-akhirat)
 📅 **Tanggal:** 29 Agu 2011
 
 [![Kacamata yang Salah: Membandingkan Dunia vs Akhirat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEeJJEtB_LZJyVYuwd0grml7BE4K-PTjjBhjD_a4gS0Qew8dHE6321V3s64X-QbtX7xGC76nLTKt4P8vzFw2KwpuGQ7btIDeZD3lyCxECUKejwAtXI1d7axf4fWmXKSDC3cJfJ4cbYlxhSnqGkqUzOPrAGvRfeFnqkf7f4vU6tqOzFm4zkpRi1FCkaXLo/s1600/perbandinganhidup1.jpg.webp)](https://dalam.web.id/lainnya/kacamata-dunia-akhirat)
@@ -696,7 +732,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 78. [Lir Sepo Asepah Samun: Makna Ampas yang Tersembunyi dari Serat Wedhatama](https://dalam.web.id/lainnya/lir-sepo-asepah-samun-wedhatama)
+### 82. [Lir Sepo Asepah Samun: Makna Ampas yang Tersembunyi dari Serat Wedhatama](https://dalam.web.id/lainnya/lir-sepo-asepah-samun-wedhatama)
 📅 **Tanggal:** 7 Agu 2011
 
 [![Lir Sepo Asepah Samun: Makna Ampas yang Tersembunyi dari Serat Wedhatama](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAqcFD3-hcGX1hmLGmlfJogZ6zSxf3a9wApSFGtR2UshMuMFQrpIqnnK_OvALecMfaTKLfhCggGYaxO-06xPJEA2z0a9_aDOgeE3x8GW3BBjqRDIgz8fRAteZWLFFEPsbDOV1qZK1QWssLttfhw1VqvkFKuNjrFYQ1zPDUnPmBNBdm5iRvVUlTBTsQgp4/s1600/seratwedhatama.webp)](https://dalam.web.id/lainnya/lir-sepo-asepah-samun-wedhatama)
@@ -705,7 +741,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 79. [Mburu Uceng Kelangan Deleg: Pepatah Jawa yang Ngena Banget! 🐟](https://dalam.web.id/lainnya/mburu-uceng-kelangan-deleg)
+### 83. [Mburu Uceng Kelangan Deleg: Pepatah Jawa yang Ngena Banget! 🐟](https://dalam.web.id/lainnya/mburu-uceng-kelangan-deleg)
 📅 **Tanggal:** 6 Agu 2011
 
 [![Mburu Uceng Kelangan Deleg: Pepatah Jawa yang Ngena Banget! 🐟](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixhCWxXB_NxuvJE3ci__xfFPSQM0osvXiNLp_HwEdfYhkVSRdCSwtE-ZSeq8BwvdNfLUYAscblMa1t2a4gihtac194If2roGij-UT0_kcK8j-SjDu-ldE3o0xVEsDgPEi1PxbegJEknfQ7o5jgjdA_Dti0n65RMigrH9mBUfPROhl_yo3YvW6UeT4LmI/s1600/uceng0.webp)](https://dalam.web.id/lainnya/mburu-uceng-kelangan-deleg)
@@ -714,7 +750,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 80. [Axel: Download Accelerator Ampuh Solusi Koneksi Mobile Lambat](https://dalam.web.id/lainnya/axel-download)
+### 84. [Axel: Download Accelerator Ampuh Solusi Koneksi Mobile Lambat](https://dalam.web.id/lainnya/axel-download)
 📅 **Tanggal:** 1 Agu 2011
 
 [![Axel: Download Accelerator Ampuh Solusi Koneksi Mobile Lambat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/f89d9883524b11f3.webp)](https://dalam.web.id/lainnya/axel-download)
@@ -723,7 +759,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 81. [Anak Jadi 'Raja Kecil'? 👑 Malik Badri dan Bahaya Worldview Hollywood dalam Pengasuhan](https://dalam.web.id/lainnya/anak-raja-vs-adab-malik-badri)
+### 85. [Anak Jadi 'Raja Kecil'? 👑 Malik Badri dan Bahaya Worldview Hollywood dalam Pengasuhan](https://dalam.web.id/lainnya/anak-raja-vs-adab-malik-badri)
 📅 **Tanggal:** 15 Mei 2010
 
 [![Anak Jadi 'Raja Kecil'? 👑 Malik Badri dan Bahaya Worldview Hollywood dalam Pengasuhan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8goeB2GioHrZa3EX68cLNGnCDVH6zFqw6EvYMc-OGLkHSJKFYfLk9qa7mmZ7vLoh02T6RgsCXYk5PSDALn4eRXlj3VqoxTmD2GgDKmFu6d6ZEQiQ_JsPqymYPDAiOS2CbdNacKAaJBqSJ4QtaHt5rJbqLIkeXnfep5T1CUehpdFQtpLBJ-EeEIkDkHwA/s1600/anakraja.webp)](https://dalam.web.id/lainnya/anak-raja-vs-adab-malik-badri)
@@ -732,7 +768,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 82. [Bangunlah Putra Putri Pertiwi: Makna Lagu Iwan Fals](https://dalam.web.id/lainnya/iwan-fals-bangunlah-putra-putri-pertiwi)
+### 86. [Bangunlah Putra Putri Pertiwi: Makna Lagu Iwan Fals](https://dalam.web.id/lainnya/iwan-fals-bangunlah-putra-putri-pertiwi)
 📅 **Tanggal:** 20 Apr 2010
 
 [![Bangunlah Putra Putri Pertiwi: Makna Lagu Iwan Fals](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/e482357e8e4ff853.webp)](https://dalam.web.id/lainnya/iwan-fals-bangunlah-putra-putri-pertiwi)
@@ -741,7 +777,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 83. [Waktu Itu Terbatas! Jangan Sia-siakan Detik Berhargamu ⏳](https://dalam.web.id/lainnya/waktu-sangat-terbatas)
+### 87. [Waktu Itu Terbatas! Jangan Sia-siakan Detik Berhargamu ⏳](https://dalam.web.id/lainnya/waktu-sangat-terbatas)
 📅 **Tanggal:** 25 Feb 2010
 
 [![Waktu Itu Terbatas! Jangan Sia-siakan Detik Berhargamu ⏳](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIEJFf14Hn2lUvXmmCQHM_CxrBVNi-C8JnuamTvXrTETF4xnMl9vMFhsQH_GxwAlRkLIYHPipBeQeYhrlo4bG9VORwikcC4uEv3k7tq54IN74FSFKQzeKXWLBYCTVs6D6mBYtK6srt0fl4gGrdijh0N7SwyU0rXJjhnZoPLh7yN8sJzd91onrd12Qy7o0/s1600/1waktuterbatas.webp)](https://dalam.web.id/lainnya/waktu-sangat-terbatas)
@@ -750,7 +786,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 84. [Hadits Ahmad 9157: Ancaman Keras bagi Perusak Rumah Tangga](https://dalam.web.id/lainnya/hadits-ahmad-9157-larangan-takhbib)
+### 88. [Hadits Ahmad 9157: Ancaman Keras bagi Perusak Rumah Tangga](https://dalam.web.id/lainnya/hadits-ahmad-9157-larangan-takhbib)
 📅 **Tanggal:** 20 Feb 2010
 
 [![Hadits Ahmad 9157: Ancaman Keras bagi Perusak Rumah Tangga](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXkpG4mtLnG3rxnvWeG5tZR0CkNHzV1KAkcv51uvaphjIjr83F5zGvYj_8eQutmJ4Hg_5E0bIw8TqCFmnEXJcU13TmgOSC0M7tW84q6h4bNxDFgwj1bFnghXKbysPnPiqqt7zildouX9URpRGZ5YZK8BO3aMaf9Y7iyJZsiIU3XhglRJnKiWt-r18lYzU/s1600/1.webp)](https://dalam.web.id/lainnya/hadits-ahmad-9157-larangan-takhbib)
@@ -759,7 +795,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 85. [Hasad: Penyakit Hati yang Harus Dijauhi 😔](https://dalam.web.id/lainnya/hasad-adalah-penyakit-hati)
+### 89. [Hasad: Penyakit Hati yang Harus Dijauhi 😔](https://dalam.web.id/lainnya/hasad-adalah-penyakit-hati)
 📅 **Tanggal:** 4 Feb 2010
 
 [![Hasad: Penyakit Hati yang Harus Dijauhi 😔](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgWdo1c1zX1st8XunYHealTpvbSfpijPJVCits0T99PxVP3hIA1Y5CYEYOWjKZKAngoQ4uEja1lf9BAb05PitQrPJwvi4PjD9QCjVg43b18gq7P2O4R7vsRFdpwdLXfCX3_NkIKDcR5dVrWUbbqs3AH4PWa5CECHxxKNTdgcWowWacON0tgwm5t6O8sbns/s1600/1.webp)](https://dalam.web.id/lainnya/hasad-adalah-penyakit-hati)
@@ -768,7 +804,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 86. [Silaturahmi atau Silaturahim? Mana yang Benar?](https://dalam.web.id/lainnya/silaturahmi-vs-silaturahim)
+### 90. [Silaturahmi atau Silaturahim? Mana yang Benar?](https://dalam.web.id/lainnya/silaturahmi-vs-silaturahim)
 📅 **Tanggal:** 20 Jan 2010
 
 [![Silaturahmi atau Silaturahim? Mana yang Benar?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/7dfd6fd8121b0001.webp)](https://dalam.web.id/lainnya/silaturahmi-vs-silaturahim)
@@ -777,7 +813,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 87. [Qana'ah: Kunci Kekayaan Hati dan Keberuntungan Sejati](https://dalam.web.id/lainnya/qanaah-kekayaan-hati-keberuntungan)
+### 91. [Qana'ah: Kunci Kekayaan Hati dan Keberuntungan Sejati](https://dalam.web.id/lainnya/qanaah-kekayaan-hati-keberuntungan)
 📅 **Tanggal:** 20 Jan 2010
 
 [![Qana'ah: Kunci Kekayaan Hati dan Keberuntungan Sejati](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi_45xdrINLIgOxGf47m9phQUA8ohkYC_pJs-tdrY0McRfCAL6mxquB1jYcHUZzc9wJWKMrpVSRbQi8wpCkQAKrrftiveFa-qrmzs6l_Fi3MkHdPPeNsG3rGXA_tKlCQDEVF6es1zAVgxHgOsqtTLXQ-PDX9-VZKjEFgf_G9POgI1CNYzgPWg0oNJDg8lo/s1600/qanaah.webp)](https://dalam.web.id/lainnya/qanaah-kekayaan-hati-keberuntungan)
@@ -786,7 +822,7 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-### 88. [Menepis Gelap, Menyambut Terang: Perspektif Ujian Hidup](https://dalam.web.id/lainnya/menepis-gelap-menyambut-terang)
+### 92. [Menepis Gelap, Menyambut Terang: Perspektif Ujian Hidup](https://dalam.web.id/lainnya/menepis-gelap-menyambut-terang)
 📅 **Tanggal:** 20 Jan 2010
 
 [![Menepis Gelap, Menyambut Terang: Perspektif Ujian Hidup](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRf8zVNc8EH8F5blFMb1rDjvygJWR3zhbeUpEWOUeQoU5yqXNElV9nA7isqx1MJDc8psbH3VksF5L6EHNIdjKB1Q8eP7UuysJrsZ0G7B-4goSreQQZfjcq3ZKePM1JqjCWd1qpVH3xP2JUoRxBWAP19CP1S2mBp7SDqZc3r8eTSNIAFheNaeF4FC8Evfk/s16000/Insyirah.webp)](https://dalam.web.id/lainnya/menepis-gelap-menyambut-terang)
@@ -795,4 +831,4 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 5/10/2026, 21.29.30*
+*Diperbarui otomatis pada: 6/10/2026, 08.43.48*
