@@ -1,9 +1,45 @@
 # Opini Sosial
 
 Kumpulan artikel **Opini Sosial** di Layar Kosong.
-*Total saat ini: 100 artikel*
+*Total saat ini: 104 artikel*
 
-### 1. [Disiplin Otoriter di Sekolahan: Ancaman bagi Kreativitas dan Kemajuan Siswa, Analisis Pendidikan Indonesia](https://dalam.web.id/opini-sosial/disiplin-otoriter-sekolahan)
+### 1. [Denda BPJS: Iuran Disulap Jadi Utang, Rakyat Diminta Tepuk Tangan](https://dalam.web.id/opini-sosial/denda-bpjs-iuran-disulap-jadi-utang)
+📅 **Tanggal:** 5 Feb 2026
+
+[![Denda BPJS: Iuran Disulap Jadi Utang, Rakyat Diminta Tepuk Tangan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAm0T5saUAAk4lv.webp)](https://dalam.web.id/opini-sosial/denda-bpjs-iuran-disulap-jadi-utang)
+
+> iuran BPJS mendadak jadi utang? Simak analisis mendalam mengenai logika denda kesehatan, kritik sistem jaminan sosial, dan bagaimana rakyat terjepit di antara administrasi dan kesehatan.
+
+---
+
+### 2. [Dadan Hindayana: Kejeniusan Level Ahli Temukan Musuh Nitrit di Sayur](https://dalam.web.id/opini-sosial/kejeniusan-dadan-hindayana-nitrit-sayur)
+📅 **Tanggal:** 5 Feb 2026
+
+[![Dadan Hindayana: Kejeniusan Level Ahli Temukan Musuh Nitrit di Sayur](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAmvpX4aMAA4-w9.webp)](https://dalam.web.id/opini-sosial/kejeniusan-dadan-hindayana-nitrit-sayur)
+
+> Misteri nitrit dalam sayur terkuak! Simak analisis mendalam mengenai logika revolusioner Dadan Hindayana terkait kasus MBG dan fenomena nitrit dari pupuk nitrogen.
+
+---
+
+### 3. [Analisis Kritis Board of Peace dan Masa Depan Gaza](https://dalam.web.id/opini-sosial/the-winner-takes-it-all-board-of-peace-gaza)
+📅 **Tanggal:** 5 Feb 2026
+
+[![Analisis Kritis Board of Peace dan Masa Depan Gaza](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAnQg9-bEAAzMt0.webp)](https://dalam.web.id/opini-sosial/the-winner-takes-it-all-board-of-peace-gaza)
+
+> Skema Board of Peace di Gaza bukan tentang perdamaian, melainkan investasi elit berbalut rekonstruksi. Temukan analisis kritis tentang masa depan Palestina.
+
+---
+
+### 4. [SKKNI Pengasuh Anak: Melindungi Hak Anak atau Menjauhkan Wanita dari Peran Ibu? - Suara Muslimah Jabar](https://dalam.web.id/opini-sosial/skkni-pengasuh-anak-peran-ibu)
+📅 **Tanggal:** 4 Feb 2026
+
+[![SKKNI Pengasuh Anak: Melindungi Hak Anak atau Menjauhkan Wanita dari Peran Ibu? - Suara Muslimah Jabar](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAjFp8YakAAXWX-.webp)](https://dalam.web.id/opini-sosial/skkni-pengasuh-anak-peran-ibu)
+
+> tentang SKKNI Pengasuh Anak dan dampaknya terhadap peran ibu dalam keluarga menurut perspektif Islam. Kajian lengkap dengan prinsip 5W+1H, studi kasus, dan solusi sistemik.
+
+---
+
+### 5. [Disiplin Otoriter di Sekolahan: Ancaman bagi Kreativitas dan Kemajuan Siswa, Analisis Pendidikan Indonesia](https://dalam.web.id/opini-sosial/disiplin-otoriter-sekolahan)
 📅 **Tanggal:** 4 Feb 2026
 
 [![Disiplin Otoriter di Sekolahan: Ancaman bagi Kreativitas dan Kemajuan Siswa, Analisis Pendidikan Indonesia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAjmcI6awAE8f-u.webp)](https://dalam.web.id/opini-sosial/disiplin-otoriter-sekolahan)
@@ -12,7 +48,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 2. [Ilusi Transparansi: Mengapa File Bocor Hanya Sampah Digital?](https://dalam.web.id/opini-sosial/ilusi-transparansi-intelijen)
+### 6. [Ilusi Transparansi: Mengapa File Bocor Hanya Sampah Digital?](https://dalam.web.id/opini-sosial/ilusi-transparansi-intelijen)
 📅 **Tanggal:** 4 Feb 2026
 
 [![Ilusi Transparansi: Mengapa File Bocor Hanya Sampah Digital?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAhDQNhacAMeKxR.webp)](https://dalam.web.id/opini-sosial/ilusi-transparansi-intelijen)
@@ -21,7 +57,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 3. [Malaysia Tolak Board of Peace Trump demi Palestina](https://dalam.web.id/opini-sosial/malaysia-tolak-board-of-peace-trump)
+### 7. [Malaysia Tolak Board of Peace Trump demi Palestina](https://dalam.web.id/opini-sosial/malaysia-tolak-board-of-peace-trump)
 📅 **Tanggal:** 4 Feb 2026
 
 [![Malaysia Tolak Board of Peace Trump demi Palestina](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAhLB4RaQAAOEA1.webp)](https://dalam.web.id/opini-sosial/malaysia-tolak-board-of-peace-trump)
@@ -30,7 +66,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 4. [Larangan Menjadikan Yahudi sebagai Teman dalam Al-Qur'an dan Relevansinya dengan Isu Palestina](https://dalam.web.id/opini-sosial/larangan-yahudi-teman-al-maidah-ayat-51)
+### 8. [Larangan Menjadikan Yahudi sebagai Teman dalam Al-Qur'an dan Relevansinya dengan Isu Palestina](https://dalam.web.id/opini-sosial/larangan-yahudi-teman-al-maidah-ayat-51)
 📅 **Tanggal:** 3 Feb 2026
 
 [![Larangan Menjadikan Yahudi sebagai Teman dalam Al-Qur'an dan Relevansinya dengan Isu Palestina](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAeGSQua0AA5lS6.webp)](https://dalam.web.id/opini-sosial/larangan-yahudi-teman-al-maidah-ayat-51)
@@ -39,7 +75,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 5. [Fenomena Ulama Su: Ketika Ilmu Menjadi Alat Kekuasaan dan narasi sepihak](https://dalam.web.id/opini-sosial/mengenal-fenomena-ulama-su-dan-integritas-moral)
+### 9. [Fenomena Ulama Su: Ketika Ilmu Menjadi Alat Kekuasaan dan narasi sepihak](https://dalam.web.id/opini-sosial/mengenal-fenomena-ulama-su-dan-integritas-moral)
 📅 **Tanggal:** 3 Feb 2026
 
 [![Fenomena Ulama Su: Ketika Ilmu Menjadi Alat Kekuasaan dan narasi sepihak](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAdjoVdaQAAdpy1.webp)](https://dalam.web.id/opini-sosial/mengenal-fenomena-ulama-su-dan-integritas-moral)
@@ -48,7 +84,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 6. [Kebijakan 3 Kategori Sekolah 2026: Adil atau Diskriminasi?](https://dalam.web.id/opini-sosial/kebijakan-3-kategori-sekolah-2026)
+### 10. [Kebijakan 3 Kategori Sekolah 2026: Adil atau Diskriminasi?](https://dalam.web.id/opini-sosial/kebijakan-3-kategori-sekolah-2026)
 📅 **Tanggal:** 3 Feb 2026
 
 [![Kebijakan 3 Kategori Sekolah 2026: Adil atau Diskriminasi?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAaqNtEbcAANzDY.webp)](https://dalam.web.id/opini-sosial/kebijakan-3-kategori-sekolah-2026)
@@ -57,7 +93,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 7. [Negara Kecil Tapi Raksasa Ekonomi: Rahasia Pendidikan Singapura yang Mengubah Dunia](https://dalam.web.id/opini-sosial/belajar-dari-pendidikan-singapura)
+### 11. [Negara Kecil Tapi Raksasa Ekonomi: Rahasia Pendidikan Singapura yang Mengubah Dunia](https://dalam.web.id/opini-sosial/belajar-dari-pendidikan-singapura)
 📅 **Tanggal:** 3 Feb 2026
 
 [![Negara Kecil Tapi Raksasa Ekonomi: Rahasia Pendidikan Singapura yang Mengubah Dunia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAaGtRmacAAeYie.webp)](https://dalam.web.id/opini-sosial/belajar-dari-pendidikan-singapura)
@@ -66,7 +102,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 8. [Analisis Indonesia di Board of Peace: Jebakan Diplomasi atau Strategi Jitu?](https://dalam.web.id/opini-sosial/analisis-indonesia-board-of-peace)
+### 12. [Analisis Indonesia di Board of Peace: Jebakan Diplomasi atau Strategi Jitu?](https://dalam.web.id/opini-sosial/analisis-indonesia-board-of-peace)
 📅 **Tanggal:** 2 Feb 2026
 
 [![Analisis Indonesia di Board of Peace: Jebakan Diplomasi atau Strategi Jitu?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAYm8MZa4AAGqzz.webp)](https://dalam.web.id/opini-sosial/analisis-indonesia-board-of-peace)
@@ -75,7 +111,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 9. [Mengapa Puasa 2026 Dimulai 18 Februari? Kupas Tuntas KHGT Muhammadiyah dan Peran Alaska](https://dalam.web.id/opini-sosial/mengapa-puasa-2026-dimulai-18-februari)
+### 13. [Mengapa Puasa 2026 Dimulai 18 Februari? Kupas Tuntas KHGT Muhammadiyah dan Peran Alaska](https://dalam.web.id/opini-sosial/mengapa-puasa-2026-dimulai-18-februari)
 📅 **Tanggal:** 2 Feb 2026
 
 [![Mengapa Puasa 2026 Dimulai 18 Februari? Kupas Tuntas KHGT Muhammadiyah dan Peran Alaska](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAXo7UEa4AA7Iyp.webp)](https://dalam.web.id/opini-sosial/mengapa-puasa-2026-dimulai-18-februari)
@@ -84,7 +120,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 10. [Tradisi Tahlilan 7 Hari: Antara Doa, Gengsi, dan Tangisan Dua Kali Ahlul Bait](https://dalam.web.id/opini-sosial/tradisi-tahlilan-memberatkan)
+### 14. [Tradisi Tahlilan 7 Hari: Antara Doa, Gengsi, dan Tangisan Dua Kali Ahlul Bait](https://dalam.web.id/opini-sosial/tradisi-tahlilan-memberatkan)
 📅 **Tanggal:** 2 Feb 2026
 
 [![Tradisi Tahlilan 7 Hari: Antara Doa, Gengsi, dan Tangisan Dua Kali Ahlul Bait](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAXgK0QacAEhKy0.webp)](https://dalam.web.id/opini-sosial/tradisi-tahlilan-memberatkan)
@@ -93,7 +129,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 11. [Redefinisi Sawit di KBBI: Mengapa Jadi Pohon?](https://dalam.web.id/opini-sosial/kontroversi-definisi-sawit-kbbi)
+### 15. [Redefinisi Sawit di KBBI: Mengapa Jadi Pohon?](https://dalam.web.id/opini-sosial/kontroversi-definisi-sawit-kbbi)
 📅 **Tanggal:** 2 Feb 2026
 
 [![Redefinisi Sawit di KBBI: Mengapa Jadi Pohon?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAXlk6DbYAAbWAZ.webp)](https://dalam.web.id/opini-sosial/kontroversi-definisi-sawit-kbbi)
@@ -102,7 +138,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 12. [Tragedi Hujjah: Ormas, Trump, dan 17 Triliun yang Terbakar di Gaza](https://dalam.web.id/opini-sosial/tragedi-hujjah-ormas-trump-gaza)
+### 16. [Tragedi Hujjah: Ormas, Trump, dan 17 Triliun yang Terbakar di Gaza](https://dalam.web.id/opini-sosial/tragedi-hujjah-ormas-trump-gaza)
 📅 **Tanggal:** 1 Feb 2026
 
 [![Tragedi Hujjah: Ormas, Trump, dan 17 Triliun yang Terbakar di Gaza](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HASi15jbcAADAsZ.webp)](https://dalam.web.id/opini-sosial/tragedi-hujjah-ormas-trump-gaza)
@@ -111,7 +147,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 13. [Diplomasi Indonesia & Konflik Palestina-Israel](https://dalam.web.id/opini-sosial/diplomasi-indonesia-palestina-israel-analisis)
+### 17. [Diplomasi Indonesia & Konflik Palestina-Israel](https://dalam.web.id/opini-sosial/diplomasi-indonesia-palestina-israel-analisis)
 📅 **Tanggal:** 1 Feb 2026
 
 [![Diplomasi Indonesia & Konflik Palestina-Israel](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAS1MsZa0AAmqh0.webp)](https://dalam.web.id/opini-sosial/diplomasi-indonesia-palestina-israel-analisis)
@@ -120,7 +156,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 14. [Tragedi Buku Tulis di NTT: Evaluasi Prioritas MBG vs Hak Dasar Pendidikan](https://dalam.web.id/opini-sosial/tragedi-buku-tulis-ntt-prioritas-mbg)
+### 18. [Tragedi Buku Tulis di NTT: Evaluasi Prioritas MBG vs Hak Dasar Pendidikan](https://dalam.web.id/opini-sosial/tragedi-buku-tulis-ntt-prioritas-mbg)
 📅 **Tanggal:** 1 Feb 2026
 
 [![Tragedi Buku Tulis di NTT: Evaluasi Prioritas MBG vs Hak Dasar Pendidikan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAQV3FCbUAAGwOh.webp)](https://dalam.web.id/opini-sosial/tragedi-buku-tulis-ntt-prioritas-mbg)
@@ -129,7 +165,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 15. [MBG Lebih Mendesak Lapangan Kerja Nanti Dulu Ya Analisis Prioritas Ekonomi 2026](https://dalam.web.id/opini-sosial/mbg-vs-lapangan-kerja)
+### 19. [MBG Lebih Mendesak Lapangan Kerja Nanti Dulu Ya Analisis Prioritas Ekonomi 2026](https://dalam.web.id/opini-sosial/mbg-vs-lapangan-kerja)
 📅 **Tanggal:** 31 Jan 2026
 
 [![MBG Lebih Mendesak Lapangan Kerja Nanti Dulu Ya Analisis Prioritas Ekonomi 2026](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAOI4SAb0AEufs9.webp)](https://dalam.web.id/opini-sosial/mbg-vs-lapangan-kerja)
@@ -138,7 +174,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 16. [Makan Gratis vs Guru Digaji Murah: Di Mana Nurani Kebijakan?](https://dalam.web.id/opini-sosial/makan-gratis-vs-gaji-guru)
+### 20. [Makan Gratis vs Guru Digaji Murah: Di Mana Nurani Kebijakan?](https://dalam.web.id/opini-sosial/makan-gratis-vs-gaji-guru)
 📅 **Tanggal:** 31 Jan 2026
 
 [![Makan Gratis vs Guru Digaji Murah: Di Mana Nurani Kebijakan?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAObRY7a8AApKsE.webp)](https://dalam.web.id/opini-sosial/makan-gratis-vs-gaji-guru)
@@ -147,7 +183,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 17. [Fatamorgana Kebangkitan vs Cahaya Kebangkitan Sejati](https://dalam.web.id/opini-sosial/fatamorgana-kebangkitan-vs-cahaya-sejati)
+### 21. [Fatamorgana Kebangkitan vs Cahaya Kebangkitan Sejati](https://dalam.web.id/opini-sosial/fatamorgana-kebangkitan-vs-cahaya-sejati)
 📅 **Tanggal:** 31 Jan 2026
 
 [![Fatamorgana Kebangkitan vs Cahaya Kebangkitan Sejati](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAN8ESmbQAAjfUE.webp)](https://dalam.web.id/opini-sosial/fatamorgana-kebangkitan-vs-cahaya-sejati)
@@ -156,7 +192,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 18. [Kepastian Awal Puasa Ramadhan 1447 H: Mengapa 18 Februari 2026 adalah Pilihan Saintifik dan Syari](https://dalam.web.id/opini-sosial/awal-puasa-ramadan-1447-h-18-februari-2026)
+### 22. [Kepastian Awal Puasa Ramadhan 1447 H: Mengapa 18 Februari 2026 adalah Pilihan Saintifik dan Syari](https://dalam.web.id/opini-sosial/awal-puasa-ramadan-1447-h-18-februari-2026)
 📅 **Tanggal:** 31 Jan 2026
 
 [![Kepastian Awal Puasa Ramadhan 1447 H: Mengapa 18 Februari 2026 adalah Pilihan Saintifik dan Syari](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HANyNjUbQAAvitZ.webp)](https://dalam.web.id/opini-sosial/awal-puasa-ramadan-1447-h-18-februari-2026)
@@ -165,7 +201,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 19. [Nostalgia Prajurit dan Realita Gizi: Menggugat Relevansi MBG di Era Modern](https://dalam.web.id/opini-sosial/nostalgia-prajurit-mbg)
+### 23. [Nostalgia Prajurit dan Realita Gizi: Menggugat Relevansi MBG di Era Modern](https://dalam.web.id/opini-sosial/nostalgia-prajurit-mbg)
 📅 **Tanggal:** 31 Jan 2026
 
 [![Nostalgia Prajurit dan Realita Gizi: Menggugat Relevansi MBG di Era Modern](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAOOP2oaoAAuZxA.webp)](https://dalam.web.id/opini-sosial/nostalgia-prajurit-mbg)
@@ -174,7 +210,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 20. [Antara Sekolah Gratis dan Kotak Makan: Menggugat Logika Prioritas Bangsa](https://dalam.web.id/opini-sosial/prioritas-pendidikan-vs-makan-gratis)
+### 24. [Antara Sekolah Gratis dan Kotak Makan: Menggugat Logika Prioritas Bangsa](https://dalam.web.id/opini-sosial/prioritas-pendidikan-vs-makan-gratis)
 📅 **Tanggal:** 31 Jan 2026
 
 [![Antara Sekolah Gratis dan Kotak Makan: Menggugat Logika Prioritas Bangsa](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAOXP67aYAAf1nW.webp)](https://dalam.web.id/opini-sosial/prioritas-pendidikan-vs-makan-gratis)
@@ -183,7 +219,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 21. [Tragedi 14 Menteri: Kisah Mundurnya Pion Ekonomi yang Meruntuhkan Orde Baru](https://dalam.web.id/opini-sosial/sejarah-14-menteri-mundur-1998)
+### 25. [Tragedi 14 Menteri: Kisah Mundurnya Pion Ekonomi yang Meruntuhkan Orde Baru](https://dalam.web.id/opini-sosial/sejarah-14-menteri-mundur-1998)
 📅 **Tanggal:** 30 Jan 2026
 
 [![Tragedi 14 Menteri: Kisah Mundurnya Pion Ekonomi yang Meruntuhkan Orde Baru](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/HAJSNm6aQAAMaTi.webp)](https://dalam.web.id/opini-sosial/sejarah-14-menteri-mundur-1998)
@@ -192,7 +228,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 22. [Puasa dan Lebaran Berbeda, Muhammadiyah Tidak Patuh Kepada Pemerintah. Bughot?!](https://dalam.web.id/opini-sosial/muhammadiyah-bughot-puasa-lebaran)
+### 26. [Puasa dan Lebaran Berbeda, Muhammadiyah Tidak Patuh Kepada Pemerintah. Bughot?!](https://dalam.web.id/opini-sosial/muhammadiyah-bughot-puasa-lebaran)
 📅 **Tanggal:** 28 Jan 2026
 
 [![Puasa dan Lebaran Berbeda, Muhammadiyah Tidak Patuh Kepada Pemerintah. Bughot?!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_6kiFjbcAAwG-l.webp)](https://dalam.web.id/opini-sosial/muhammadiyah-bughot-puasa-lebaran)
@@ -201,7 +237,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 23. [Mengapa Keterlibatan Indonesia dalam Board of Peace untuk Gaza Justru Mengkhianati Perjuangan Palestina?](https://dalam.web.id/opini-sosial/analisis-kritis-board-of-peace-gaza)
+### 27. [Mengapa Keterlibatan Indonesia dalam Board of Peace untuk Gaza Justru Mengkhianati Perjuangan Palestina?](https://dalam.web.id/opini-sosial/analisis-kritis-board-of-peace-gaza)
 📅 **Tanggal:** 28 Jan 2026
 
 [![Mengapa Keterlibatan Indonesia dalam Board of Peace untuk Gaza Justru Mengkhianati Perjuangan Palestina?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_5zgPNasAATNOi.webp)](https://dalam.web.id/opini-sosial/analisis-kritis-board-of-peace-gaza)
@@ -210,7 +246,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 24. [Paradox Negara Bonus Demografi tapi KUA Sepi, Dampak Makro Marry is Scary](https://dalam.web.id/opini-sosial/paradox-bonus-demografi-kua-sepi)
+### 28. [Paradox Negara Bonus Demografi tapi KUA Sepi, Dampak Makro Marry is Scary](https://dalam.web.id/opini-sosial/paradox-bonus-demografi-kua-sepi)
 📅 **Tanggal:** 22 Jan 2026
 
 [![Paradox Negara Bonus Demografi tapi KUA Sepi, Dampak Makro Marry is Scary](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_cU0dHaYAASLSt.webp)](https://dalam.web.id/opini-sosial/paradox-bonus-demografi-kua-sepi)
@@ -219,7 +255,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 25. [Zaman Ruwaibidhah: Ketika Si kurang tepat Ikut Mengatur Urusan Publik](https://dalam.web.id/opini-sosial/hilangnya-amanah-munculnya-ruwaibidha)
+### 29. [Zaman Ruwaibidhah: Ketika Si kurang tepat Ikut Mengatur Urusan Publik](https://dalam.web.id/opini-sosial/hilangnya-amanah-munculnya-ruwaibidha)
 📅 **Tanggal:** 22 Jan 2026
 
 [![Zaman Ruwaibidhah: Ketika Si kurang tepat Ikut Mengatur Urusan Publik](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_cgwiIb0AAQEwe.webp)](https://dalam.web.id/opini-sosial/hilangnya-amanah-munculnya-ruwaibidha)
@@ -228,7 +264,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 26. [MBG: Ketika Kemerdekaan Dirampas Atas Nama Gizi - Analisis Kritis Program Makanan Bergizi Gratis](https://dalam.web.id/opini-sosial/mbg-kemerdekaan-dirampas-atas-nama-gizi)
+### 30. [MBG: Ketika Kemerdekaan Dirampas Atas Nama Gizi - Analisis Kritis Program Makanan Bergizi Gratis](https://dalam.web.id/opini-sosial/mbg-kemerdekaan-dirampas-atas-nama-gizi)
 📅 **Tanggal:** 19 Jan 2026
 
 [![MBG: Ketika Kemerdekaan Dirampas Atas Nama Gizi - Analisis Kritis Program Makanan Bergizi Gratis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_QCSXUbsAEjUdH.webp)](https://dalam.web.id/opini-sosial/mbg-kemerdekaan-dirampas-atas-nama-gizi)
@@ -237,7 +273,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 27. [Evaluasi Kritis Program MBG: Antara Niat Mulia dan Pentingnya Peran Puskesmas](https://dalam.web.id/opini-sosial/evaluasi-mbg-puskesmas-solusi)
+### 31. [Evaluasi Kritis Program MBG: Antara Niat Mulia dan Pentingnya Peran Puskesmas](https://dalam.web.id/opini-sosial/evaluasi-mbg-puskesmas-solusi)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Evaluasi Kritis Program MBG: Antara Niat Mulia dan Pentingnya Peran Puskesmas](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_QHKOGakAAkDiV.webp)](https://dalam.web.id/opini-sosial/evaluasi-mbg-puskesmas-solusi)
@@ -246,7 +282,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 28. [Manuver di Ruang Mikro: Saat Kebijakan Makro Pendidikan Terasa Buntu](https://dalam.web.id/opini-sosial/manuver-mikro-pendidikan-indonesia)
+### 32. [Manuver di Ruang Mikro: Saat Kebijakan Makro Pendidikan Terasa Buntu](https://dalam.web.id/opini-sosial/manuver-mikro-pendidikan-indonesia)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Manuver di Ruang Mikro: Saat Kebijakan Makro Pendidikan Terasa Buntu](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_PjNVZWsAAgrh3.webp)](https://dalam.web.id/opini-sosial/manuver-mikro-pendidikan-indonesia)
@@ -255,7 +291,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 29. [Polemik Pengangkatan Pegawai SPPG Jadi ASN PPPK: Di Mana Keadilan Buat Guru Honorer?](https://dalam.web.id/opini-sosial/polemik-sppg-asn-pppk-keadilan-honorer)
+### 33. [Polemik Pengangkatan Pegawai SPPG Jadi ASN PPPK: Di Mana Keadilan Buat Guru Honorer?](https://dalam.web.id/opini-sosial/polemik-sppg-asn-pppk-keadilan-honorer)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Polemik Pengangkatan Pegawai SPPG Jadi ASN PPPK: Di Mana Keadilan Buat Guru Honorer?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_PE7rtaAAIOB3u.webp)](https://dalam.web.id/opini-sosial/polemik-sppg-asn-pppk-keadilan-honorer)
@@ -264,7 +300,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 30. [Anggaran 2026: Antara Perut Kenyang dan Otak Pintar](https://dalam.web.id/opini-sosial/analisis-anggaran-pendidikan-vs-gizi-2026)
+### 34. [Anggaran 2026: Antara Perut Kenyang dan Otak Pintar](https://dalam.web.id/opini-sosial/analisis-anggaran-pendidikan-vs-gizi-2026)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Anggaran 2026: Antara Perut Kenyang dan Otak Pintar](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_PZVitbUAAGL00.webp)](https://dalam.web.id/opini-sosial/analisis-anggaran-pendidikan-vs-gizi-2026)
@@ -273,7 +309,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 31. [Makan Siang ini, Dibayar oleh Masa Depan: Analisis Tajam Kebijakan MBG](https://dalam.web.id/opini-sosial/makan-siang-masa-depan)
+### 35. [Makan Siang ini, Dibayar oleh Masa Depan: Analisis Tajam Kebijakan MBG](https://dalam.web.id/opini-sosial/makan-siang-masa-depan)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Makan Siang ini, Dibayar oleh Masa Depan: Analisis Tajam Kebijakan MBG](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_P4p_MaYAAbhQt.webp)](https://dalam.web.id/opini-sosial/makan-siang-masa-depan)
@@ -282,7 +318,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 32. [Perut Kenyang namun Otak Kosong: Analisis Kritis Program Makan Gratis vs Pendidikan Indonesia](https://dalam.web.id/opini-sosial/perut-kenyang-namun-otak-kosong)
+### 36. [Perut Kenyang namun Otak Kosong: Analisis Kritis Program Makan Gratis vs Pendidikan Indonesia](https://dalam.web.id/opini-sosial/perut-kenyang-namun-otak-kosong)
 📅 **Tanggal:** 19 Jan 2026
 
 [![Perut Kenyang namun Otak Kosong: Analisis Kritis Program Makan Gratis vs Pendidikan Indonesia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_QLAJKbQAA3HAx.webp)](https://dalam.web.id/opini-sosial/perut-kenyang-namun-otak-kosong)
@@ -291,7 +327,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 33. [AGENDA 2030: The Grand Convergence - Bagaimana Sepiring Nasi Gratis Menjadi Kunci proses hukum Digital Anda](https://dalam.web.id/opini-sosial/agenda-2030-the-grand-convergence)
+### 37. [AGENDA 2030: The Grand Convergence - Bagaimana Sepiring Nasi Gratis Menjadi Kunci proses hukum Digital Anda](https://dalam.web.id/opini-sosial/agenda-2030-the-grand-convergence)
 📅 **Tanggal:** 18 Jan 2026
 
 [![AGENDA 2030: The Grand Convergence - Bagaimana Sepiring Nasi Gratis Menjadi Kunci proses hukum Digital Anda](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_Mb89oaYAA62E4.webp)](https://dalam.web.id/opini-sosial/agenda-2030-the-grand-convergence)
@@ -300,7 +336,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 34. [Ironi MBG dan Nasib Guru Honorer: Di Balik Megahnya Angka, Ada Tangisan yang Tak Terdengar](https://dalam.web.id/opini-sosial/ironi-mbg-dan-nasib-guru-honorer)
+### 38. [Ironi MBG dan Nasib Guru Honorer: Di Balik Megahnya Angka, Ada Tangisan yang Tak Terdengar](https://dalam.web.id/opini-sosial/ironi-mbg-dan-nasib-guru-honorer)
 📅 **Tanggal:** 18 Jan 2026
 
 [![Ironi MBG dan Nasib Guru Honorer: Di Balik Megahnya Angka, Ada Tangisan yang Tak Terdengar](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_MmJ6naAAAalFA.webp)](https://dalam.web.id/opini-sosial/ironi-mbg-dan-nasib-guru-honorer)
@@ -309,7 +345,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 35. [4 Jebakan Struktural Pendidikan Tinggi Indonesia: Analisis Rahmat Mulyana](https://dalam.web.id/opini-sosial/jebakan-struktural-pendidikan-tinggi)
+### 39. [4 Jebakan Struktural Pendidikan Tinggi Indonesia: Analisis Rahmat Mulyana](https://dalam.web.id/opini-sosial/jebakan-struktural-pendidikan-tinggi)
 📅 **Tanggal:** 18 Jan 2026
 
 [![4 Jebakan Struktural Pendidikan Tinggi Indonesia: Analisis Rahmat Mulyana](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G_G03OzXIAADXpy.webp)](https://dalam.web.id/opini-sosial/jebakan-struktural-pendidikan-tinggi)
@@ -318,7 +354,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 36. [Video Durasi Singkat: Benarkah Membunuh Fokus Kita?](https://dalam.web.id/opini-sosial/video-singkat-menyusutkan-otak)
+### 40. [Video Durasi Singkat: Benarkah Membunuh Fokus Kita?](https://dalam.web.id/opini-sosial/video-singkat-menyusutkan-otak)
 📅 **Tanggal:** 11 Jan 2026
 
 [![Video Durasi Singkat: Benarkah Membunuh Fokus Kita?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-l2oV5awAEl7J5.webp)](https://dalam.web.id/opini-sosial/video-singkat-menyusutkan-otak)
@@ -327,7 +363,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 37. [Aturan Baru Jawa Tengah: Sekolah Tak Wajib Libur Minggu!](https://dalam.web.id/opini-sosial/sekolah-jateng-tak-wajib-libur-minggu)
+### 41. [Aturan Baru Jawa Tengah: Sekolah Tak Wajib Libur Minggu!](https://dalam.web.id/opini-sosial/sekolah-jateng-tak-wajib-libur-minggu)
 📅 **Tanggal:** 5 Jan 2026
 
 [![Aturan Baru Jawa Tengah: Sekolah Tak Wajib Libur Minggu!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-IveNhbEAAW9gM.webp)](https://dalam.web.id/opini-sosial/sekolah-jateng-tak-wajib-libur-minggu)
@@ -336,7 +372,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 38. [Wajib Tahu! UU KUHP 2026 & Dampaknya bagi Netizen](https://dalam.web.id/opini-sosial/uu-kuhp-2026-netizen-indonesia)
+### 42. [Wajib Tahu! UU KUHP 2026 & Dampaknya bagi Netizen](https://dalam.web.id/opini-sosial/uu-kuhp-2026-netizen-indonesia)
 📅 **Tanggal:** 5 Jan 2026
 
 [![Wajib Tahu! UU KUHP 2026 & Dampaknya bagi Netizen](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-EUsKXbgAErESV.webp)](https://dalam.web.id/opini-sosial/uu-kuhp-2026-netizen-indonesia)
@@ -345,7 +381,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 39. [Perjalanan 35 Tahun Doraemon di TV Nasional Resmi Berakhir](https://dalam.web.id/opini-sosial/perpisahan-doraemon-tv-nasional)
+### 43. [Perjalanan 35 Tahun Doraemon di TV Nasional Resmi Berakhir](https://dalam.web.id/opini-sosial/perpisahan-doraemon-tv-nasional)
 📅 **Tanggal:** 5 Jan 2026
 
 [![Perjalanan 35 Tahun Doraemon di TV Nasional Resmi Berakhir](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G-D2vCYbgAA9F4f.webp)](https://dalam.web.id/opini-sosial/perpisahan-doraemon-tv-nasional)
@@ -354,7 +390,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 40. [KUHP Baru Resmi Berlaku, Pasal Penghinaan dan Demo Picu Kekhawatiran Kebebasan Sipil](https://dalam.web.id/opini-sosial/kuhp-baru-kebebasan-sipil)
+### 44. [KUHP Baru Resmi Berlaku, Pasal Penghinaan dan Demo Picu Kekhawatiran Kebebasan Sipil](https://dalam.web.id/opini-sosial/kuhp-baru-kebebasan-sipil)
 📅 **Tanggal:** 3 Jan 2026
 
 [![KUHP Baru Resmi Berlaku, Pasal Penghinaan dan Demo Picu Kekhawatiran Kebebasan Sipil](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G9p-6VtbwAA1Vu0.webp)](https://dalam.web.id/opini-sosial/kuhp-baru-kebebasan-sipil)
@@ -363,7 +399,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 41. [1 Januari 2026: Hari Ketika Televisi Benar-Benar Ditinggalkan Zaman](https://dalam.web.id/opini-sosial/televisi-ditinggalkan-zaman)
+### 45. [1 Januari 2026: Hari Ketika Televisi Benar-Benar Ditinggalkan Zaman](https://dalam.web.id/opini-sosial/televisi-ditinggalkan-zaman)
 📅 **Tanggal:** 3 Jan 2026
 
 [![1 Januari 2026: Hari Ketika Televisi Benar-Benar Ditinggalkan Zaman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G9qLe8MboAAxWo7.webp)](https://dalam.web.id/opini-sosial/televisi-ditinggalkan-zaman)
@@ -372,7 +408,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 42. [Panduan Lengkap Libur dan Cuti Bersama 2026: Siap-Siap Long Weekend!](https://dalam.web.id/opini-sosial/panduan-libur-cuti-bersama-2026)
+### 46. [Panduan Lengkap Libur dan Cuti Bersama 2026: Siap-Siap Long Weekend!](https://dalam.web.id/opini-sosial/panduan-libur-cuti-bersama-2026)
 📅 **Tanggal:** 31 Des 2025
 
 [![Panduan Lengkap Libur dan Cuti Bersama 2026: Siap-Siap Long Weekend!](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G9tcKkBasAIeiFC.webp)](https://dalam.web.id/opini-sosial/panduan-libur-cuti-bersama-2026)
@@ -381,7 +417,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 43. [Apakah BSU 2026 Akan Cair? Cek Fakta Terbaru dan Cara Mengeceknya](https://dalam.web.id/opini-sosial/apakah-bsu-2026-akan-cair)
+### 47. [Apakah BSU 2026 Akan Cair? Cek Fakta Terbaru dan Cara Mengeceknya](https://dalam.web.id/opini-sosial/apakah-bsu-2026-akan-cair)
 📅 **Tanggal:** 31 Des 2025
 
 [![Apakah BSU 2026 Akan Cair? Cek Fakta Terbaru dan Cara Mengeceknya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/media/G9q9djBbsAEjGwp.webp)](https://dalam.web.id/opini-sosial/apakah-bsu-2026-akan-cair)
@@ -390,7 +426,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 44. [Bilqis Humaira: Tameng AI di Balik Tajamnya Kritik Digital](https://dalam.web.id/opini-sosial/bilqis-humaira-ai-kritik-indonesia)
+### 48. [Bilqis Humaira: Tameng AI di Balik Tajamnya Kritik Digital](https://dalam.web.id/opini-sosial/bilqis-humaira-ai-kritik-indonesia)
 📅 **Tanggal:** 29 Des 2025
 
 [![Bilqis Humaira: Tameng AI di Balik Tajamnya Kritik Digital](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibSshPXHe1YNAV5oqlFvo52QGhpmtKLyoO9eiTmxt6UITP7NYfi6IGGvB_FXlHRoHURLq61ilo2KqSe7GG6J9PO5PTvtETVWjym36UyVgzTlobYV3QPhC3mN7BB6eqGD7c-RdSUC3SYRK7NstmOJbCShgW3QQIIs4CUnMgFsMimz9rTjQ09U44xkpuVws/s1600/1.webp)](https://dalam.web.id/opini-sosial/bilqis-humaira-ai-kritik-indonesia)
@@ -399,7 +435,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 45. [Renungan Niat: Menjadi Pegawai Negeri atau Pengusaha?](https://dalam.web.id/opini-sosial/niat-cpns)
+### 49. [Renungan Niat: Menjadi Pegawai Negeri atau Pengusaha?](https://dalam.web.id/opini-sosial/niat-cpns)
 📅 **Tanggal:** 27 Des 2025
 
 [![Renungan Niat: Menjadi Pegawai Negeri atau Pengusaha?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmTF0M6TQTCadeEeVq8CqaSE_AoZ4Vo3NJdpmhSfKjeVTQeMTZmlUMp4WCk2D2AlvbZuS0ysHaL2FKgOaVaejGnGUPGVp_B2veq14dffr9BH3gIKOERkinXGoqnBY3f3HhkQLyMO5_qIke/s1600/Info+Penerima+CPNS+Terbaru+2013.webp)](https://dalam.web.id/opini-sosial/niat-cpns)
@@ -408,7 +444,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 46. [Bahaya Ghibah dan Fitnah: Menjaga Lisan dari Dosa Tak Terasa](https://dalam.web.id/opini-sosial/mengelola-lisan)
+### 50. [Bahaya Ghibah dan Fitnah: Menjaga Lisan dari Dosa Tak Terasa](https://dalam.web.id/opini-sosial/mengelola-lisan)
 📅 **Tanggal:** 27 Des 2025
 
 [![Bahaya Ghibah dan Fitnah: Menjaga Lisan dari Dosa Tak Terasa](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfR0plTstURbqolhU3UpYwz5hF39_cdxDJK43VluTCwd56IcSIE5SC7jBQ_h5WsYjYIERe16lXzlenzTpSuWs0CbBKwW1N2dCoqv-u5HrnuR5IPgWCqSu0DVrHt20POAu9yhkZO0j5qMfd/s1600/negative_thinking.webp)](https://dalam.web.id/opini-sosial/mengelola-lisan)
@@ -417,7 +453,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 47. [Sisi Gelap 5 Raksasa Aplikator: Persaingan Tarif dan Nasib Mereka](https://dalam.web.id/opini-sosial/sisi-gelap-aplikator)
+### 51. [Sisi Gelap 5 Raksasa Aplikator: Persaingan Tarif dan Nasib Mereka](https://dalam.web.id/opini-sosial/sisi-gelap-aplikator)
 📅 **Tanggal:** 24 Des 2025
 
 [![Sisi Gelap 5 Raksasa Aplikator: Persaingan Tarif dan Nasib Mereka](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQWY9hSf8_jZGGVRZs6d9Me-kOw0MQBjUvtugCN9nOs2IVMVFOJQEO3BQcG8ULqE0246OiQDlR1MMYGp3w6voeQIsiZcAz40-ulyMGLsGmh2QJSt4C1_epdZIyCOUFf_9BOZanUjDt_cgoiBDLJFJPqBvA8ON2RxYsZVnJ_H5zcew64c-ZtUMaATr5dk8/s1600/1.webp)](https://dalam.web.id/opini-sosial/sisi-gelap-aplikator)
@@ -426,7 +462,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 48. [Muhammadiyah & Manhaj Salaf: Antara Organisasi dan Metodologi Beragama](https://dalam.web.id/opini-sosial/muhammadiyah-dan-manhaj-salaf)
+### 52. [Muhammadiyah & Manhaj Salaf: Antara Organisasi dan Metodologi Beragama](https://dalam.web.id/opini-sosial/muhammadiyah-dan-manhaj-salaf)
 📅 **Tanggal:** 22 Des 2025
 
 [![Muhammadiyah & Manhaj Salaf: Antara Organisasi dan Metodologi Beragama](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSewNxkWYUBpsobO-fQE5joc7mqmW0kvRxNfW33C7fKcmofRxNrMAKli_TsTb9Qu1ekGHWxnJNsRshe0C-SEvGBQqOnTu7yhmQX3A-Ys61s1cLVo9qOnBrnTKKJe4tnmcEkQtn2Am8KE-giixoVCyy7DyCzKx53siE96LjseUf7gRZ5NgTLrMN7Frvwe4/s1600/112-Tahun-Mengabdi-Ranting-dan-Cabang-Muhammadiyah-Harus-Makin-Berdaya.webp)](https://dalam.web.id/opini-sosial/muhammadiyah-dan-manhaj-salaf)
@@ -435,7 +471,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 49. [APBN 2025: Uang Kita untuk Masa Depan yang Lebih Sejahtera](https://dalam.web.id/opini-sosial/apbn-2025)
+### 53. [APBN 2025: Uang Kita untuk Masa Depan yang Lebih Sejahtera](https://dalam.web.id/opini-sosial/apbn-2025)
 📅 **Tanggal:** 22 Des 2025
 
 [![APBN 2025: Uang Kita untuk Masa Depan yang Lebih Sejahtera](https://raw.githubusercontent.com/frijal/layarkosong/main/img/img.youtube.com/6138c28d8f531ae0.webp)](https://dalam.web.id/opini-sosial/apbn-2025)
@@ -444,7 +480,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 50. [Membangun Komunikasi Inti Keluarga: Solusi dari Keterasingan Digital 🗣️](https://dalam.web.id/opini-sosial/komunikasi-keluarga-digital)
+### 54. [Membangun Komunikasi Inti Keluarga: Solusi dari Keterasingan Digital 🗣️](https://dalam.web.id/opini-sosial/komunikasi-keluarga-digital)
 📅 **Tanggal:** 20 Des 2025
 
 [![Membangun Komunikasi Inti Keluarga: Solusi dari Keterasingan Digital 🗣️](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtd95CQFpHOL0811ly9f1AzoPJuKDsNGsKLW2Zmtcw11Um9WbDu2iyab822JhF_JQhtMI3B7TpqPcma5qYn-dXGKFHycYJTPspkQH-AjWx6nLFujwPQavGrPkstpjdUhnOdg-BwHidOYTqL7088x-x-U4awJAd-tCbZPLquE660r3oFQE9V-TX1LRM6yY/s1600/hasil_horizontal_0.webp)](https://dalam.web.id/opini-sosial/komunikasi-keluarga-digital)
@@ -453,7 +489,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 51. [Jusuf Kalla: Sang Negosiator Senyap yang Layak Nobel Perdamaian](https://dalam.web.id/opini-sosial/jusuf-kalla-nobel-perdamaian)
+### 55. [Jusuf Kalla: Sang Negosiator Senyap yang Layak Nobel Perdamaian](https://dalam.web.id/opini-sosial/jusuf-kalla-nobel-perdamaian)
 📅 **Tanggal:** 20 Des 2025
 
 [![Jusuf Kalla: Sang Negosiator Senyap yang Layak Nobel Perdamaian](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfAwtxvCkZ0fZfZMyjY9VmmgN1KXWY2qmDU3Yn8qpoDttF976_XUAh-z4fBFIrjIcl8MEeEvsDUNgKC6krQbaQkWUKyyLh_gTxe2EP__3r4xsSrvqU_QfWNpzH1P3sS_K_yx5LfY5X7IVJH25gYzBtxDx_300abqwxWbKNa2XH0kPj294ba3_oxX0Z83k/s1600/JUSUF-KALLA.webp)](https://dalam.web.id/opini-sosial/jusuf-kalla-nobel-perdamaian)
@@ -462,7 +498,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 52. [DEWAN NASIONAL YVC INDONESIA MASA BAKTI 2025 - 2027](https://dalam.web.id/opini-sosial/dewan-nasional-yvc-indonesia-2025-2027)
+### 56. [DEWAN NASIONAL YVC INDONESIA MASA BAKTI 2025 - 2027](https://dalam.web.id/opini-sosial/dewan-nasional-yvc-indonesia-2025-2027)
 📅 **Tanggal:** 20 Des 2025
 
 [![DEWAN NASIONAL YVC INDONESIA MASA BAKTI 2025 - 2027](https://raw.githubusercontent.com/frijal/layarkosong/main/img/dewan-nasional-yvc-indonesia-2025-2027.webp)](https://dalam.web.id/opini-sosial/dewan-nasional-yvc-indonesia-2025-2027)
@@ -471,7 +507,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 53. [Drama Beras UEA di Medan: Dari Rencana Retur Hingga di Eksekusi Muhammadiyah](https://dalam.web.id/opini-sosial/drama-beras-uea-medan)
+### 57. [Drama Beras UEA di Medan: Dari Rencana Retur Hingga di Eksekusi Muhammadiyah](https://dalam.web.id/opini-sosial/drama-beras-uea-medan)
 📅 **Tanggal:** 17 Des 2025
 
 [![Drama Beras UEA di Medan: Dari Rencana Retur Hingga di Eksekusi Muhammadiyah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/drama-beras-uea-medan.webp)](https://dalam.web.id/opini-sosial/drama-beras-uea-medan)
@@ -480,7 +516,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 54. [Panduan PPh Pasal 23 Bunga Pinjaman: Aturan & Tarif](https://dalam.web.id/opini-sosial/pph-pasal-23-atas-bunga-pinjaman)
+### 58. [Panduan PPh Pasal 23 Bunga Pinjaman: Aturan & Tarif](https://dalam.web.id/opini-sosial/pph-pasal-23-atas-bunga-pinjaman)
 📅 **Tanggal:** 1 Des 2025
 
 [![Panduan PPh Pasal 23 Bunga Pinjaman: Aturan & Tarif](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvbWjwygbjL3lMrUDfB-FGEKJ0ql8TYgYf70Yr9Isrg7NBc4eoL10OreRR4MymHM8S3dTKWcyeuJeR0AxenRyK8xbtaF4fVD0F7EGj-WX8hvTPkyPvuGf9xhJJXEmwMkHIVoZj7ihZyTSXwNXaE-4rV7rz7GsYlceGCkA5w7H_rzitRyKBvyb-Tgyie_A/s1600/1001014873.webp)](https://dalam.web.id/opini-sosial/pph-pasal-23-atas-bunga-pinjaman)
@@ -489,7 +525,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 55. [Analisis Mendalam Kasus Ira Puspadewi: Integritas BUMN vs. Kriminalisasi Keputusan Bisnis](https://dalam.web.id/opini-sosial/analisis-kasus-ira-puspadewi)
+### 59. [Analisis Mendalam Kasus Ira Puspadewi: Integritas BUMN vs. Kriminalisasi Keputusan Bisnis](https://dalam.web.id/opini-sosial/analisis-kasus-ira-puspadewi)
 📅 **Tanggal:** 20 Nov 2025
 
 [![Analisis Mendalam Kasus Ira Puspadewi: Integritas BUMN vs. Kriminalisasi Keputusan Bisnis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiToelsWzZWzzkFrkfOdkZPESPByx3LDTiM67TyZYGiULCXs7_JrY4ibU9HzBbRALcUIm1n9Pjr0fQ0RoMVGnFLAYCHAhyphenhyphencYuxjWP42xEKDLrFY441tst62GZCZYsCvwMqhRHefmL3IHpcRSyGvaM0R0fq8dGoFbEN_U7pCC7EQVjUcCA246MhrSjOkp7E/s1600/MajelisEkonomiBisnisdanPariwisata.webp)](https://dalam.web.id/opini-sosial/analisis-kasus-ira-puspadewi)
@@ -498,7 +534,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 56. [Kasus Ira Puspadewi: Di Mana Batas dugaan penyalahgunaan kewenangan dan Kelalaian Bisnis BUMN?](https://dalam.web.id/opini-sosial/kasus-ira-puspadewi-bumn)
+### 60. [Kasus Ira Puspadewi: Di Mana Batas dugaan penyalahgunaan kewenangan dan Kelalaian Bisnis BUMN?](https://dalam.web.id/opini-sosial/kasus-ira-puspadewi-bumn)
 📅 **Tanggal:** 20 Nov 2025
 
 [![Kasus Ira Puspadewi: Di Mana Batas dugaan penyalahgunaan kewenangan dan Kelalaian Bisnis BUMN?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEho_DdKn7p30rbLP7YcuXUrpwnHZDt0jmvkGCsIqq7W3mYyK4I7NjRostgC1LQmLXgHqFW2P2a-s-Qcj42dgCsNhEv0z_wi_tqruIxbGDQfPedFxx48PcGNH_U8MrmE9GyJjazFVsudAaKcFKlsoxCkVex0dJEPXkyRzl2fqa_kr1n8NC0NKtX93LrlVLk/s1600/irapuspadewi.webp)](https://dalam.web.id/opini-sosial/kasus-ira-puspadewi-bumn)
@@ -507,7 +543,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 57. [Bukan Cari Salah! Ini Rahasia Audit Kinerja Bikin Layanan Makin Oke](https://dalam.web.id/opini-sosial/audit-kinerja-bukan-cari-salah)
+### 61. [Bukan Cari Salah! Ini Rahasia Audit Kinerja Bikin Layanan Makin Oke](https://dalam.web.id/opini-sosial/audit-kinerja-bukan-cari-salah)
 📅 **Tanggal:** 7 Nov 2025
 
 [![Bukan Cari Salah! Ini Rahasia Audit Kinerja Bikin Layanan Makin Oke](https://raw.githubusercontent.com/frijal/layarkosong/main/img/audit-kinerja-bukan-cari-salah.webp)](https://dalam.web.id/opini-sosial/audit-kinerja-bukan-cari-salah)
@@ -516,7 +552,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 58. [Menurunnya Kemampuan Kognitif di Era Media Sosial: Fenomena, Penyebab, dan Solusi](https://dalam.web.id/opini-sosial/penurunan-kognitif-di-era-medsos)
+### 62. [Menurunnya Kemampuan Kognitif di Era Media Sosial: Fenomena, Penyebab, dan Solusi](https://dalam.web.id/opini-sosial/penurunan-kognitif-di-era-medsos)
 📅 **Tanggal:** 6 Nov 2025
 
 [![Menurunnya Kemampuan Kognitif di Era Media Sosial: Fenomena, Penyebab, dan Solusi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/21b94fb0f0f68c1e.webp)](https://dalam.web.id/opini-sosial/penurunan-kognitif-di-era-medsos)
@@ -525,7 +561,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 59. [e-KTAM Hadir di MASA: Panduan Lengkap Kartu Anggota Digital Muhammadiyah](https://dalam.web.id/opini-sosial/e-ktam-masa)
+### 63. [e-KTAM Hadir di MASA: Panduan Lengkap Kartu Anggota Digital Muhammadiyah](https://dalam.web.id/opini-sosial/e-ktam-masa)
 📅 **Tanggal:** 3 Nov 2025
 
 [![e-KTAM Hadir di MASA: Panduan Lengkap Kartu Anggota Digital Muhammadiyah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/e-ktam-masa.webp)](https://dalam.web.id/opini-sosial/e-ktam-masa)
@@ -534,7 +570,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 60. [Menjawab Hukum Membayar Pajak: Perspektif Fikih Kontemporer](https://dalam.web.id/opini-sosial/hukum-pajak-dalam-islam)
+### 64. [Menjawab Hukum Membayar Pajak: Perspektif Fikih Kontemporer](https://dalam.web.id/opini-sosial/hukum-pajak-dalam-islam)
 📅 **Tanggal:** 3 Nov 2025
 
 [![Menjawab Hukum Membayar Pajak: Perspektif Fikih Kontemporer](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiX1bBzTjW9ksBqloU_xRTmCZp6APf4meIjJABPrqC6-YHsCcZUNRDL852Pkv9QKHogjTbCsA4QNh49u6NhVXgzuPYhJIR5PItPDWRVRabs-NuRL0QPRzvQjPbADC_Na9TUyRT_OVLYHE7-MLffBPMWhuMK5ogheSVPx94mOcEFoKe_sqdKFwsG5a-ens/s1600/x1576881242_1149101534051728_8672865605651627572_n.jpg.webp)](https://dalam.web.id/opini-sosial/hukum-pajak-dalam-islam)
@@ -543,7 +579,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 61. [Sejarah Respon Dunia Saat Bahasa Indonesia Resmi Menggema di Sidang UNESCO](https://dalam.web.id/opini-sosial/bahasa-indonesia-unesco-samarkand)
+### 65. [Sejarah Respon Dunia Saat Bahasa Indonesia Resmi Menggema di Sidang UNESCO](https://dalam.web.id/opini-sosial/bahasa-indonesia-unesco-samarkand)
 📅 **Tanggal:** 2 Nov 2025
 
 [![Sejarah Respon Dunia Saat Bahasa Indonesia Resmi Menggema di Sidang UNESCO](https://raw.githubusercontent.com/frijal/layarkosong/main/img/AAAAAA/bahasa-indonesia-unesco-samarkand.webp)](https://dalam.web.id/opini-sosial/bahasa-indonesia-unesco-samarkand)
@@ -552,7 +588,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 62. [Refleksi Kepemimpinan: Mengemban Amanah Umat di Tengah Sanjungan Publik ✨](https://dalam.web.id/opini-sosial/refleksi-kepemimpinan-amanah-umat)
+### 66. [Refleksi Kepemimpinan: Mengemban Amanah Umat di Tengah Sanjungan Publik ✨](https://dalam.web.id/opini-sosial/refleksi-kepemimpinan-amanah-umat)
 📅 **Tanggal:** 29 Okt 2025
 
 [![Refleksi Kepemimpinan: Mengemban Amanah Umat di Tengah Sanjungan Publik ✨](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4cN7SDL9H7sAheMOEko0-q6TTqqtDZZV3Z5S7hT_rjgJ3tHCmq46gHsbHZedGMg-Kop56ERnXZYMbN-nJNuqnmH6xK0D9Ud9nQJdgkKw_xum8D0PU2j5RVSGIk1jFjrW2s0MdiCxt0xGa8Dg4zSdq_uiafQCCK9dmWJtfrTJGsOZjzF8dwOrHXEFqwaY/s1600/1.webp)](https://dalam.web.id/opini-sosial/refleksi-kepemimpinan-amanah-umat)
@@ -561,7 +597,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 63. [Motret Candid di Ruang Publik: Privasi, Hak Potret, dan UU PDP](https://dalam.web.id/opini-sosial/fotografi-privasi-hak-potret)
+### 67. [Motret Candid di Ruang Publik: Privasi, Hak Potret, dan UU PDP](https://dalam.web.id/opini-sosial/fotografi-privasi-hak-potret)
 📅 **Tanggal:** 27 Okt 2025
 
 [![Motret Candid di Ruang Publik: Privasi, Hak Potret, dan UU PDP](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCxM4UWD5cROd0QzrP1j96bWGL9xhUHbrmGuz574TWA0bdGTqq-P5rJGtXLRN3YA8oY_aSHIKbQDxiG5n9oF2VMAXEArEAukSmNfCEBkIYH7jgQef3zuDM6CGlmdzn6x8_Ktd6unFNsVwzNnSHl6ztBr4-7aiEK9BObQ-ptQ-Tf9cmDAbrcZE0zxF0fXY/s1600/potretcandid.webp)](https://dalam.web.id/opini-sosial/fotografi-privasi-hak-potret)
@@ -570,7 +606,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 64. [Saudi vs Whoosh: Proyek Kereta, Biaya Mirip Jarak Beda](https://dalam.web.id/opini-sosial/saudi-whoosh-kereta-cepat)
+### 68. [Saudi vs Whoosh: Proyek Kereta, Biaya Mirip Jarak Beda](https://dalam.web.id/opini-sosial/saudi-whoosh-kereta-cepat)
 📅 **Tanggal:** 22 Okt 2025
 
 [![Saudi vs Whoosh: Proyek Kereta, Biaya Mirip Jarak Beda](https://raw.githubusercontent.com/frijal/layarkosong/main/img/saudi-whoosh-kereta-cepat.webp)](https://dalam.web.id/opini-sosial/saudi-whoosh-kereta-cepat)
@@ -579,7 +615,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 65. [Perbandingan Whoosh vs Saudi Rail: Bedah Biaya Proyek](https://dalam.web.id/opini-sosial/whoosh-vs-saudi-land-bridge)
+### 69. [Perbandingan Whoosh vs Saudi Rail: Bedah Biaya Proyek](https://dalam.web.id/opini-sosial/whoosh-vs-saudi-land-bridge)
 📅 **Tanggal:** 22 Okt 2025
 
 [![Perbandingan Whoosh vs Saudi Rail: Bedah Biaya Proyek](https://raw.githubusercontent.com/frijal/layarkosong/main/img/whoosh-vs-saudi-land-bridge.webp)](https://dalam.web.id/opini-sosial/whoosh-vs-saudi-land-bridge)
@@ -588,7 +624,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 66. [Teladan Mar'ie Muhammad: Kisah Kesederhanaan Mr. Clean dari Indonesia](https://dalam.web.id/opini-sosial/marie-muhammad-mr-clean)
+### 70. [Teladan Mar'ie Muhammad: Kisah Kesederhanaan Mr. Clean dari Indonesia](https://dalam.web.id/opini-sosial/marie-muhammad-mr-clean)
 📅 **Tanggal:** 22 Okt 2025
 
 [![Teladan Mar'ie Muhammad: Kisah Kesederhanaan Mr. Clean dari Indonesia](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlAyR__FSNx0lWVhuJAroI-UfmbirLvpXsEfhOu-bMVlbpawaCK5QIm6hO-Vui4Y3z5osfvSsig42pgOiQJNcHVCfn5yovzjSoPOBR_m_XXOlrpV98HvPWqnOavx0CouzxDO7vZ75gNSZXKhseJtzKOuFW1rcSE4E2heugzJdgKS4Ns0NIsEoByTT2sRg/s1600/hasil_horizontal_1.webp)](https://dalam.web.id/opini-sosial/marie-muhammad-mr-clean)
@@ -597,7 +633,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 67. [Ketika Ekonomi Cuma Pemicu - Rahmah, Adab, Dan Rasa](https://dalam.web.id/opini-sosial/rahmah-adab-dan-rasa)
+### 71. [Ketika Ekonomi Cuma Pemicu - Rahmah, Adab, Dan Rasa](https://dalam.web.id/opini-sosial/rahmah-adab-dan-rasa)
 📅 **Tanggal:** 19 Okt 2025
 
 [![Ketika Ekonomi Cuma Pemicu - Rahmah, Adab, Dan Rasa](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yjmdxT5W_ra88nxMvA51yzbONIUGarPUax6CEbYEpd6NF64qkOICmmyZp2-Heiv_34oXMP3ho8DLBl-5jMwFEruWXOy6A6m1Ik7Z2lerBjz19LLiwz1elF49pclkSm5EXecO1XGKdXVLYW86qBk79-d0DGLSYsHawkOtgGcw0Eee6LUiF23OoXlD97I/s1600/kitabelilagi.webp)](https://dalam.web.id/opini-sosial/rahmah-adab-dan-rasa)
@@ -606,7 +642,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 68. [Hukum Pinjaman Online (PINJOL) dalam Islam: Haram dan Bahaya](https://dalam.web.id/opini-sosial/hukum-pinjaman-online)
+### 72. [Hukum Pinjaman Online (PINJOL) dalam Islam: Haram dan Bahaya](https://dalam.web.id/opini-sosial/hukum-pinjaman-online)
 📅 **Tanggal:** 11 Okt 2025
 
 [![Hukum Pinjaman Online (PINJOL) dalam Islam: Haram dan Bahaya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/1e986de34d6b03a7.webp)](https://dalam.web.id/opini-sosial/hukum-pinjaman-online)
@@ -615,7 +651,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 69. [SKTM Palsu di PPDB: Kemiskinan Mendadak dan Solusi Adil](https://dalam.web.id/opini-sosial/ppdb-sktm-palsu)
+### 73. [SKTM Palsu di PPDB: Kemiskinan Mendadak dan Solusi Adil](https://dalam.web.id/opini-sosial/ppdb-sktm-palsu)
 📅 **Tanggal:** 15 Sep 2017
 
 [![SKTM Palsu di PPDB: Kemiskinan Mendadak dan Solusi Adil](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/72e9e20d7cd39c30.webp)](https://dalam.web.id/opini-sosial/ppdb-sktm-palsu)
@@ -624,7 +660,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 70. [Inti Sari KDRT: Dari Definisi Hingga Dampak Antargenerasi](https://dalam.web.id/opini-sosial/inti-sari-kdrt)
+### 74. [Inti Sari KDRT: Dari Definisi Hingga Dampak Antargenerasi](https://dalam.web.id/opini-sosial/inti-sari-kdrt)
 📅 **Tanggal:** 23 Jun 2014
 
 [![Inti Sari KDRT: Dari Definisi Hingga Dampak Antargenerasi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgX2fRi8v0fLfVvrDhfGzF0Bdr9Tu5K0Aq_rt5LYf4iiWt4Aa0GwOd0-RI8MyKHfi5k9KEneN4jT0LID2ZpmAXze1wLTWTju6FKTMZEokIbwGbyJ2IWzxEyjPQyxeJBMEoV4_bG4tj1QswSXYzKwJZlDPAtqDW2c6JivEMwyaM-P7Z7Mnk7G_gWIXhqyA0/s1600/18136944799511350148.webp)](https://dalam.web.id/opini-sosial/inti-sari-kdrt)
@@ -633,7 +669,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 71. [Sudah "Jauh" sangat Apa Ya, Generasi Penerus Kita? - Refleksi Pendidikan Islam](https://dalam.web.id/opini-sosial/sudah-jauh-banget-generasi-kita)
+### 75. [Sudah "Jauh" sangat Apa Ya, Generasi Penerus Kita? - Refleksi Pendidikan Islam](https://dalam.web.id/opini-sosial/sudah-jauh-banget-generasi-kita)
 📅 **Tanggal:** 17 Mei 2014
 
 [![Sudah "Jauh" sangat Apa Ya, Generasi Penerus Kita? - Refleksi Pendidikan Islam](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg8yo6clLDmmwvlkMY7e7zVlVLfmzx38iHO7aXLIJVUN-3q9DScFLRYTXQbCkGdnLQO4EVqdzoTDC69IwBLc3hR2oRVRICy-f-MVRB2gU3awcKZVWoxrmZ3QGALOO_Bzw3LMv1LxMzXDVFqciybhw2mcxG-XDT9G45mTyJSooXbWMiT54ndHJO41WXfxQ/s1600/anakjamansekarang.webp)](https://dalam.web.id/opini-sosial/sudah-jauh-banget-generasi-kita)
@@ -642,7 +678,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 72. [Galeri Kenangan Ponsel Jadul - Nostalgia Digital](https://dalam.web.id/opini-sosial/kenangan-ponsel-lama)
+### 76. [Galeri Kenangan Ponsel Jadul - Nostalgia Digital](https://dalam.web.id/opini-sosial/kenangan-ponsel-lama)
 📅 **Tanggal:** 15 Mei 2014
 
 [![Galeri Kenangan Ponsel Jadul - Nostalgia Digital](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/7802c014520acf0e.webp)](https://dalam.web.id/opini-sosial/kenangan-ponsel-lama)
@@ -651,7 +687,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 73. [Sahabat Sejati: Arti, Ciri, dan Cara Menjaga Persahabatan](https://dalam.web.id/opini-sosial/penjelasan-lengkap-tentang-sahabat)
+### 77. [Sahabat Sejati: Arti, Ciri, dan Cara Menjaga Persahabatan](https://dalam.web.id/opini-sosial/penjelasan-lengkap-tentang-sahabat)
 📅 **Tanggal:** 12 Feb 2013
 
 [![Sahabat Sejati: Arti, Ciri, dan Cara Menjaga Persahabatan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/f0e0f1faeca622e3.webp)](https://dalam.web.id/opini-sosial/penjelasan-lengkap-tentang-sahabat)
@@ -660,7 +696,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 74. [Keutamaan Bekerja dalam Islam: Hadits & Kewajiban](https://dalam.web.id/opini-sosial/bekerja-dalam-islam)
+### 78. [Keutamaan Bekerja dalam Islam: Hadits & Kewajiban](https://dalam.web.id/opini-sosial/bekerja-dalam-islam)
 📅 **Tanggal:** 29 Des 2012
 
 [![Keutamaan Bekerja dalam Islam: Hadits & Kewajiban](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRYTAfZbqQ4YSoUTBjqRGYZt8p_WKaGUm2VHyvjjv8oDCBPEkBuld-tofxzdLnvOoue3tnepQMRCEqtBUlz7HcLRpouBaoY0DFtA8lk4o1txpHROc7IaLtzMkd2ReGMJYZ5fw7yT99BKYC/s300/bekerja-2.webp)](https://dalam.web.id/opini-sosial/bekerja-dalam-islam)
@@ -669,7 +705,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 75. [Keutamaan Membela Kehormatan Saudara: Jalan Pintas Menjauhi hukuman akhirat.](https://dalam.web.id/opini-sosial/keutamaan-membela-kehormatan-saudara)
+### 79. [Keutamaan Membela Kehormatan Saudara: Jalan Pintas Menjauhi hukuman akhirat.](https://dalam.web.id/opini-sosial/keutamaan-membela-kehormatan-saudara)
 📅 **Tanggal:** 29 Sep 2012
 
 [![Keutamaan Membela Kehormatan Saudara: Jalan Pintas Menjauhi hukuman akhirat.](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhm3-ep9kd4RiSx6zMzmvDIQc1GLLu88xH3eJZ73VklHFxEfSvICaCgl-UaJ0R5oJtDajgOCMzGU2uzDvYRsOwqTIy9dcqvKHoggVK-Rg3I1IVdPUV2eH60GU7IL-CMiJNnMXyc1xKur3-19pXQL1nUZyGeDZ6XnxHtI2ft9_gOP0w1f8rY35BlywY0k44/s1600/membela.webp)](https://dalam.web.id/opini-sosial/keutamaan-membela-kehormatan-saudara)
@@ -678,7 +714,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 76. [7 Cara Jitu Dihormati di Kantor Tanpa Nunggu Jabatan](https://dalam.web.id/opini-sosial/cara-dihormati-tanpa-jabatan)
+### 80. [7 Cara Jitu Dihormati di Kantor Tanpa Nunggu Jabatan](https://dalam.web.id/opini-sosial/cara-dihormati-tanpa-jabatan)
 📅 **Tanggal:** 29 Sep 2012
 
 [![7 Cara Jitu Dihormati di Kantor Tanpa Nunggu Jabatan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhY9hZPyjn18sroN0Y_Vo8jomzjkrx93tgNVZ16yUCK76GkQt61E2njdyN8ajBLVtZ0S8bPeb9fc5AowAa9B2MeQKpCCPC4MriZot5J5EtyHpL_BiVRemA4IyiLANLX2f7t2U32PBxG2E_tKVR1a1azD8tXLkwvGRbQFDZo0M2w9hYD0N-yOHekMpjseiY/s1600/hormat0.jpg.webp)](https://dalam.web.id/opini-sosial/cara-dihormati-tanpa-jabatan)
@@ -687,7 +723,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 77. [Panduan Memahami Makna Kerja Halal dan Etika Bisnis](https://dalam.web.id/opini-sosial/kerja-halal)
+### 81. [Panduan Memahami Makna Kerja Halal dan Etika Bisnis](https://dalam.web.id/opini-sosial/kerja-halal)
 📅 **Tanggal:** 26 Agu 2012
 
 [![Panduan Memahami Makna Kerja Halal dan Etika Bisnis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/a74d2b39ef327954.webp)](https://dalam.web.id/opini-sosial/kerja-halal)
@@ -696,7 +732,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 78. [Satu Rantai Dosa: Hadis Muslim 1598 dan Laknat bagi Pelaku Riba hingga Saksinya 🚫](https://dalam.web.id/opini-sosial/hadis-muslim-1598-riba)
+### 82. [Satu Rantai Dosa: Hadis Muslim 1598 dan Laknat bagi Pelaku Riba hingga Saksinya 🚫](https://dalam.web.id/opini-sosial/hadis-muslim-1598-riba)
 📅 **Tanggal:** 15 Agu 2012
 
 [![Satu Rantai Dosa: Hadis Muslim 1598 dan Laknat bagi Pelaku Riba hingga Saksinya 🚫](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPtL4dueOzgzIIgyQ0kpBZv0SIxn7eT6PUWXTiALImzOUdkEAoyNmqdCXafxIunEpVy1jxkfee2Q1cL6D6f62bnO14jPTG1ZBPEfftMm2lN1HvWMuoNNvgxdXqJK69tWKJs8lOelNTcDJ8omUvSbbpI22AkO_6DtktgsekL_poe7kYJWsfiyox1UK_-Eg/s1600/hasil_horizontal_0.webp)](https://dalam.web.id/opini-sosial/hadis-muslim-1598-riba)
@@ -705,7 +741,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 79. [Bahaya Hasad Dengki dalam Islam, menghapus Amal Kebaikan](https://dalam.web.id/opini-sosial/bahaya-hasad-dalam-islam)
+### 83. [Bahaya Hasad Dengki dalam Islam, menghapus Amal Kebaikan](https://dalam.web.id/opini-sosial/bahaya-hasad-dalam-islam)
 📅 **Tanggal:** 13 Agu 2012
 
 [![Bahaya Hasad Dengki dalam Islam, menghapus Amal Kebaikan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmqJCr-8p8jZtJKm4Z3Mo3FaTRQjEpZihHvS-u3Z26IFYa1sgJcGHdfxPgA5mWjaHN7LHKb_cmyBn3leN9FZmyKbbHTG1ZIyVoU8oiWJ35JwIjta4_M24LVxPLkskWYjw1UFoGp8vb5WXB8RNIxs7K_CPfhJMK0D4FX3hMu1sVBRmo5AHfvgxP1tMBmpc/s1600/hasil_horizontal_0.webp)](https://dalam.web.id/opini-sosial/bahaya-hasad-dalam-islam)
@@ -714,7 +750,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 80. [Bahaya Lisan dalam Islam: Ghibah, Fitnah, dan Solusinya](https://dalam.web.id/opini-sosial/bahaya-ghibah)
+### 84. [Bahaya Lisan dalam Islam: Ghibah, Fitnah, dan Solusinya](https://dalam.web.id/opini-sosial/bahaya-ghibah)
 📅 **Tanggal:** 25 Jul 2012
 
 [![Bahaya Lisan dalam Islam: Ghibah, Fitnah, dan Solusinya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/pbs.twimg.com/a1c71b69177884ef.webp)](https://dalam.web.id/opini-sosial/bahaya-ghibah)
@@ -723,7 +759,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 81. [Ide Kreatif Satlantas Grobogan Edukasi Para Pengendara](https://dalam.web.id/opini-sosial/kreativitas-satlantas-grobogan)
+### 85. [Ide Kreatif Satlantas Grobogan Edukasi Para Pengendara](https://dalam.web.id/opini-sosial/kreativitas-satlantas-grobogan)
 📅 **Tanggal:** 16 Des 2011
 
 [![Ide Kreatif Satlantas Grobogan Edukasi Para Pengendara](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjR__hBkM2oCvdPN6hm_8-zgrt_uMvEFzG5gsiJd-XNZvHO_32eyVAXdvLGCeYmVhfKrF9Udfk_g-BhyJK1HvWq-LGHlK3NEg5aGg1EE-jKBpOrL4ItGACnhjexfmsdSjT01gUoi52TKwzs/s1600/1779778_696607060361435_964018863_n.webp)](https://dalam.web.id/opini-sosial/kreativitas-satlantas-grobogan)
@@ -732,7 +768,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 82. [Pentingnya Menjalankan Rencana di Era Digital: Prioritas & Produktivitas](https://dalam.web.id/opini-sosial/menjalankan-rencana)
+### 86. [Pentingnya Menjalankan Rencana di Era Digital: Prioritas & Produktivitas](https://dalam.web.id/opini-sosial/menjalankan-rencana)
 📅 **Tanggal:** 9 Des 2011
 
 [![Pentingnya Menjalankan Rencana di Era Digital: Prioritas & Produktivitas](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh49IbwTVMG3oKUQpzcWsqj0KoQv_kxfMBXfW1y82xwiDWNcxqKCabotR43t6GlWmjk8fpLHCwJUM8dQd489Iu-UE036k9srmw0OdhYoOiW2-Vrf9LUOF9-Rz4_MTmSUyW0zvyJhfNVhQE1/s1600/tumblr_mrerv3IRsz1qa5bf5o1_500.webp)](https://dalam.web.id/opini-sosial/menjalankan-rencana)
@@ -741,7 +777,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 83. [Polemik Sayyidina dalam Shalawat: Antara Ta'zhim dan Ta'abbudi](https://dalam.web.id/opini-sosial/polemik-sayyidina-shalawat)
+### 87. [Polemik Sayyidina dalam Shalawat: Antara Ta'zhim dan Ta'abbudi](https://dalam.web.id/opini-sosial/polemik-sayyidina-shalawat)
 📅 **Tanggal:** 7 Jul 2011
 
 [![Polemik Sayyidina dalam Shalawat: Antara Ta'zhim dan Ta'abbudi](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/622e120b7c667f8e.webp)](https://dalam.web.id/opini-sosial/polemik-sayyidina-shalawat)
@@ -750,7 +786,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 84. [Kalau Itu Aib, Maka Tutuplah](https://dalam.web.id/opini-sosial/kalau-itu-aib-maka-tutuplah)
+### 88. [Kalau Itu Aib, Maka Tutuplah](https://dalam.web.id/opini-sosial/kalau-itu-aib-maka-tutuplah)
 📅 **Tanggal:** 4 Mei 2011
 
 [![Kalau Itu Aib, Maka Tutuplah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqs7-hJQy1DbMBKcmjlJ6-yJ7FoHQRqyDQ98wRuM8ntVULKe3yjbWDa34SOYEBwIIaFEZy0sE3I1CWLIDOUMjW6NBr4jKmCOSXfPE-mol-XICxICv3R8IGeuJoCNeJD3eDF5BSvQqSsHFi5BlwwkAYyOcpho7Vo9Fx3akdB_8w8PPhqHiWqCJuT3h0mdU/s1600/aib1.jpg.webp)](https://dalam.web.id/opini-sosial/kalau-itu-aib-maka-tutuplah)
@@ -759,7 +795,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 85. [Sabar dalam Rumah Tangga: Kisah Umar bin Khattab dan Hikmah Besar di Baliknya](https://dalam.web.id/opini-sosial/sabar-dalam-rumah-tangga)
+### 89. [Sabar dalam Rumah Tangga: Kisah Umar bin Khattab dan Hikmah Besar di Baliknya](https://dalam.web.id/opini-sosial/sabar-dalam-rumah-tangga)
 📅 **Tanggal:** 10 Apr 2011
 
 [![Sabar dalam Rumah Tangga: Kisah Umar bin Khattab dan Hikmah Besar di Baliknya](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigCQvq3jLk-SmliTP92xRXqaOwsCNs5rrYpglPP5_do9XXZt3X1SCAURJd5hNbA9AiccWRGtZHkmLy4gGzRNc8cyS8tVHR1YYodKLPxO2JQKIMptwKYcqYYfTNiO3xJBhjxOGVif9y92W7d32N-UnYdwZs9vN37sUsYcu2OOxYMTOP_HYuae73IYyfCLQ/s1600/sabaristri.webp)](https://dalam.web.id/opini-sosial/sabar-dalam-rumah-tangga)
@@ -768,7 +804,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 86. [Ulasan: Saat Anak Menjadi Ujian - Perspektif Parenting Islami](https://dalam.web.id/opini-sosial/saat-anak-menjadi-ujian-ulasan)
+### 90. [Ulasan: Saat Anak Menjadi Ujian - Perspektif Parenting Islami](https://dalam.web.id/opini-sosial/saat-anak-menjadi-ujian-ulasan)
 📅 **Tanggal:** 8 Apr 2011
 
 [![Ulasan: Saat Anak Menjadi Ujian - Perspektif Parenting Islami](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihIAYuW-c_NkjA3LmAZI_S39N1kBQ_Uwr84fCdZJ1bRLkYqdkOEfuCDVvoTcgbvRbgihmeO0BpTZ1tg_zUKyEHDa6ZltyDZxmsEfP3MIc76YIQ7Y2t8UOI3U1R7cVeCbmzwb-Q3zySoWuuRMHSbYXMLqOSEeqxG7NFt18_MkFN1icRfVMJCEF-9ZY8iHc/s1600/anak.webp)](https://dalam.web.id/opini-sosial/saat-anak-menjadi-ujian-ulasan)
@@ -777,7 +813,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 87. [RIP Dilarang? ❌ Pencerahan Hukum Mengucapkan "Rest In Peace" Menurut Islam](https://dalam.web.id/opini-sosial/hukum-mengucapkan-rip)
+### 91. [RIP Dilarang? ❌ Pencerahan Hukum Mengucapkan "Rest In Peace" Menurut Islam](https://dalam.web.id/opini-sosial/hukum-mengucapkan-rip)
 📅 **Tanggal:** 21 Mar 2011
 
 [![RIP Dilarang? ❌ Pencerahan Hukum Mengucapkan "Rest In Peace" Menurut Islam](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8tabLOwtODFBDQIzetDcF6oY5UE3ON8PueYWa8kgwPqMSOyYNYW9DE4XLkvGlf46fMJdBVS28Bs_vC2D8C8wDGtQytiQKemydizmsBEYiYJcB691YrLeOJK4xzbTz22KdKBrWLnjiQzRH4g-eKf8ymR5jGmXzlG0ZAc1zp4xCSVDRddcZOn1X6hoMiSc/s1600/rip.webp)](https://dalam.web.id/opini-sosial/hukum-mengucapkan-rip)
@@ -786,7 +822,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 88. [Apa yang Keliru dari Pendidikan Indonesia? Jawabannya Bukan 'Uang'](https://dalam.web.id/opini-sosial/masalah-pendidikan-indonesia)
+### 92. [Apa yang Keliru dari Pendidikan Indonesia? Jawabannya Bukan 'Uang'](https://dalam.web.id/opini-sosial/masalah-pendidikan-indonesia)
 📅 **Tanggal:** 27 Okt 2010
 
 [![Apa yang Keliru dari Pendidikan Indonesia? Jawabannya Bukan 'Uang'](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgISbH7PLdYvWe3TCMeMwoB48v-SWm_hAuyam-vCCCmlkq_w5J-2SagGNru-4l6RWONPIkeBFunLrOWasotRstk6g5LbjqtmBSY4wjL-_L4vbqxaBYd-Bo5u82Xig6WwcBka5ccQh3m2vpbJCZj-NTpfD9Gu6aRgWThCGlHyN8pJG6OW_-QK-OrgV7dvtI/s1600/belajarmengajar.webp)](https://dalam.web.id/opini-sosial/masalah-pendidikan-indonesia)
@@ -795,7 +831,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 89. [Kejujuran: Pondasi Bisnis yang Berkah](https://dalam.web.id/opini-sosial/kejujuran-bisnis)
+### 93. [Kejujuran: Pondasi Bisnis yang Berkah](https://dalam.web.id/opini-sosial/kejujuran-bisnis)
 📅 **Tanggal:** 16 Okt 2010
 
 [![Kejujuran: Pondasi Bisnis yang Berkah](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzwLoRDwZlC0AaGsO4QHO7PjdnR2QF9Px33NkbQL4tx0SjKUyJnJAi7F-zx3hPK5Bai0nZ6FBbBCwFGiqaETWlElV4I6nYd7Z4kvhsU4Y9t5XNFzq0_XZ_a7ZKgmxzlf0ryQG4eunBvFvlpAM8yac564k1_5UuiBTcIeF7Hk-mhtVVC_yB9PxrZBfiylM/s16000/n1.webp)](https://dalam.web.id/opini-sosial/kejujuran-bisnis)
@@ -804,7 +840,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 90. [POAC dan perencanaan partisipatif: pondasi organisasi yang sehat](https://dalam.web.id/opini-sosial/poac-perencanaan-partisipatif)
+### 94. [POAC dan perencanaan partisipatif: pondasi organisasi yang sehat](https://dalam.web.id/opini-sosial/poac-perencanaan-partisipatif)
 📅 **Tanggal:** 9 Okt 2010
 
 [![POAC dan perencanaan partisipatif: pondasi organisasi yang sehat](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi54eXubNn7ZUI1o_7_9rs0S5ZTo_gueeZ0ZZEb1gYZEqniNSG-lmwd7oag4M9p46c3ezIIQRN1Wgw8AuvXPJ0GJrE40BMVXGPC6UWtW_di8EIw6g2acUJMv6A90ev5bksibELLvcBl7Ulv/s1600/swot-and-poac-18-638.webp)](https://dalam.web.id/opini-sosial/poac-perencanaan-partisipatif)
@@ -813,7 +849,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 91. [UANG alias DUIT - Refleksi tentang Kuasa, Godaan, dan Tanggung Jawab 💰](https://dalam.web.id/opini-sosial/uang-alias-duit)
+### 95. [UANG alias DUIT - Refleksi tentang Kuasa, Godaan, dan Tanggung Jawab 💰](https://dalam.web.id/opini-sosial/uang-alias-duit)
 📅 **Tanggal:** 20 Agu 2010
 
 [![UANG alias DUIT - Refleksi tentang Kuasa, Godaan, dan Tanggung Jawab 💰](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx-h4xLPGHGovGego6XKia77MkfbZ0PFkYn0q7Dt1QhTLB1N-pLMH9b6U5IKMV25QFwRJCpPidkV-eVCVTaztXoz2T1BvtoPP-LgkKG731uwl6m9rOZmInDOklGN2rIAibj4JAlOjxszDo/s320/KATALOG+UANG+KUNO+INDONESIA+KUKI+2015+SOFT+COVER+DEPAN.webp)](https://dalam.web.id/opini-sosial/uang-alias-duit)
@@ -822,7 +858,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 92. [Memilih Golput - Alasan Teknis, Psikologis, dan Ideologis](https://dalam.web.id/opini-sosial/memilih-golput)
+### 96. [Memilih Golput - Alasan Teknis, Psikologis, dan Ideologis](https://dalam.web.id/opini-sosial/memilih-golput)
 📅 **Tanggal:** 2 Agu 2010
 
 [![Memilih Golput - Alasan Teknis, Psikologis, dan Ideologis](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifuF46Qf42v1QkoijZo-SZGZbp7Fs_LyJ0KKwWfzoRK3NOvdKr_KcGZmdebwJppv0jH0YIVlOpg7I7ijZJVc_iHllnrfNxfwqq9nbBGt71qG0E3ZCob_bRJLaBPUsFTXcyhCAkCkeNPiLb/s320/golput.webp)](https://dalam.web.id/opini-sosial/memilih-golput)
@@ -831,7 +867,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 93. [Integritas Dimulai dari Lisan: Bahaya Bohong dalam Candaan](https://dalam.web.id/opini-sosial/integritas-lisan)
+### 97. [Integritas Dimulai dari Lisan: Bahaya Bohong dalam Candaan](https://dalam.web.id/opini-sosial/integritas-lisan)
 📅 **Tanggal:** 29 Jul 2010
 
 [![Integritas Dimulai dari Lisan: Bahaya Bohong dalam Candaan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgtV2g0Dg2_flMSf-W-izkP5bszLUdWXYwhjskC_riZ61noDrMe8U2K598kfAGO0zZGZyEG-v87LQcnW-zsS2XyrwT_GAZIYOvxyIerqXfs0bUbLQ9OqYZJ3JZlnHdrIJSzQsEl8fIaXL9OkobmBXCX47emAB5mwgE_2194PRpffq_ZbbMiQwIpvOK85YE/s600/janganbohong1.jpg.webp)](https://dalam.web.id/opini-sosial/integritas-lisan)
@@ -840,7 +876,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 94. [Saat Kekuasaan Jadi Dagangan Dunia - Renungan Akhir Zaman](https://dalam.web.id/opini-sosial/kekuasaan-jadi-dagangan)
+### 98. [Saat Kekuasaan Jadi Dagangan Dunia - Renungan Akhir Zaman](https://dalam.web.id/opini-sosial/kekuasaan-jadi-dagangan)
 📅 **Tanggal:** 29 Jul 2010
 
 [![Saat Kekuasaan Jadi Dagangan Dunia - Renungan Akhir Zaman](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHPp8kJrlUlPdWH2NWwmbv4lER1ypBFsgo4kIYQdneS_mOAfowabjaPiPQ1MVlkhvw9e7rjoXBgFaGHUcE4QAeQ4uHKR8_-dp1JxyCUGrf9_6BMnMTVoifcFzRM17DSTMU4D7yhVAOMzeAdtOBe0pRXl96hZ9QgdXp1-3rgCDfBNPhRPrq6i2bOGVWJKM/s1600/bukanahlinya.jpg.webp)](https://dalam.web.id/opini-sosial/kekuasaan-jadi-dagangan)
@@ -849,7 +885,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 95. [Mendadak "Miskin" Demi Sekolah: Fenomena SKTM dipertanyakan](https://dalam.web.id/opini-sosial/sktm-mendadak-miskin)
+### 99. [Mendadak "Miskin" Demi Sekolah: Fenomena SKTM dipertanyakan](https://dalam.web.id/opini-sosial/sktm-mendadak-miskin)
 📅 **Tanggal:** 20 Jul 2010
 
 [![Mendadak "Miskin" Demi Sekolah: Fenomena SKTM dipertanyakan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/4df155c5f947a4ce.webp)](https://dalam.web.id/opini-sosial/sktm-mendadak-miskin)
@@ -858,7 +894,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 96. [Kasih Ibu Sepanjang Masa - Potret di Kediri Saat Senja](https://dalam.web.id/opini-sosial/kasih-ibu-kediri)
+### 100. [Kasih Ibu Sepanjang Masa - Potret di Kediri Saat Senja](https://dalam.web.id/opini-sosial/kasih-ibu-kediri)
 📅 **Tanggal:** 20 Jul 2010
 
 [![Kasih Ibu Sepanjang Masa - Potret di Kediri Saat Senja](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8wHwgVuqG8MVFGKc_qVmrZsU-TmHmqvOaXLP8geDJ0dy80G1O2kCQIv-GS7ralx8DazPur7B99DR2GCHtUathqnw7t0WDNCv5Vlub5sM0YcWbW_l417_x_p11u5voghm3kYiv7CqGMHnR/s1600/112.webp)](https://dalam.web.id/opini-sosial/kasih-ibu-kediri)
@@ -867,7 +903,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 97. [Perniagaan Paling Jitu: Ketika Tuhan Menjadi Mitra Bisnis Anda](https://dalam.web.id/opini-sosial/perniagaan-paling-jitu)
+### 101. [Perniagaan Paling Jitu: Ketika Tuhan Menjadi Mitra Bisnis Anda](https://dalam.web.id/opini-sosial/perniagaan-paling-jitu)
 📅 **Tanggal:** 20 Jul 2010
 
 [![Perniagaan Paling Jitu: Ketika Tuhan Menjadi Mitra Bisnis Anda](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_aQWB5utoOmC_7nHezWbutqsQVHdLSjFDK-tUeGvIjnmRf5BVa5m4kVS9DAeNs6WI-iuCrQ4r7vanoD1Mf0uaMm65OB5Jjjc2TXEtrjdDOIflNifi4PW_3yuS9QykJYdedthmjpuz-53J6aS442rYHWtJuzGyZfsfeLqLQIRfyp8omRkJ_cPrEplJ6Bw/s16000/Fathir29-30.webp)](https://dalam.web.id/opini-sosial/perniagaan-paling-jitu)
@@ -876,7 +912,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 98. [Menurunnya Kemampuan Kognitif di Era Media Sosial](https://dalam.web.id/opini-sosial/penurunan-kognitif)
+### 102. [Menurunnya Kemampuan Kognitif di Era Media Sosial](https://dalam.web.id/opini-sosial/penurunan-kognitif)
 📅 **Tanggal:** 6 Jul 2010
 
 [![Menurunnya Kemampuan Kognitif di Era Media Sosial](https://raw.githubusercontent.com/frijal/layarkosong/main/img/raw.githubusercontent.com/d2f0ef9c2ddbdfa5.webp)](https://dalam.web.id/opini-sosial/penurunan-kognitif)
@@ -885,7 +921,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 99. [Belajar Kapanpun Dimanapun – Pesan Imam Syafi'i tentang Pendidikan](https://dalam.web.id/opini-sosial/pesan-imam-syafii-belajar)
+### 103. [Belajar Kapanpun Dimanapun – Pesan Imam Syafi'i tentang Pendidikan](https://dalam.web.id/opini-sosial/pesan-imam-syafii-belajar)
 📅 **Tanggal:** 20 Mar 2010
 
 [![Belajar Kapanpun Dimanapun – Pesan Imam Syafi'i tentang Pendidikan](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-mjzkKPNidknfqZPUIUU1Arvp5aUgQqC8cBGb8jEa6MhfbRzLxCCvjHkP-ihHcpjU6LD7RnsjU6kUiZoRopc_BVFDp9oGuJzmb7FPzs9YwRHpKPnwmQFhiVlBnAQzNlJsHo7RuS_artTEHiaAXrRbzJGm6h_8qhPWUadG4toidZPt5QpDiZG-omlIbVg/s1600/belajar.webp)](https://dalam.web.id/opini-sosial/pesan-imam-syafii-belajar)
@@ -894,7 +930,7 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-### 100. [Bahaya Sikap Oportunis dalam Institusi: Mengapa Kebenaran Jadi Korban?](https://dalam.web.id/opini-sosial/bahaya-penjilat-dalam-institusi)
+### 104. [Bahaya Sikap Oportunis dalam Institusi: Mengapa Kebenaran Jadi Korban?](https://dalam.web.id/opini-sosial/bahaya-penjilat-dalam-institusi)
 📅 **Tanggal:** 20 Feb 2010
 
 [![Bahaya Sikap Oportunis dalam Institusi: Mengapa Kebenaran Jadi Korban?](https://raw.githubusercontent.com/frijal/layarkosong/main/img/blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6qsVp5sUeTO4PMwdIsPMUMNSix5f6t6T46JAYNtCZFvidBGWpfFoBl1Wij4lCVGnbTaixzsNQSBz51N2eJ67JTvSRmgC1_EZ4-Ex5vZCU-E8iYGqRna3qu3UdvqE5FP9Hy7LZsSdHnxfemtFemkr6AmNJ-t8ta83XxT2QOKaFN25RTKV_sgpAyTpqXb0/s1600/1.webp)](https://dalam.web.id/opini-sosial/bahaya-penjilat-dalam-institusi)
@@ -903,4 +939,4 @@ Kumpulan artikel **Opini Sosial** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 6/10/2026, 23.40.02*
+*Diperbarui otomatis pada: 7/10/2026, 08.18.23*
