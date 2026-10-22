@@ -1650,4 +1650,4 @@ Kumpulan artikel **Lainnya** di Layar Kosong.
 
 ---
 
-*Diperbarui otomatis pada: 21/10/2026, 23.04.25*
+*Diperbarui otomatis pada: 22/10/2026, 07.17.30*
