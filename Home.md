@@ -48,7 +48,7 @@ Wiki ini merupakan bagian dari ekosistem **Layar Kosong**.
 
 Artikel utama dipublikasikan di:
 
-**[🌐 dalam.web.id](https://dalam.web.id/)**
+**[🌐 dadide.men](https://dadide.men/)**
 
 Sedangkan Wiki digunakan untuk menyimpan informasi yang lebih terstruktur, dokumentasi, referensi, dan catatan yang dapat dikembangkan dari waktu ke waktu.
 
